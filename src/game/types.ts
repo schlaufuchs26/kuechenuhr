@@ -4,9 +4,12 @@
  * the edition quoted, `yearLabel` what the card shows (an undated print gets
  * "about 1550").
  *
+ * `photo` is a repo-local asset next to the quote: one dish per round, shot in
+ * a single neutral style so the picture cannot date itself (ticket #6395).
+ *
  * The two hints answer a wrong guess: `tooEarly` names the evidence that the
  * dish is later than a guess placed before the answer, `tooLate` the evidence
- * that it is earlier. Neither names the answer's year or decade (ticket #6395).
+ * that it is earlier. Neither names the answer's year or decade.
  */
 export interface RecipeRound {
   id: string;
@@ -16,7 +19,7 @@ export interface RecipeRound {
   yearLabel: string;
   source: string;
   sourceUrl: string;
-  ingredients: string[];
+  photo: string;
   quote: string;
   why: string;
   learn: string;

@@ -6,6 +6,11 @@ interface Props {
   total: number;
 }
 
+/**
+ * A round is the photo and the quoted original text, nothing else. The dish
+ * name and the year stay hidden, and so does the alt text's name for the dish
+ * (ticket #6395).
+ */
 export function RecipeCard({ round, index, total }: Props) {
   return (
     <section className="card" aria-labelledby="recipe-heading">
@@ -16,17 +21,20 @@ export function RecipeCard({ round, index, total }: Props) {
         <span className="eyebrow">Decade wanted</span>
       </div>
       <h2 id="recipe-heading">What is on the table?</h2>
-      <ul className="ingredients">
-        {round.ingredients.map((item) => (
-          <li key={item}>{item}</li>
-        ))}
-      </ul>
-      <div className="quote">
-        <blockquote>{round.quote}</blockquote>
-        <p className="source-note">
-          The original text, its source and its year come with the reveal. The
-          ingredients above are the modern rendering.
-        </p>
+      <div className="dish">
+        <img
+          className="dish-photo"
+          src={round.photo}
+          alt="The dish on the table, photographed"
+          width={900}
+          height={675}
+        />
+        <div className="quote">
+          <blockquote>{round.quote}</blockquote>
+          <p className="source-note">
+            The original text, its source and its year come with the reveal.
+          </p>
+        </div>
       </div>
     </section>
   );

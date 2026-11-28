@@ -13,10 +13,13 @@ function pointsText(): string {
 }
 
 describe("Küchenuhr", () => {
-  test("shows the first recipe without its year and without a hint", () => {
+  test("shows the first recipe as photo and quote, without its name or year", () => {
     render(<App />);
-    expect(screen.getByText("Prunes, dried")).toBeInTheDocument();
+    expect(screen.getByText(/Take prunes and set them/)).toBeInTheDocument();
     expect(screen.getByText("Recipe 1 of 8")).toBeInTheDocument();
+    const photo = screen.getByRole("img");
+    expect(photo.getAttribute("src")).toMatch(/round-1\.jpg$/);
+    expect(photo.getAttribute("alt")).not.toContain("Prune");
     expect(document.body.textContent).not.toContain("Prune tart");
     expect(document.body.textContent).not.toContain("A Proper Newe");
     expect(document.body.textContent).not.toContain("Not quite");
@@ -37,47 +40,64 @@ describe("Küchenuhr", () => {
     expect(
       screen.getByRole("heading", { name: "Prune tart" }),
     ).toBeInTheDocument();
-    expect(screen.getByText(/spot on/)).toBeInTheDocument();
     expect(
       screen.getByText(/A Proper Newe Booke of Cokerye/),
     ).toBeInTheDocument();
     expect(pointsText()).toContain("1000");
     expect(document.body.textContent).not.toContain("One hint");
+    // The reveal names the answer and the guess, never the distance.
+    expect(document.body.textContent).not.toMatch(/decades? off/);
   });
 
-  test("a guess that is too late hides the answer and shows the earlier clue", () => {
+  test("a neighbouring decade is called close and never gets a count", () => {
     render(<App />);
-    pick(1600);
-    fireEvent.click(screen.getByRole("button", { name: "Guess 1600–1609" }));
+    pick(1560);
+    fireEvent.click(screen.getByRole("button", { name: "Guess 1560–1569" }));
 
+    const heading = screen.getByRole("heading", { name: /That is/ });
+    expect(heading).toHaveTextContent("That is close");
+    expect(heading.textContent).not.toMatch(/\d/);
     expect(
-      screen.getByRole("heading", { name: /1600–1609 is 5 decades too late/ }),
-    ).toBeInTheDocument();
-    expect(
-      screen.getByText(/No ingredient on this table comes from the Americas/),
+      screen.getByText(/Nothing in this recipe comes from the Americas/),
     ).toBeInTheDocument();
     expect(document.body.textContent).not.toContain("Prune tart");
+  });
 
+  test("a few decades off is 'a little', a long way off is 'much'", () => {
+    render(<App />);
+    pick(1570);
+    fireEvent.click(screen.getByRole("button", { name: "Guess 1570–1579" }));
+    expect(
+      screen.getByRole("heading", { name: "That is a little too late" }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/Nothing in this recipe comes from the Americas/),
+    ).toBeInTheDocument();
+  });
+
+  test("a far early guess is 'much too early' and gets the later clue", () => {
+    render(<App />);
+    pick(1500);
+    fireEvent.click(screen.getByRole("button", { name: "Guess 1500–1509" }));
+
+    const heading = screen.getByRole("heading", { name: /That is/ });
+    expect(heading).toHaveTextContent("That is much too early");
+    expect(heading.textContent).not.toMatch(/\d/);
+    expect(
+      screen.getByText(/first generation of English printed cookery/),
+    ).toBeInTheDocument();
+  });
+
+  test("a hinted retry costs 120 points of the round", () => {
+    render(<App />);
+    pick(1560);
+    fireEvent.click(screen.getByRole("button", { name: "Guess 1560–1569" }));
     pick(1550);
     fireEvent.click(
       screen.getByRole("button", { name: "Guess again 1550–1559" }),
     );
     expect(pointsText()).toContain("880");
     expect(screen.getByText(/1 hint shown, −120 points/)).toBeInTheDocument();
-  });
-
-  test("a guess that is too early gets the later clue", () => {
-    render(<App />);
-    pick(1500);
-    fireEvent.click(screen.getByRole("button", { name: "Guess 1500–1509" }));
-
-    expect(
-      screen.getByRole("heading", { name: /1500–1509 is 5 decades too early/ }),
-    ).toBeInTheDocument();
-    expect(
-      screen.getByText(/still counted out with the spices/),
-    ).toBeInTheDocument();
-    expect(document.body.textContent).not.toContain("Prune tart");
   });
 
   test("eight rounds end on the score screen, which can restart", () => {
@@ -99,6 +119,7 @@ describe("Küchenuhr", () => {
     ).toBeInTheDocument();
     expect(screen.getByText(/of 8000 points/)).toBeInTheDocument();
     expect(screen.getByText("War bread")).toBeInTheDocument();
+    expect(screen.queryByText("Off by")).toBeNull();
 
     fireEvent.click(screen.getByRole("button", { name: "Play again" }));
     expect(screen.getByText("Recipe 1 of 8")).toBeInTheDocument();
