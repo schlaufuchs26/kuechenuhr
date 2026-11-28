@@ -1,7 +1,7 @@
 import { useState } from "react";
-import { DecadeGrid } from "./components/DecadeGrid";
-import { HintPanel } from "./components/HintPanel";
+import { DecadeSlider } from "./components/DecadeSlider";
 import { IngredientReference } from "./components/IngredientReference";
+import { MissHint } from "./components/MissHint";
 import { RecipeCard } from "./components/RecipeCard";
 import { Reveal } from "./components/Reveal";
 import { ScoreScreen } from "./components/ScoreScreen";
@@ -9,22 +9,27 @@ import { decadeLabel, roundPoints, totalPoints } from "./game/engine";
 import { ROUNDS } from "./game/rounds";
 import type { RoundResult } from "./game/types";
 
+/** The slider's resting place: the middle of the timeline. */
+const START_DECADE = 1700;
+
+type Phase = "guess" | "missed" | "revealed";
+
 export function App() {
   const [roundIndex, setRoundIndex] = useState(0);
-  const [guess, setGuess] = useState<number | null>(null);
-  const [opened, setOpened] = useState<number[]>([]);
+  const [guess, setGuess] = useState(START_DECADE);
+  const [firstGuess, setFirstGuess] = useState<number | null>(null);
+  const [phase, setPhase] = useState<Phase>("guess");
   const [results, setResults] = useState<RoundResult[]>([]);
-  const [revealed, setRevealed] = useState(false);
 
   const round = ROUNDS[roundIndex];
   const score = totalPoints(results);
 
   function restart() {
     setRoundIndex(0);
-    setGuess(null);
-    setOpened([]);
+    setGuess(START_DECADE);
+    setFirstGuess(null);
+    setPhase("guess");
     setResults([]);
-    setRevealed(false);
   }
 
   if (!round) {
@@ -35,36 +40,46 @@ export function App() {
     );
   }
 
-  const lastPoints =
-    results.length > 0 ? (results[results.length - 1]?.points ?? 0) : 0;
+  const last = results[results.length - 1];
+  // The handlers below outlive this render, where TypeScript stops narrowing
+  // `round`; `game` carries the narrowed type into them.
+  const game = round;
 
-  function submit() {
-    if (guess === null || !round) return;
-    const points = roundPoints(guess, round.decade, opened.length);
+  function finish(finalGuess: number, hintsShown: number) {
     setResults([
       ...results,
       {
-        roundId: round.id,
-        guess,
-        answer: round.decade,
-        hintsOpened: opened.length,
-        points,
+        roundId: game.id,
+        guess: finalGuess,
+        answer: game.decade,
+        hintsShown,
+        points: roundPoints(finalGuess, game.decade, hintsShown),
       },
     ]);
-    setRevealed(true);
+    setPhase("revealed");
+  }
+
+  function submit() {
+    if (phase === "guess") {
+      if (guess === game.decade) {
+        finish(guess, 0);
+        return;
+      }
+      setFirstGuess(guess);
+      setPhase("missed");
+      return;
+    }
+    if (phase === "missed") finish(guess, 1);
   }
 
   function next() {
     setRoundIndex(roundIndex + 1);
-    setGuess(null);
-    setOpened([]);
-    setRevealed(false);
+    setGuess(START_DECADE);
+    setFirstGuess(null);
+    setPhase("guess");
   }
 
-  function openHint(index: number) {
-    if (revealed || opened.includes(index)) return;
-    setOpened([...opened, index]);
-  }
+  const missed = phase === "missed" && firstGuess !== null;
 
   return (
     <main>
@@ -74,29 +89,27 @@ export function App() {
             Küchen<span>uhr</span>
           </h1>
           <p className="tagline">
-            Acht Rezepte aus fünf Jahrhunderten. In welches Jahrzehnt gehören
-            sie?
+            Eight recipes from five centuries. Which decade do they belong to?
           </p>
         </div>
         <div className="status">
           <span className="chip">
-            Rezept{" "}
+            Recipe{" "}
             <strong>
               {roundIndex + 1}/{ROUNDS.length}
             </strong>
           </span>
           <span className="chip">
-            Punkte <strong>{score}</strong>
+            Points <strong>{score}</strong>
           </span>
         </div>
       </header>
 
       <div className="board">
-        {revealed && guess !== null ? (
+        {phase === "revealed" && last ? (
           <Reveal
             round={round}
-            guess={guess}
-            points={lastPoints}
+            result={last}
             isLast={roundIndex + 1 === ROUNDS.length}
             onNext={next}
           />
@@ -107,31 +120,31 @@ export function App() {
               index={roundIndex}
               total={ROUNDS.length}
             />
-            <HintPanel
-              hints={round.hints}
-              opened={opened}
-              onOpen={openHint}
-              disabled={revealed}
-            />
+            {missed ? (
+              <MissHint
+                guess={firstGuess}
+                answer={round.decade}
+                hint={
+                  firstGuess < round.decade ? round.tooEarly : round.tooLate
+                }
+              />
+            ) : null}
             <section className="card" aria-labelledby="dating-heading">
-              <span className="eyebrow">Datierung</span>
+              <span className="eyebrow">Dating</span>
               <h2 id="dating-heading">
-                In welches Jahrzehnt gehört das Rezept?
+                {missed
+                  ? "Where else could it sit?"
+                  : "Which decade does this recipe belong to?"}
               </h2>
-              <DecadeGrid selected={guess} onSelect={setGuess} />
+              <DecadeSlider value={guess} onChange={setGuess} />
               <div className="submit-row">
-                <button
-                  type="button"
-                  className="primary"
-                  disabled={guess === null}
-                  onClick={submit}
-                >
-                  Tipp abgeben
+                <button type="button" className="primary" onClick={submit}>
+                  {missed ? "Guess again" : "Guess"} {decadeLabel(guess)}
                 </button>
                 <span className="hintline">
-                  {guess === null
-                    ? "Wähle ein Jahrzehnt im Raster."
-                    : `Dein Tipp: ${decadeLabel(guess)}`}
+                  {missed
+                    ? `Your first guess: ${decadeLabel(firstGuess)}`
+                    : "Drag or tap the slider, then lock your decade in."}
                 </span>
               </div>
             </section>

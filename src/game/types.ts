@@ -1,16 +1,12 @@
-/** A hint costs points; three per round, each on a different route. */
-export type HintKind = "zutaten" | "technik" | "text";
-
-export interface Hint {
-  kind: HintKind;
-  text: string;
-}
-
 /**
  * One historical recipe. `decade` is the answer (e.g. 1660 for 1669) and must
  * be the decade the recipe was first printed in; `year` is the exact year of
  * the edition quoted, `yearLabel` what the card shows (an undated print gets
- * "um 1550").
+ * "about 1550").
+ *
+ * The two hints answer a wrong guess: `tooEarly` names the evidence that the
+ * dish is later than a guess placed before the answer, `tooLate` the evidence
+ * that it is earlier. Neither names the answer's year or decade (ticket #6395).
  */
 export interface RecipeRound {
   id: string;
@@ -24,13 +20,14 @@ export interface RecipeRound {
   quote: string;
   why: string;
   learn: string;
-  hints: Hint[];
+  tooEarly: string;
+  tooLate: string;
 }
 
 export interface RoundResult {
   roundId: string;
   guess: number;
   answer: number;
-  hintsOpened: number;
+  hintsShown: number;
   points: number;
 }

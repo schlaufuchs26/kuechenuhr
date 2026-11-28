@@ -19,19 +19,19 @@ export function ScoreScreen({ results, rounds, onRestart }: Props) {
   const v = verdict(total, max);
   return (
     <section className="card" aria-labelledby="score-heading">
-      <span className="eyebrow">Acht Rezepte, acht Jahrzehnte</span>
-      <h2 id="score-heading">Deine Datierung</h2>
+      <span className="eyebrow">Eight recipes, eight decades</span>
+      <h2 id="score-heading">Your dating</h2>
       <table className="score-table">
         <thead>
           <tr>
-            <th scope="col">Rezept</th>
-            <th scope="col">Jahr</th>
-            <th scope="col">Tipp</th>
+            <th scope="col">Recipe</th>
+            <th scope="col">Year</th>
+            <th scope="col">Guess</th>
             <th scope="col" className="num">
-              Abstand
+              Off by
             </th>
             <th scope="col" className="num">
-              Punkte
+              Points
             </th>
           </tr>
         </thead>
@@ -45,7 +45,7 @@ export function ScoreScreen({ results, rounds, onRestart }: Props) {
                 <td>{round ? round.yearLabel : result.answer}</td>
                 <td>{decadeLabel(result.guess)}</td>
                 <td className="num">
-                  {gap === 0 ? "0" : `${gap} Jahrzehnt${gap === 1 ? "" : "e"}`}
+                  {gap === 0 ? "0" : `${gap} decade${gap === 1 ? "" : "s"}`}
                 </td>
                 <td className="num">{result.points}</td>
               </tr>
@@ -55,14 +55,14 @@ export function ScoreScreen({ results, rounds, onRestart }: Props) {
       </table>
       <div className="total">
         <span>
-          <span className="big">{total}</span> von {max} Punkten
+          <span className="big">{total}</span> of {max} points
         </span>
         <span className="verdict">{v.label}</span>
       </div>
       <p style={{ marginTop: 10 }}>{v.text}</p>
       <div className="submit-row">
         <button type="button" className="primary" onClick={onRestart}>
-          Nochmal spielen
+          Play again
         </button>
       </div>
     </section>

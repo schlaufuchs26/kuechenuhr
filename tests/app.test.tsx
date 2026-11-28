@@ -2,80 +2,105 @@ import { describe, expect, test } from "bun:test";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { App } from "../src/App";
 
+function pick(decade: number) {
+  fireEvent.change(screen.getByRole("slider", { name: "Decade" }), {
+    target: { value: String(decade) },
+  });
+}
+
 function pointsText(): string {
   return document.querySelector(".points")?.textContent ?? "";
 }
 
 describe("Küchenuhr", () => {
-  test("shows the first recipe without its year", () => {
+  test("shows the first recipe without its year and without a hint", () => {
     render(<App />);
-    expect(screen.getByText("Pflaumen, getrocknet")).toBeInTheDocument();
-    expect(screen.getByText("Rezept 1 von 8")).toBeInTheDocument();
-    expect(document.body.textContent).not.toContain("um 1550");
+    expect(screen.getByText("Prunes, dried")).toBeInTheDocument();
+    expect(screen.getByText("Recipe 1 of 8")).toBeInTheDocument();
+    expect(document.body.textContent).not.toContain("Prune tart");
     expect(document.body.textContent).not.toContain("A Proper Newe");
+    expect(document.body.textContent).not.toContain("Not quite");
   });
 
-  test("an exact guess pays the full round and reveals the source", () => {
+  test("the slider reads the decade it stands on", () => {
     render(<App />);
-    fireEvent.click(screen.getByRole("button", { name: "1550 bis 1559" }));
-    fireEvent.click(screen.getByRole("button", { name: "Tipp abgeben" }));
+    expect(screen.getByText("1700–1709")).toBeInTheDocument();
+    pick(1660);
+    expect(screen.getByText("1660–1669")).toBeInTheDocument();
+  });
+
+  test("an exact guess pays the full round and never shows a hint", () => {
+    render(<App />);
+    pick(1550);
+    fireEvent.click(screen.getByRole("button", { name: "Guess 1550–1559" }));
 
     expect(
-      screen.getByRole("heading", { name: "Pflaumentorte" }),
+      screen.getByRole("heading", { name: "Prune tart" }),
     ).toBeInTheDocument();
-    expect(screen.getByText(/genau getroffen/)).toBeInTheDocument();
+    expect(screen.getByText(/spot on/)).toBeInTheDocument();
     expect(
       screen.getByText(/A Proper Newe Booke of Cokerye/),
     ).toBeInTheDocument();
     expect(pointsText()).toContain("1000");
+    expect(document.body.textContent).not.toContain("One hint");
   });
 
-  test("an opened hint costs 120 points", () => {
+  test("a guess that is too late hides the answer and shows the earlier clue", () => {
     render(<App />);
-    fireEvent.click(
-      screen.getByRole("button", { name: /Zutatendaten öffnen/ }),
-    );
+    pick(1600);
+    fireEvent.click(screen.getByRole("button", { name: "Guess 1600–1609" }));
+
     expect(
-      screen.getByText(/Keine Zutat stammt aus Amerika/),
+      screen.getByRole("heading", { name: /1600–1609 is 5 decades too late/ }),
     ).toBeInTheDocument();
+    expect(
+      screen.getByText(/No ingredient on this table comes from the Americas/),
+    ).toBeInTheDocument();
+    expect(document.body.textContent).not.toContain("Prune tart");
 
-    fireEvent.click(screen.getByRole("button", { name: "1550 bis 1559" }));
-    fireEvent.click(screen.getByRole("button", { name: "Tipp abgeben" }));
+    pick(1550);
+    fireEvent.click(
+      screen.getByRole("button", { name: "Guess again 1550–1559" }),
+    );
     expect(pointsText()).toContain("880");
+    expect(screen.getByText(/1 hint shown, −120 points/)).toBeInTheDocument();
   });
 
-  test("a guess a decade off pays 850, a wrong century pays nothing", () => {
+  test("a guess that is too early gets the later clue", () => {
     render(<App />);
-    fireEvent.click(screen.getByRole("button", { name: "1560 bis 1569" }));
-    fireEvent.click(screen.getByRole("button", { name: "Tipp abgeben" }));
-    expect(screen.getByText(/ein Jahrzehnt daneben/)).toBeInTheDocument();
-    expect(pointsText()).toContain("850");
+    pick(1500);
+    fireEvent.click(screen.getByRole("button", { name: "Guess 1500–1509" }));
 
-    fireEvent.click(screen.getByRole("button", { name: "Nächstes Rezept" }));
-    fireEvent.click(screen.getByRole("button", { name: "1900 bis 1909" }));
-    fireEvent.click(screen.getByRole("button", { name: "Tipp abgeben" }));
-    expect(pointsText()).toContain("0");
+    expect(
+      screen.getByRole("heading", { name: /1500–1509 is 5 decades too early/ }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/still counted out with the spices/),
+    ).toBeInTheDocument();
+    expect(document.body.textContent).not.toContain("Prune tart");
   });
 
-  test("eight guesses end on the score screen, which can restart", () => {
+  test("eight rounds end on the score screen, which can restart", () => {
     render(<App />);
     for (let i = 0; i < 8; i++) {
-      fireEvent.click(screen.getByRole("button", { name: "1500 bis 1509" }));
-      fireEvent.click(screen.getByRole("button", { name: "Tipp abgeben" }));
+      pick(1550);
+      fireEvent.click(screen.getByRole("button", { name: /^Guess 1550/ }));
+      const retry = screen.queryByRole("button", { name: /^Guess again/ });
+      if (retry) fireEvent.click(retry);
       fireEvent.click(
         screen.getByRole("button", {
-          name: i === 7 ? "Zum Ergebnis" : "Nächstes Rezept",
+          name: i === 7 ? "See the score" : "Next recipe",
         }),
       );
     }
 
     expect(
-      screen.getByRole("heading", { name: "Deine Datierung" }),
+      screen.getByRole("heading", { name: "Your dating" }),
     ).toBeInTheDocument();
-    expect(screen.getByText(/von 8000 Punkten/)).toBeInTheDocument();
-    expect(screen.getByText("Kriegsbrot")).toBeInTheDocument();
+    expect(screen.getByText(/of 8000 points/)).toBeInTheDocument();
+    expect(screen.getByText("War bread")).toBeInTheDocument();
 
-    fireEvent.click(screen.getByRole("button", { name: "Nochmal spielen" }));
-    expect(screen.getByText("Rezept 1 von 8")).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Play again" }));
+    expect(screen.getByText("Recipe 1 of 8")).toBeInTheDocument();
   });
 });

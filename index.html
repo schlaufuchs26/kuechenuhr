@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Küchenuhr – Errate das Jahrzehnt eines historischen Rezepts</title>
-  <meta name="description" content="Acht historische Rezepte, ein verstecktes Jahrzehnt. Lies die Zutaten und den Originaltext und datiere, was auf dem Tisch steht." />
+  <title>Küchenuhr – guess the decade of a historical recipe</title>
+  <meta name="description" content="Eight historical recipes, one hidden decade each. Read the ingredients and the original wording, then place the dish on a 1500–1919 timeline." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍲</text></svg>" />
   <style>
     :root {
@@ -62,23 +62,15 @@
     .quote blockquote { font-family: var(--serif); font-style: italic; color: var(--ink-soft); font-size: 0.95rem; }
     .quote .source-note { margin-top: 8px; font-size: 0.78rem; color: var(--ink-soft); }
 
-    .hints { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-    .hint-btn { background: transparent; border: 1px dashed var(--rule); border-radius: 8px; padding: 7px 12px; font-size: 0.82rem; cursor: pointer; transition: background 0.15s, border-color 0.15s; }
-    .hint-btn:disabled { cursor: default; opacity: 0.55; }
-    .hint-btn:hover:not(:disabled) { background: var(--accent-soft); border-color: var(--accent); }
     .hint-box { margin-top: 10px; background: #fbf1e2; border: 1px solid var(--accent-soft); border-radius: 8px; padding: 10px 12px; font-size: 0.9rem; }
-    .hint-box strong { font-family: var(--serif); }
     .status .chip strong { font-family: var(--serif); font-size: 1rem; }
 
-    .grid-wrap { display: grid; gap: 6px; margin-top: 12px; border: 0; padding: 0; min-inline-size: 0; }
-    .decade-row { display: grid; grid-template-columns: 54px 1fr; align-items: center; gap: 8px; }
-    .decade-row .era { font-size: 0.72rem; color: var(--ink-soft); text-align: right; font-variant-numeric: tabular-nums; }
-    .decade-cells { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; }
-    .decade-cell { padding: 8px 0; border: 1px solid var(--rule); background: #fdf7ec; border-radius: 5px; font-family: var(--mono); font-size: 0.78rem; cursor: pointer; transition: background 0.12s, border-color 0.12s, color 0.12s; }
-    .decade-cell:hover { border-color: var(--accent); }
-    .decade-cell[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
-    .decade-cell.is-answer { background: var(--good-soft); border-color: var(--good); color: var(--good); font-weight: 700; }
-    .decade-cell.is-guess { outline: 2px solid var(--accent); outline-offset: 1px; }
+    .picker { margin-top: 12px; }
+    .decade-readout { display: block; font-family: var(--serif); font-size: clamp(1.6rem, 5vw, 2rem); font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+    .decade-slider { width: 100%; margin: 6px 0 2px; height: 30px; accent-color: var(--accent); cursor: pointer; }
+    .ticks { position: relative; height: 1.1em; margin-top: 2px; font-size: 0.72rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+    .tick { position: absolute; top: 0; white-space: nowrap; }
+    .miss { border-color: var(--accent); }
 
     .submit-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 16px; }
     .primary { background: var(--accent); color: var(--accent-ink); border: 1px solid #8d3822; border-radius: 8px; padding: 11px 22px; font-weight: 600; cursor: pointer; }
@@ -113,8 +105,6 @@
     @media (max-width: 560px) {
       body { padding: 16px 10px 48px; }
       .card { padding: 16px; }
-      .decade-row { grid-template-columns: 44px 1fr; }
-      .decade-cell { font-size: 0.68rem; padding: 9px 0; }
     }
   </style>
 </head>

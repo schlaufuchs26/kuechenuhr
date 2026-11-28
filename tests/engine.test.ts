@@ -2,7 +2,6 @@ import { describe, expect, test } from "bun:test";
 import {
   centuryLabel,
   DECADES,
-  decadeCellLabel,
   decadeLabel,
   gapInDecades,
   gapVerdict,
@@ -60,25 +59,36 @@ describe("scoreForGap", () => {
 });
 
 describe("roundPoints", () => {
-  test("subtracts every opened hint", () => {
+  test("subtracts the hint a wrong guess earned", () => {
     expect(roundPoints(1660, 1660, 0)).toBe(ROUND_VALUE);
     expect(roundPoints(1660, 1660, 1)).toBe(ROUND_VALUE - HINT_COST);
-    expect(roundPoints(1660, 1660, 3)).toBe(ROUND_VALUE - 3 * HINT_COST);
   });
 
-  test("never goes below zero, even with every hint and a far guess", () => {
-    expect(roundPoints(1500, 1910, 3)).toBe(0);
+  test("never goes below zero, even with a hint and a far guess", () => {
+    expect(roundPoints(1500, 1910, 1)).toBe(0);
   });
 
-  test("hints are worth less than the round they spoil", () => {
-    expect(3 * HINT_COST).toBeLessThan(ROUND_VALUE);
+  test("the hint costs less than the round it spoils", () => {
+    expect(HINT_COST).toBeLessThan(ROUND_VALUE);
   });
 });
 
 describe("totals and verdict", () => {
   const results: RoundResult[] = [
-    { roundId: "a", guess: 1660, answer: 1660, hintsOpened: 0, points: 1000 },
-    { roundId: "b", guess: 1740, answer: 1790, hintsOpened: 1, points: 80 },
+    {
+      roundId: "a",
+      guess: 1660,
+      answer: 1660,
+      hintsShown: 0,
+      points: 1000,
+    },
+    {
+      roundId: "b",
+      guess: 1740,
+      answer: 1790,
+      hintsShown: 1,
+      points: 80,
+    },
   ];
 
   test("sums the rounds", () => {
@@ -91,42 +101,37 @@ describe("totals and verdict", () => {
   });
 
   test("the best verdict needs a near-perfect run", () => {
-    expect(verdict(maxPoints(8), maxPoints(8)).label).toBe(
-      "Küchenhistoriker:in",
+    expect(verdict(maxPoints(8), maxPoints(8)).label).toBe("Kitchen historian");
+    expect(verdict(0, maxPoints(8)).label).toBe(
+      "Time traveller without a calendar",
     );
-    expect(verdict(0, maxPoints(8)).label).toBe("Zeitreisende:r ohne Kalender");
-    expect(verdict(4000, maxPoints(8)).label).toBe("Solide Datierung");
-    expect(verdict(5600, maxPoints(8)).label).toBe("Archivfuchs");
+    expect(verdict(4000, maxPoints(8)).label).toBe("Solid dating");
+    expect(verdict(5600, maxPoints(8)).label).toBe("Archive fox");
     expect(verdict(2400, maxPoints(8)).label).toBe(
-      "Noch im selben Jahrhundert",
+      "Same century, wrong decade",
     );
-    expect(verdict(100, 0).label).toBe("Zeitreisende:r ohne Kalender");
+    expect(verdict(100, 0).label).toBe("Time traveller without a calendar");
   });
 });
 
-describe("labels and grid", () => {
+describe("labels and range", () => {
   test("a decade label names both end years", () => {
     expect(decadeLabel(1660)).toBe("1660–1669");
   });
 
-  test("a cell shows the decade inside the century", () => {
-    expect(decadeCellLabel(1500)).toBe("00");
-    expect(decadeCellLabel(1910)).toBe("10");
-  });
-
-  test("centuries count the German way: 1500 starts the 16th", () => {
-    expect(centuryLabel(1500)).toBe("16. Jh.");
-    expect(centuryLabel(1900)).toBe("20. Jh.");
+  test("centuries count the English way: 1500 starts the 16th", () => {
+    expect(centuryLabel(1500)).toBe("16th");
+    expect(centuryLabel(1900)).toBe("20th");
   });
 
   test("describes the distance in words", () => {
-    expect(gapVerdict(0)).toBe("genau getroffen");
-    expect(gapVerdict(1)).toBe("ein Jahrzehnt daneben");
-    expect(gapVerdict(4)).toBe("4 Jahrzehnte daneben");
-    expect(gapVerdict(14)).toContain("anderes Jahrhundert");
+    expect(gapVerdict(0)).toBe("spot on");
+    expect(gapVerdict(1)).toBe("one decade off");
+    expect(gapVerdict(4)).toBe("4 decades off");
+    expect(gapVerdict(14)).toContain("another century");
   });
 
-  test("the grid runs from 1500 to 1910 in decades", () => {
+  test("the range runs from 1500 to 1910 in decades", () => {
     expect(DECADES[0]).toBe(1500);
     expect(DECADES[DECADES.length - 1]).toBe(1910);
     expect(DECADES).toHaveLength(42);

@@ -3,48 +3,38 @@ import type { RecipeRound } from "./types";
 /**
  * Eight recipes, each quoted from a public-domain edition that is linked in the
  * reveal. `decade` is the decade the recipe was first printed in, `year` the
- * edition the quote comes from; the undated Tudor print gets "um 1550".
+ * edition the quote comes from; the undated Tudor print gets "about 1550".
  */
 export const ROUNDS: RecipeRound[] = [
   {
     id: "prunes",
-    dish: "Pflaumentorte",
+    dish: "Prune tart",
     decade: 1550,
     year: 1550,
-    yearLabel: "um 1550",
+    yearLabel: "about 1550",
     source:
-      "A Proper Newe Booke of Cokerye, undatiert (um 1545–1570), Nachdruck 1913 hg. von Catherine Frances Frere",
+      "A Proper Newe Booke of Cokerye, undated (about 1545–1570), reprinted 1913 and edited by Catherine Frances Frere",
     sourceUrl: "https://archive.org/details/b21530191",
     ingredients: [
-      "Pflaumen, getrocknet",
-      "Ein Schuss Rotwein",
-      "Manchet (feines Weißbrot)",
-      "4 Eigelb",
-      "Zucker",
+      "Prunes, dried",
+      "A splash of red wine",
+      "Manchet (fine white bread)",
+      "4 egg yolks",
+      "Sugar",
     ],
     quote:
       "Take prunes and set them upon a chafer wyth a little red wyne and putte therto a manshet and let them boyle together, then drawe them thorowe a streyner with the yolkes of foure egges and season it up wyth suger and so bake it.",
-    why: "Kein einziger Bestandteil stammt aus Amerika, und Zucker ist noch eine Zutat aus dem Gewürzhandel, nicht aus dem Sack: das ist englische Küche vor dem Zuckerstrom aus der Karibik. Der Druck selbst trägt kein Datum; der Herausgeber von 1913 datiert ihn vor 1575, die Forschung um 1545.",
+    why: "Not one ingredient comes from the Americas, and the sugar is still a spice-trade luxury rather than a sack from the Caribbean: this is English cooking before the sugar flood. The print itself carries no date; the 1913 editor puts it before 1575, scholarship around 1545.",
     learn:
-      "Pflaumen kamen über Frankreich (prune) auf den englischen Tisch, Zucker war im 16. Jahrhundert ein Statussymbol, und ein 'manshet' war das feinste Brot, das eine Bäckerei hatte.",
-    hints: [
-      {
-        kind: "zutaten",
-        text: "Keine Zutat stammt aus Amerika: Tomate, Kartoffel, Vanille und Schokolade fehlen vollständig. Die Kolumbianische Tauschbörse hat die englische Küche noch nicht erreicht.",
-      },
-      {
-        kind: "technik",
-        text: "Gebacken wird in einem gemauerten Ofen ohne Thermometer; 'and so bake it' ist die ganze Anweisung. Temperaturen gibt es in diesem Buch nicht.",
-      },
-      {
-        kind: "text",
-        text: "'wyth', 'putte', 'streyner', 'suger': Tudor-Schreibung, ein Jahrhundert vor der Vereinheitlichung der englischen Rechtschreibung.",
-      },
-    ],
+      "Prunes reached the English table through France (prune), sugar was a status symbol in the sixteenth century, and a 'manshet' was the finest loaf a bakery sold.",
+    tooEarly:
+      "Sugar here is still counted out with the spices and the bread is manchet, the finest loaf a bakery sold: this kitchen belongs to the first generation of English printed cookery, not the last.",
+    tooLate:
+      "No ingredient on this table comes from the Americas: no tomato, no potato, no vanilla, no chocolate. The sugar is still a spice-trade luxury, a century before the sugar flood.",
   },
   {
     id: "posset",
-    dish: "Sack-Posset",
+    dish: "Sack posset",
     decade: 1660,
     year: 1669,
     yearLabel: "1669",
@@ -52,267 +42,197 @@ export const ROUNDS: RecipeRound[] = [
       "Sir Kenelm Digby, The Closet of the Eminently Learned Sir Kenelme Digbie Kt. Opened (1669)",
     sourceUrl: "https://archive.org/details/theclosetofsirke16441gut",
     ingredients: [
-      "2 Quart süße Sahne (ca. 2,3 l)",
-      "9–10 Eigelb und 4 Eiweiß",
-      "½ Pint Sack (Sherry)",
-      "¾ Pfund Zucker (ca. 340 g)",
-      "3–4 Muskatnüsse",
-      "Zimtstangen",
-      "Ambra (Ambergris)",
+      "2 quarts sweet cream (about 2.3 l)",
+      "9–10 egg yolks and 4 whites",
+      "½ pint of sack (sherry)",
+      "¾ pound sugar (about 340 g)",
+      "3–4 nutmegs",
+      "Cinnamon sticks",
+      "Ambergris",
     ],
     quote:
       "Boil two wine-quarts of Sweet-cream in a Possnet; ... beat the yolks of nine or ten fresh Eggs, and the whites of four with it ... let half a pint of Sack or White muscadin boil a very little ... with three quarters of a pound of Sugar, and three or four quartered Nutmegs, and as many pretty big pieces of sticks of Cinnamon.",
-    why: "Ein halbes Pfund Zucker auf zwei Liter Sahne: erst als karibischer Zucker Europa überschwemmt, wird Zucker so billig, dass man ihn löffelweise in Getränke rührt. 'Sack' ist Sherry, der im 17. Jahrhundert zum Modegetränk wird, und Ambra als Duftstoff verweist auf den Luxushandel.",
+    why: "Three quarters of a pound of sugar to two quarts of cream: sugar only gets cheap enough to spoon into a drink once Caribbean sugar floods Europe. 'Sack' is sherry, which became a fashionable drink in the seventeenth century, and ambergris as a perfume points at the luxury trade.",
     learn:
-      "Posset war das englische Nationalgetränk aus heißer Sahne mit Wein oder Ale; im 17. Jahrhundert trank man es aus einem eigenen Posset-Topf, und ein Rezept dafür gehörte in jedes Manuskript einer Hausfrau.",
-    hints: [
-      {
-        kind: "zutaten",
-        text: "Zucker in rauen Mengen: ein knappes halbes Kilo auf zwei Liter Sahne. Das ist erst möglich, als karibischer Zucker Europa überschwemmt – im späten 17. Jahrhundert.",
-      },
-      {
-        kind: "technik",
-        text: "Erhitzt wird auf einem 'chafing-dish of coals', einem Kohlenbecken am Tisch; einen Herd mit Platte gibt es nicht.",
-      },
-      {
-        kind: "text",
-        text: "'Sack' heißt Sherry, 'muscadin' ist ein süßer Muskatwein. Diese Weinnamen kommen im 17. Jahrhundert in Mode.",
-      },
-    ],
+      "Posset was England's national drink of hot cream with wine or ale; in the seventeenth century it was drunk from its own posset pot, and a recipe for it belonged in every housewife's manuscript.",
+    tooEarly:
+      "Three quarters of a pound of sugar to two quarts of cream: sugar that cheap only arrives with the Caribbean plantations, in the second half of the seventeenth century.",
+    tooLate:
+      "Sack and muscadin are the sweet wines that came into fashion with the later seventeenth-century table, and the drink is heated on a chafing dish of coals rather than on a stove.",
   },
   {
     id: "currey",
-    dish: "Curry auf indische Art",
+    dish: "Currey after the Indian way",
     decade: 1740,
     year: 1747,
     yearLabel: "1747",
     source:
-      "Hannah Glasse, The Art of Cookery Made Plain and Easy (Erstdruck 1747; hier die Ausgabe 1748)",
+      "Hannah Glasse, The Art of Cookery Made Plain and Easy (first printed 1747; the 1748 edition is quoted here)",
     sourceUrl:
       "https://archive.org/details/bim_eighteenth-century_the-art-of-cookery-made_glasse-hannah_1748",
     ingredients: [
-      "2 Hühner oder Kaninchen",
-      "3–4 kleine Zwiebeln",
-      "30 Pfefferkörner",
-      "1 großer Löffel Reis",
-      "Koriandersamen, geröstet",
-      "Salz",
-      "1 Pint Wasser",
-      "Frische Butter",
+      "2 chickens or rabbits",
+      "3–4 small onions",
+      "30 peppercorns",
+      "1 large spoonful of rice",
+      "Coriander seeds, roasted",
+      "Salt",
+      "1 pint water",
+      "Fresh butter",
     ],
     quote:
       "TAKE two Fowls or Rabbits, cut them into small Pieces, and three or four small Onions ... thirty Pepper Corns, and a large Spoonful of Rice, brown some Coriander Seeds over the Fire in a clean Shovel, and beat them to Powder ... let them stew softly till the Meat is enough.",
-    why: "Koriander, Pfeffer und Reis, aber kein Kurkuma und kein Chili: das englische 'currey' ist eine Nachahmung indischer Küche aus dem heimischen Gewürzschrank, ohne die gelbe Farbe späterer Rezepte. Es ist das erste gedruckte Curry-Rezept auf Englisch.",
+    why: "Coriander, pepper and rice, but no turmeric and no chilli: the English 'currey' is an imitation of Indian cooking made from the home spice cupboard, without the yellow colour of later recipes. It is the first curry recipe printed in English.",
     learn:
-      "'Currey' ist die anglisierte Form des tamilischen 'kari'. Hannah Glasses Rezept von 1747 ist der erste bekannte englische Curry-Text – und er ist nicht gelb, weil Kurkuma erst später dazukam.",
-    hints: [
-      {
-        kind: "zutaten",
-        text: "Kein Chili, kein Kurkuma: die Schärfe kommt aus 30 Pfefferkörnern, die Würze aus geröstetem Koriander.",
-      },
-      {
-        kind: "technik",
-        text: "Gekocht wird in einem 'Sauce-pan' über offenem Feuer; gemessen wird in Löffeln und Händen, nicht in Gramm.",
-      },
-      {
-        kind: "text",
-        text: "Langes ſ in 'ſmall' und 'ſtew': englische Bücher drucken so bis um 1800.",
-      },
-    ],
+      "'Currey' is the anglicised form of Tamil 'kari'. Hannah Glasse's recipe of 1747 is the first known English curry text, and it is not yellow, because turmeric only came in later.",
+    tooEarly:
+      "No turmeric, no chilli, no coconut: this curry is a home cook's imitation made from a London spice cupboard. Think the middle of the eighteenth century, not the century before.",
+    tooLate:
+      "Coriander, pepper and rice with no turmeric and no chilli: this is the first curry printed in English, from the middle of the eighteenth century, before the British had a kitchen in India.",
   },
   {
     id: "pompkin",
-    dish: "Pompkin (Kürbiskuchen)",
+    dish: "Pompkin (pumpkin pie)",
     decade: 1790,
     year: 1796,
     yearLabel: "1796",
     source: "Amelia Simmons, American Cookery (1796)",
     sourceUrl: "https://archive.org/details/americancookery12815gut",
     ingredients: [
-      "1 Quart gestampfter Kürbis",
-      "3 Pints Sahne",
-      "9 geschlagene Eier",
-      "Zucker",
-      "Muskatblüte (Mace)",
-      "Muskatnuss",
-      "Ingwer",
-      "Tortenteig; Variante 2 mit Melasse",
+      "1 quart stewed pumpkin",
+      "3 pints cream",
+      "9 beaten eggs",
+      "Sugar",
+      "Mace",
+      "Nutmeg",
+      "Ginger",
+      "Pie paste; variant 2 with molasses",
     ],
     quote:
       "No. 1. One quart stewed and strained, 3 pints cream, 9 beaten eggs, sugar, mace, nutmeg and ginger, laid into paste No. 7 or 3, and with a dough spur, cross and chequer it, and baked in dishes three quarters of an hour.",
-    why: "Kürbis als Tortenfüllung, Melasse als Süßungsmittel und ein Teig, der mit dem Teigrädchen kreuzweise geritzt wird: das ist die Küche Neuenglands kurz nach der Unabhängigkeit. Kein Backpulver, keine Temperaturangabe – und ein Rezept, das in englischen Büchern fehlt.",
+    why: "Pumpkin as a pie filling, molasses as the sweetener and a paste scored crosswise with a dough spur: this is New England cooking just after independence. No baking powder, no oven temperature, and a recipe English books do not have.",
     learn:
-      "Simmons' 'American Cookery' von 1796 gilt als erstes von einer Amerikanerin verfasstes Kochbuch. Sie bringt Mais, Kürbis und Melasse in die englischsprachige Küche – Zutaten, die in London niemand verwendete.",
-    hints: [
-      {
-        kind: "zutaten",
-        text: "Kürbis, Mais und Melasse sind Zutaten der amerikanischen Küche, die in englischen Kochbüchern nicht vorkommen.",
-      },
-      {
-        kind: "technik",
-        text: "Der Teig wird mit einem 'dough spur' (Teigrädchen) kreuzweise geritzt, gebacken wird nach Zeit – 'three quarters of an hour' –, nicht nach Grad.",
-      },
-      {
-        kind: "text",
-        text: "'receipt' heißt hier noch Rezept, und die Schreibweise ist die eines amerikanischen Drucks aus dem 18. Jahrhundert.",
-      },
-    ],
+      "Simmons's 'American Cookery' of 1796 counts as the first cookbook written by an American woman. She brings corn, pumpkin and molasses into English-language cooking: ingredients nobody in London used.",
+    tooEarly:
+      "Pumpkin, molasses and a paste scored with a dough spur: this is New England baking from just after the colonies became a country, not the colonial kitchen of a century before.",
+    tooLate:
+      "No baking powder, no measured cups, and a pie the English books do not have: an American book from the eighteenth century, before the cooking school and its spoons.",
   },
   {
     id: "ochra",
-    dish: "Okra-Suppe",
+    dish: "Ochra soup",
     decade: 1820,
     year: 1824,
     yearLabel: "1824",
     source: "Mary Randolph, The Virginia House-Wife (1824)",
     sourceUrl: "https://archive.org/details/thevirginiahouse12519gut",
     ingredients: [
-      "2 doppelte Hände voll junger Okra",
-      "2 gehackte Zwiebeln",
-      "1 Gallone Wasser",
-      "Lima-Bohnen",
-      "3 Cimlins (junge Kürbisse)",
-      "Huhn oder Kalbshaxe",
-      "Räucherspeck",
-      "6 Tomaten, enthäutet",
-      "Butter und Mehl zum Binden",
-      "Reis",
+      "2 double handfuls of young okra",
+      "2 chopped onions",
+      "1 gallon water",
+      "Lima beans",
+      "3 cimlins (young pumpkins)",
+      "Chicken or a veal shank",
+      "Smoked bacon",
+      "6 tomatoes, peeled",
+      "Butter and flour to bind",
+      "Rice",
     ],
     quote:
       "Get two double handsful of young ochra, wash and slice it thin, add two onions chopped fine, put it into a gallon of water ... At 12 o'clock, put in a handful of Lima beans; at half-past one o'clock, add three young cimlins ... and six tomatos, with the skin taken off.",
-    why: "Okra, Lima-Bohnen und Tomaten in einer Suppe, dazu Uhrzeiten statt Temperaturangaben: Tomaten sind in der englischsprachigen Küche erst um 1800 als Essen akzeptiert, und Okra verweist auf die Küche der Verschleppten aus Westafrika im Süden der USA.",
+    why: "Okra, lima beans and tomatoes in one pot, and clock times instead of temperatures: tomatoes were only accepted as food in English-language cooking around 1800, and okra points at the cooking of the people brought from West Africa to the American South.",
     learn:
-      "Randolphs 'Virginia House-Wife' (1824) ist eines der einflussreichsten Kochbücher des amerikanischen Südens. Afrikanische Zutaten (Okra), indigene (Lima-Bohne, Kürbis) und englische Technik treffen darin aufeinander.",
-    hints: [
-      {
-        kind: "zutaten",
-        text: "Okra ist eine afrikanische Gemüsepflanze, die über die Karibik in den Süden der USA kam; Tomaten galten dort lange als verdächtig und wurden erst um 1800 gegessen.",
-      },
-      {
-        kind: "technik",
-        text: "Gekocht wird stundenlang im Tontopf oder Eisentopf über offenem Feuer; die Uhrzeit ersetzt das Thermometer.",
-      },
-      {
-        kind: "text",
-        text: "'ochra', 'cimlins', 'tomatos': amerikanische Schreibweisen und Wörter aus dem Süden der USA.",
-      },
-    ],
+      "Randolph's 'Virginia House-Wife' (1824) is one of the most influential cookbooks of the American South. African ingredients (okra), native ones (lima bean, pumpkin) and English technique meet in it.",
+    tooEarly:
+      "Okra is an African vegetable that came to the American South through the Caribbean, and the tomatoes here are already trusted: this is southern cooking of the early nineteenth century.",
+    tooLate:
+      "The soup still measures in gallons and handsful and cooks by the clock instead of by the stove: an American house book from before the Civil War.",
   },
   {
     id: "mock-turtle",
-    dish: "Falsche Schildkrötensuppe",
+    dish: "Mock turtle soup",
     decade: 1860,
     year: 1861,
     yearLabel: "1861",
     source:
-      "Isabella Beeton, The Book of Household Management (Erstausgabe 1861; hier die Ausgabe 1869)",
+      "Isabella Beeton, The Book of Household Management (first edition 1861; the 1869 edition is quoted here)",
     sourceUrl: "https://archive.org/details/b21527805",
     ingredients: [
-      "½ Kalbskopf",
-      "½ Pfund Butter",
-      "½ Pfund magerer Schinken",
-      "Petersilie, Thymian, Majoran, Basilikum",
-      "2 Zwiebeln, 2 Schalotten, Champignons",
-      "Mehl",
-      "1 Flasche Madeira oder Sherry",
-      "Fleischklößchen (forcemeat)",
-      "Cayennepfeffer, Salz, Muskat",
-      "Saft von 1 Zitrone und 1 Sevilla-Orange",
-      "3 Quart Kraftbrühe",
+      "½ calf's head",
+      "½ pound butter",
+      "½ pound lean ham",
+      "Parsley, thyme, marjoram, basil",
+      "2 onions, 2 shallots, mushrooms",
+      "Flour",
+      "1 bottle of Madeira or sherry",
+      "Forcemeat balls",
+      "Cayenne, salt, mace",
+      "Juice of 1 lemon and 1 Seville orange",
+      "3 quarts stock",
     ],
     quote:
       "Ingredients. — ½ a calf's head, ½ lb. of butter, ½ lb. of lean ham ... a few chopped mushrooms (when obtainable), 2 shallots ... 1 bottle of Madeira or sherry, force-meat balls, cayenne, salt and mace to taste, the juice of 1 lemon and 1 Seville orange ...",
-    why: "Ein Kalbskopf spielt die Schildkröte: das Gericht ist die bürgerliche Nachahmung eines Luxusessens, für das echte Meeresschildkröten aus der Karibik importiert wurden. Madeira, forcemeat balls und Mengen für zwölf Personen sind viktorianische Haushaltsküche mit Dienerschaft.",
+    why: "A calf's head plays the turtle: the dish is the middle-class imitation of a luxury for which real sea turtles were shipped from the Caribbean. Madeira, forcemeat balls and quantities for twelve people are Victorian household cooking with servants.",
     learn:
-      "Grüne Meeresschildkröte war im 18. und 19. Jahrhundert ein Statussymbol der englischen Oberschicht; 'Mock Turtle' ist die bürgerliche Nachahmung aus Kalbfleisch. Die Schildkröte in 'Alice in Wonderland' (1865) ist genau diese Suppe.",
-    hints: [
-      {
-        kind: "zutaten",
-        text: "Ein Kalbskopf spielt die Hauptrolle: das Gericht ahmt etwas nach, das nur noch Reiche aßen – eine echte Meeresschildkröte aus der Karibik.",
-      },
-      {
-        kind: "technik",
-        text: "Stundenlanges Kochen, durch ein 'tammy' (Haarsieb) gestrichen, Mengen für zwölf Personen: ein Haushalt mit Dienerschaft.",
-      },
-      {
-        kind: "text",
-        text: "'force-meat balls', 'when obtainable', Madeira: die Kochsprache der viktorianischen Bürgerküche.",
-      },
-    ],
+      "Green sea turtle was a status symbol of the English upper class in the eighteenth and nineteenth centuries; 'mock turtle' is the middle-class imitation made from veal. The turtle in 'Alice in Wonderland' (1865) is exactly this soup.",
+    tooEarly:
+      "A calf's head standing in for green turtle, Madeira by the bottle, quantities for twelve: a Victorian household with servants, not a Georgian one.",
+    tooLate:
+      "Forcemeat balls, a tammy to strain through and a printed recipe for a household of twelve: mid-Victorian cooking, before the Edwardian kitchen.",
   },
   {
     id: "biscuit",
-    dish: "Backpulver-Brötchen",
+    dish: "Baking-powder biscuits",
     decade: 1890,
     year: 1896,
     yearLabel: "1896",
     source: "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1896)",
     sourceUrl: "https://archive.org/details/bwb_S0-CJG-167",
     ingredients: [
-      "2 Tassen Mehl",
-      "4 Teelöffel Backpulver",
-      "1 Esslöffel Schmalz",
-      "1 Esslöffel Butter",
-      "¾ Tasse Milch und Wasser",
-      "1 Teelöffel Salz",
+      "2 cups flour",
+      "4 teaspoons baking powder",
+      "1 tablespoon lard",
+      "1 tablespoon butter",
+      "¾ cup milk and water",
+      "1 teaspoon salt",
     ],
     quote:
       "2 cups flour. 1 tablespoon lard. 4 teaspoons baking powder. ¾ cup milk and water in equal parts. 1 teaspoon salt. 1 tablespoon butter. Mix dry ingredients, and sift twice.",
-    why: "Backpulver als Triebmittel, Tassen und Teelöffel statt Pfund und Unze, und die Anweisung, zweimal zu sieben: das ist die Küche der gestrichenen Messlöffel, für die Farmer berühmt wurde. Backpulver gibt es erst seit den 1850er Jahren, in jedem Laden seit den 1880ern.",
+    why: "Baking powder as the raising agent, cups and teaspoons instead of pounds and ounces, and the instruction to sift twice: this is the kitchen of the level measuring spoon, which is what Farmer became famous for. Baking powder only exists from the 1850s, and in every shop from the 1880s.",
     learn:
-      "Fannie Farmer standardisierte gestrichene Tassen und Löffel; vorher hieß '1 cup' bei jeder Köchin etwas anderes. Ihr Buch von 1896 wurde zur Bibel der amerikanischen Hausküche – und zur Grundlage der heutigen Rezeptsprache.",
-    hints: [
-      {
-        kind: "zutaten",
-        text: "Backpulver ist ein Industrieprodukt des 19. Jahrhunderts: erst nach 1850 in Dosen, in den 1880er Jahren in jedem Laden.",
-      },
-      {
-        kind: "technik",
-        text: "'bake in hot oven twelve to fifteen minutes': die Hitze wird mit Worten beschrieben, nicht in Grad.",
-      },
-      {
-        kind: "text",
-        text: "'Mix dry ingredients, and sift twice': die knappe Anweisungssprache einer Kochschule, mit Tassen und Teelöffeln.",
-      },
-    ],
+      "Fannie Farmer standardised level cups and spoons; before her, '1 cup' meant something different to every cook. Her book of 1896 became the bible of the American home kitchen, and the basis of today's recipe language.",
+    tooEarly:
+      "Baking powder by the teaspoon and flour measured in cups: the cooking-school kitchen of the late nineteenth century, not the colonial one.",
+    tooLate:
+      "The oven is still described in words, 'hot', and neither margarine nor a domestic refrigerator belongs to this kitchen yet: the end of the nineteenth century, not the twentieth.",
   },
   {
     id: "war-bread",
-    dish: "Kriegsbrot",
+    dish: "War bread",
     decade: 1910,
     year: 1918,
     yearLabel: "1918",
     source:
-      "C. Houston Goudiss und Alberta M. Goudiss, Foods That Will Win the War and How to Cook Them (1918), mit dem U.S. Food Administration",
+      "C. Houston Goudiss and Alberta M. Goudiss, Foods That Will Win the War and How to Cook Them (1918), with the U.S. Food Administration",
     sourceUrl: "https://archive.org/details/foodsthatwillwin15464gut",
     ingredients: [
-      "2 Tassen kochendes Wasser",
-      "2 Esslöffel Zucker",
-      "1½ Teelöffel Salz",
-      "¼ Tasse lauwarmes Wasser",
-      "2 Esslöffel Fett",
-      "6 Tassen Roggenmehl",
-      "1½ Tassen Vollkornweizenmehl",
-      "1 Würfel Hefe",
+      "2 cups boiling water",
+      "2 tablespoons sugar",
+      "1½ teaspoons salt",
+      "¼ cup lukewarm water",
+      "2 tablespoons fat",
+      "6 cups rye flour",
+      "1½ cups whole-wheat flour",
+      "1 cake yeast",
     ],
     quote:
       "WAR BREAD. 2 cups boiling water, 2 tablespoons sugar, 1½ teaspoons salt, ¼ cup lukewarm water, 2 tablespoons fat, 6 cups rye flour, 1½ cups whole wheat flour, 1 cake yeast.",
-    why: "Sechs Tassen Roggenmehl und kein Weißmehl: das Rezept stammt aus der Lebensmittelbewirtschaftung des Ersten Weltkriegs, als Weizen für Soldaten und Verbündete reserviert war. Rezeptbücher wie dieses sollten Haushalte dazu bringen, 'wheatless days' einzuhalten.",
+    why: "Six cups of rye flour and no white flour: the recipe comes from the food administration of the First World War, when wheat was reserved for soldiers and allies. Books like this were meant to get households to keep 'wheatless days'.",
     learn:
-      "Die U.S. Food Administration rief 1917/18 zu wheatless und meatless days auf. Dieses Buch übersetzt die Sparappelle in Rezepte – Propaganda in Kochform, gedruckt für Haushalte, nicht für Köche.",
-    hints: [
-      {
-        kind: "zutaten",
-        text: "Sechs Tassen Roggenmehl und kein Weißmehl: ein Brot, das Weizen spart.",
-      },
-      {
-        kind: "technik",
-        text: "'1 cake yeast' – Würfelhefe aus dem Laden, wie sie um 1900 üblich wurde; gebacken wird 40 Minuten im 'moderately hot oven'.",
-      },
-      {
-        kind: "text",
-        text: "'War Bread', 'Thirds Bread', 'wheatless days': der Name des Rezepts ist Programm.",
-      },
-    ],
+      "The U.S. Food Administration called for wheatless and meatless days in 1917/18. This book turns the appeals into recipes: propaganda in cooking form, printed for households rather than for cooks.",
+    tooEarly:
+      "Six cups of rye and no white flour at all: this loaf belongs to the wheatless days of the First World War, not to the rye breads of earlier centuries.",
+    tooLate:
+      "The loaf rises with a cake of compressed yeast from the shop and bakes in a 'moderately hot oven': a wartime booklet from before the gas range became the rule.",
   },
 ];
