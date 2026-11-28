@@ -1,8 +1,8 @@
 import { expect, type Page, test } from "@playwright/test";
 
 /**
- * Browser checks for what happy-dom cannot see: the slider on a phone width,
- * the reveal link, the hint that follows a wrong guess, and a full eight-round
+ * Browser checks for what happy-dom cannot see: the slider and the photo on a
+ * phone width, the reveal link, the vague miss feedback, and a full eight-round
  * run through the real CSS.
  */
 
@@ -28,6 +28,20 @@ test("the game boots on a laptop viewport without errors", async ({ page }) => {
   expect(pageErrors).toEqual([]);
 });
 
+test("the round shows a loaded photo next to the quote", async ({ page }) => {
+  await page.setViewportSize(LAPTOP);
+  await page.goto("/");
+
+  const photo = page.locator(".dish-photo");
+  await expect(photo).toBeVisible();
+  await expect(photo).toHaveAttribute("src", /\.jpg$/);
+  // The image element is visible before the bytes arrive; poll until it has
+  // decoded, so a broken photo path still fails the check.
+  await expect
+    .poll(() => photo.evaluate((img) => (img as HTMLImageElement).naturalWidth))
+    .toBeGreaterThan(0);
+});
+
 test("a guess reveals the recipe, its year and its points", async ({
   page,
 }) => {
@@ -44,9 +58,10 @@ test("a guess reveals the recipe, its year and its points", async ({
     "href",
     /archive\.org/,
   );
+  await expect(page.locator(".reveal")).not.toContainText("decades off");
 });
 
-test("a wrong guess gets a hint and a retry, not the answer", async ({
+test("a wrong guess gets a vague direction, a hint and a retry", async ({
   page,
 }) => {
   await page.setViewportSize(LAPTOP);
@@ -54,11 +69,14 @@ test("a wrong guess gets a hint and a retry, not the answer", async ({
 
   await pick(page, 1800);
   await page.getByRole("button", { name: "Guess 1800–1809" }).click();
-  await expect(page.getByRole("heading", { name: /too late/ })).toBeVisible();
+  const heading = page.getByRole("heading", { name: /That is/ });
+  await expect(heading).toHaveText("That is much too late");
+  await expect(heading).not.toContainText(/\d/);
   await expect(page.locator(".hint-box")).toContainText(
-    "No ingredient on this table comes from the Americas",
+    "Nothing in this recipe comes from the Americas",
   );
   await expect(page.getByRole("heading", { name: "Prune tart" })).toBeHidden();
+  await expect(page.locator(".dish-photo")).toBeVisible();
 
   await pick(page, 1550);
   await page.getByRole("button", { name: "Guess again 1550–1559" }).click();
@@ -66,7 +84,7 @@ test("a wrong guess gets a hint and a retry, not the answer", async ({
   await expect(page.locator(".points")).toContainText("880");
 });
 
-test("the slider fits a phone width", async ({ page }) => {
+test("the slider and the photo fit a phone width", async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 720 });
   await page.goto("/");
 
@@ -77,6 +95,7 @@ test("the slider fits a phone width", async ({ page }) => {
   expect(width.scroll).toBeLessThanOrEqual(width.inner);
   await expect(page.getByRole("slider", { name: "Decade" })).toBeVisible();
   await expect(page.locator(".decade-readout")).toHaveText("1700–1709");
+  await expect(page.locator(".dish-photo")).toBeVisible();
 });
 
 test("eight rounds end on the score screen", async ({ page }) => {

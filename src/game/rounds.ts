@@ -1,9 +1,18 @@
+import prunes from "../../photos/round-1.jpg";
+import posset from "../../photos/round-2.jpg";
+import currey from "../../photos/round-3.jpg";
+import pompkin from "../../photos/round-4.jpg";
+import ochra from "../../photos/round-5.jpg";
+import mockTurtle from "../../photos/round-6.jpg";
+import biscuit from "../../photos/round-7.jpg";
+import warBread from "../../photos/round-8.jpg";
 import type { RecipeRound } from "./types";
 
 /**
  * Eight recipes, each quoted from a public-domain edition that is linked in the
  * reveal. `decade` is the decade the recipe was first printed in, `year` the
  * edition the quote comes from; the undated Tudor print gets "about 1550".
+ * Each round shows its own photo, imported so the bundler emits it.
  */
 export const ROUNDS: RecipeRound[] = [
   {
@@ -15,22 +24,16 @@ export const ROUNDS: RecipeRound[] = [
     source:
       "A Proper Newe Booke of Cokerye, undated (about 1545–1570), reprinted 1913 and edited by Catherine Frances Frere",
     sourceUrl: "https://archive.org/details/b21530191",
-    ingredients: [
-      "Prunes, dried",
-      "A splash of red wine",
-      "Manchet (fine white bread)",
-      "4 egg yolks",
-      "Sugar",
-    ],
+    photo: prunes,
     quote:
       "Take prunes and set them upon a chafer wyth a little red wyne and putte therto a manshet and let them boyle together, then drawe them thorowe a streyner with the yolkes of foure egges and season it up wyth suger and so bake it.",
     why: "Not one ingredient comes from the Americas, and the sugar is still a spice-trade luxury rather than a sack from the Caribbean: this is English cooking before the sugar flood. The print itself carries no date; the 1913 editor puts it before 1575, scholarship around 1545.",
     learn:
       "Prunes reached the English table through France (prune), sugar was a status symbol in the sixteenth century, and a 'manshet' was the finest loaf a bakery sold.",
     tooEarly:
-      "Sugar here is still counted out with the spices and the bread is manchet, the finest loaf a bakery sold: this kitchen belongs to the first generation of English printed cookery, not the last.",
+      "The spelling is Tudor and the sugar is still counted out with the spices: this book belongs to the first generation of English printed cookery, not the last.",
     tooLate:
-      "No ingredient on this table comes from the Americas: no tomato, no potato, no vanilla, no chocolate. The sugar is still a spice-trade luxury, a century before the sugar flood.",
+      "Nothing in this recipe comes from the Americas; no tomato, no potato, no vanilla, no chocolate; and the sugar is still a spice-trade luxury rather than a sack from the Caribbean.",
   },
   {
     id: "posset",
@@ -41,15 +44,7 @@ export const ROUNDS: RecipeRound[] = [
     source:
       "Sir Kenelm Digby, The Closet of the Eminently Learned Sir Kenelme Digbie Kt. Opened (1669)",
     sourceUrl: "https://archive.org/details/theclosetofsirke16441gut",
-    ingredients: [
-      "2 quarts sweet cream (about 2.3 l)",
-      "9–10 egg yolks and 4 whites",
-      "½ pint of sack (sherry)",
-      "¾ pound sugar (about 340 g)",
-      "3–4 nutmegs",
-      "Cinnamon sticks",
-      "Ambergris",
-    ],
+    photo: posset,
     quote:
       "Boil two wine-quarts of Sweet-cream in a Possnet; ... beat the yolks of nine or ten fresh Eggs, and the whites of four with it ... let half a pint of Sack or White muscadin boil a very little ... with three quarters of a pound of Sugar, and three or four quartered Nutmegs, and as many pretty big pieces of sticks of Cinnamon.",
     why: "Three quarters of a pound of sugar to two quarts of cream: sugar only gets cheap enough to spoon into a drink once Caribbean sugar floods Europe. 'Sack' is sherry, which became a fashionable drink in the seventeenth century, and ambergris as a perfume points at the luxury trade.",
@@ -58,7 +53,7 @@ export const ROUNDS: RecipeRound[] = [
     tooEarly:
       "Three quarters of a pound of sugar to two quarts of cream: sugar that cheap only arrives with the Caribbean plantations, in the second half of the seventeenth century.",
     tooLate:
-      "Sack and muscadin are the sweet wines that came into fashion with the later seventeenth-century table, and the drink is heated on a chafing dish of coals rather than on a stove.",
+      "Sack and muscadin are the sweet wines of the later seventeenth-century table, and the drink is heated on a chafing dish of coals rather than on a stove.",
   },
   {
     id: "currey",
@@ -70,25 +65,16 @@ export const ROUNDS: RecipeRound[] = [
       "Hannah Glasse, The Art of Cookery Made Plain and Easy (first printed 1747; the 1748 edition is quoted here)",
     sourceUrl:
       "https://archive.org/details/bim_eighteenth-century_the-art-of-cookery-made_glasse-hannah_1748",
-    ingredients: [
-      "2 chickens or rabbits",
-      "3–4 small onions",
-      "30 peppercorns",
-      "1 large spoonful of rice",
-      "Coriander seeds, roasted",
-      "Salt",
-      "1 pint water",
-      "Fresh butter",
-    ],
+    photo: currey,
     quote:
       "TAKE two Fowls or Rabbits, cut them into small Pieces, and three or four small Onions ... thirty Pepper Corns, and a large Spoonful of Rice, brown some Coriander Seeds over the Fire in a clean Shovel, and beat them to Powder ... let them stew softly till the Meat is enough.",
     why: "Coriander, pepper and rice, but no turmeric and no chilli: the English 'currey' is an imitation of Indian cooking made from the home spice cupboard, without the yellow colour of later recipes. It is the first curry recipe printed in English.",
     learn:
       "'Currey' is the anglicised form of Tamil 'kari'. Hannah Glasse's recipe of 1747 is the first known English curry text, and it is not yellow, because turmeric only came in later.",
     tooEarly:
-      "No turmeric, no chilli, no coconut: this curry is a home cook's imitation made from a London spice cupboard. Think the middle of the eighteenth century, not the century before.",
+      "Coriander, pepper and rice, with no turmeric and no chilli: an imitation made from a London spice cupboard, in the middle of the eighteenth century.",
     tooLate:
-      "Coriander, pepper and rice with no turmeric and no chilli: this is the first curry printed in English, from the middle of the eighteenth century, before the British had a kitchen in India.",
+      "No turmeric, no chilli, no coconut milk: this is the first curry printed in English, from before the British had a kitchen in India.",
   },
   {
     id: "pompkin",
@@ -98,25 +84,16 @@ export const ROUNDS: RecipeRound[] = [
     yearLabel: "1796",
     source: "Amelia Simmons, American Cookery (1796)",
     sourceUrl: "https://archive.org/details/americancookery12815gut",
-    ingredients: [
-      "1 quart stewed pumpkin",
-      "3 pints cream",
-      "9 beaten eggs",
-      "Sugar",
-      "Mace",
-      "Nutmeg",
-      "Ginger",
-      "Pie paste; variant 2 with molasses",
-    ],
+    photo: pompkin,
     quote:
       "No. 1. One quart stewed and strained, 3 pints cream, 9 beaten eggs, sugar, mace, nutmeg and ginger, laid into paste No. 7 or 3, and with a dough spur, cross and chequer it, and baked in dishes three quarters of an hour.",
     why: "Pumpkin as a pie filling, molasses as the sweetener and a paste scored crosswise with a dough spur: this is New England cooking just after independence. No baking powder, no oven temperature, and a recipe English books do not have.",
     learn:
       "Simmons's 'American Cookery' of 1796 counts as the first cookbook written by an American woman. She brings corn, pumpkin and molasses into English-language cooking: ingredients nobody in London used.",
     tooEarly:
-      "Pumpkin, molasses and a paste scored with a dough spur: this is New England baking from just after the colonies became a country, not the colonial kitchen of a century before.",
+      "Pumpkin as a pie filling and a paste scored with a dough spur: New England baking from just after the colonies became a country, not the colonial kitchen of a century before.",
     tooLate:
-      "No baking powder, no measured cups, and a pie the English books do not have: an American book from the eighteenth century, before the cooking school and its spoons.",
+      "No baking powder and no measured cups, and a pie the English books do not have: an American book from the eighteenth century, before the cooking school and its spoons.",
   },
   {
     id: "ochra",
@@ -126,18 +103,7 @@ export const ROUNDS: RecipeRound[] = [
     yearLabel: "1824",
     source: "Mary Randolph, The Virginia House-Wife (1824)",
     sourceUrl: "https://archive.org/details/thevirginiahouse12519gut",
-    ingredients: [
-      "2 double handfuls of young okra",
-      "2 chopped onions",
-      "1 gallon water",
-      "Lima beans",
-      "3 cimlins (young pumpkins)",
-      "Chicken or a veal shank",
-      "Smoked bacon",
-      "6 tomatoes, peeled",
-      "Butter and flour to bind",
-      "Rice",
-    ],
+    photo: ochra,
     quote:
       "Get two double handsful of young ochra, wash and slice it thin, add two onions chopped fine, put it into a gallon of water ... At 12 o'clock, put in a handful of Lima beans; at half-past one o'clock, add three young cimlins ... and six tomatos, with the skin taken off.",
     why: "Okra, lima beans and tomatoes in one pot, and clock times instead of temperatures: tomatoes were only accepted as food in English-language cooking around 1800, and okra points at the cooking of the people brought from West Africa to the American South.",
@@ -157,19 +123,7 @@ export const ROUNDS: RecipeRound[] = [
     source:
       "Isabella Beeton, The Book of Household Management (first edition 1861; the 1869 edition is quoted here)",
     sourceUrl: "https://archive.org/details/b21527805",
-    ingredients: [
-      "½ calf's head",
-      "½ pound butter",
-      "½ pound lean ham",
-      "Parsley, thyme, marjoram, basil",
-      "2 onions, 2 shallots, mushrooms",
-      "Flour",
-      "1 bottle of Madeira or sherry",
-      "Forcemeat balls",
-      "Cayenne, salt, mace",
-      "Juice of 1 lemon and 1 Seville orange",
-      "3 quarts stock",
-    ],
+    photo: mockTurtle,
     quote:
       "Ingredients. — ½ a calf's head, ½ lb. of butter, ½ lb. of lean ham ... a few chopped mushrooms (when obtainable), 2 shallots ... 1 bottle of Madeira or sherry, force-meat balls, cayenne, salt and mace to taste, the juice of 1 lemon and 1 Seville orange ...",
     why: "A calf's head plays the turtle: the dish is the middle-class imitation of a luxury for which real sea turtles were shipped from the Caribbean. Madeira, forcemeat balls and quantities for twelve people are Victorian household cooking with servants.",
@@ -178,7 +132,7 @@ export const ROUNDS: RecipeRound[] = [
     tooEarly:
       "A calf's head standing in for green turtle, Madeira by the bottle, quantities for twelve: a Victorian household with servants, not a Georgian one.",
     tooLate:
-      "Forcemeat balls, a tammy to strain through and a printed recipe for a household of twelve: mid-Victorian cooking, before the Edwardian kitchen.",
+      "Nothing here comes from a tin or a packet, and a whole bottle of Madeira goes into a soup for twelve: mid-Victorian cooking, before the Edwardian kitchen.",
   },
   {
     id: "biscuit",
@@ -188,14 +142,7 @@ export const ROUNDS: RecipeRound[] = [
     yearLabel: "1896",
     source: "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1896)",
     sourceUrl: "https://archive.org/details/bwb_S0-CJG-167",
-    ingredients: [
-      "2 cups flour",
-      "4 teaspoons baking powder",
-      "1 tablespoon lard",
-      "1 tablespoon butter",
-      "¾ cup milk and water",
-      "1 teaspoon salt",
-    ],
+    photo: biscuit,
     quote:
       "2 cups flour. 1 tablespoon lard. 4 teaspoons baking powder. ¾ cup milk and water in equal parts. 1 teaspoon salt. 1 tablespoon butter. Mix dry ingredients, and sift twice.",
     why: "Baking powder as the raising agent, cups and teaspoons instead of pounds and ounces, and the instruction to sift twice: this is the kitchen of the level measuring spoon, which is what Farmer became famous for. Baking powder only exists from the 1850s, and in every shop from the 1880s.",
@@ -204,7 +151,7 @@ export const ROUNDS: RecipeRound[] = [
     tooEarly:
       "Baking powder by the teaspoon and flour measured in cups: the cooking-school kitchen of the late nineteenth century, not the colonial one.",
     tooLate:
-      "The oven is still described in words, 'hot', and neither margarine nor a domestic refrigerator belongs to this kitchen yet: the end of the nineteenth century, not the twentieth.",
+      "The recipe spells out every step in a cook's plain prose and still measures in cups rather than weighed pounds: a nineteenth-century cooking-school book, not a twentieth-century package.",
   },
   {
     id: "war-bread",
@@ -215,24 +162,15 @@ export const ROUNDS: RecipeRound[] = [
     source:
       "C. Houston Goudiss and Alberta M. Goudiss, Foods That Will Win the War and How to Cook Them (1918), with the U.S. Food Administration",
     sourceUrl: "https://archive.org/details/foodsthatwillwin15464gut",
-    ingredients: [
-      "2 cups boiling water",
-      "2 tablespoons sugar",
-      "1½ teaspoons salt",
-      "¼ cup lukewarm water",
-      "2 tablespoons fat",
-      "6 cups rye flour",
-      "1½ cups whole-wheat flour",
-      "1 cake yeast",
-    ],
+    photo: warBread,
     quote:
       "WAR BREAD. 2 cups boiling water, 2 tablespoons sugar, 1½ teaspoons salt, ¼ cup lukewarm water, 2 tablespoons fat, 6 cups rye flour, 1½ cups whole wheat flour, 1 cake yeast.",
     why: "Six cups of rye flour and no white flour: the recipe comes from the food administration of the First World War, when wheat was reserved for soldiers and allies. Books like this were meant to get households to keep 'wheatless days'.",
     learn:
       "The U.S. Food Administration called for wheatless and meatless days in 1917/18. This book turns the appeals into recipes: propaganda in cooking form, printed for households rather than for cooks.",
     tooEarly:
-      "Six cups of rye and no white flour at all: this loaf belongs to the wheatless days of the First World War, not to the rye breads of earlier centuries.",
+      "Six cups of rye flour and no white flour at all: this loaf belongs to the wheatless days of the First World War, not to the rye breads of earlier centuries.",
     tooLate:
-      "The loaf rises with a cake of compressed yeast from the shop and bakes in a 'moderately hot oven': a wartime booklet from before the gas range became the rule.",
+      "A cake of yeast from the shop and everything measured in cups: a wartime household booklet from before the gas range became the rule.",
   },
 ];

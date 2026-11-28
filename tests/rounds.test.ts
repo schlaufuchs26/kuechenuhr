@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+import { existsSync } from "node:fs";
 import { isGridDecade } from "../src/game/engine";
 import { ROUNDS } from "../src/game/rounds";
 
@@ -34,14 +35,23 @@ describe("the round data", () => {
     }
   });
 
-  test("never lets the recipe or its hint name the answer", () => {
+  test("shows a photo per round, and the file is in the repo", () => {
+    const photos = ROUNDS.map((round) => round.photo);
+    expect(new Set(photos).size).toBe(ROUNDS.length);
     for (const round of ROUNDS) {
-      const shown = [
-        ...round.ingredients,
-        round.quote,
-        round.tooEarly,
-        round.tooLate,
-      ].join(" ");
+      expect(existsSync(round.photo)).toBe(true);
+      // The asset URL sits in plain sight, so the file name must not name the
+      // dish or the answer.
+      const url = round.photo.toLowerCase();
+      expect(url).not.toContain(round.id);
+      expect(url).not.toContain(String(round.year));
+      expect(url).not.toContain(String(round.decade));
+    }
+  });
+
+  test("never lets the quote or its hint name the answer", () => {
+    for (const round of ROUNDS) {
+      const shown = [round.quote, round.tooEarly, round.tooLate].join(" ");
       expect(shown).not.toContain(String(round.year));
       expect(shown).not.toContain(String(round.decade));
       expect(shown).not.toContain(String(round.decade + 9));
@@ -55,7 +65,7 @@ describe("the round data", () => {
       expect(round.sourceUrl.startsWith("https://")).toBe(true);
       expect(round.why.length).toBeGreaterThan(80);
       expect(round.learn.length).toBeGreaterThan(80);
-      expect(round.ingredients.length).toBeGreaterThanOrEqual(5);
+      expect(round.quote.length).toBeGreaterThan(120);
     }
   });
 

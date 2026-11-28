@@ -1,9 +1,4 @@
-import {
-  decadeLabel,
-  gapInDecades,
-  gapVerdict,
-  HINT_COST,
-} from "../game/engine";
+import { decadeLabel, HINT_COST } from "../game/engine";
 import type { RecipeRound, RoundResult } from "../game/types";
 
 interface Props {
@@ -14,7 +9,6 @@ interface Props {
 }
 
 export function Reveal({ round, result, isLast, onNext }: Props) {
-  const gap = gapInDecades(result.guess, round.decade);
   return (
     <section className="card reveal" aria-labelledby="reveal-heading">
       <div className="reveal-head">
@@ -26,7 +20,7 @@ export function Reveal({ round, result, isLast, onNext }: Props) {
       <h3 id="reveal-heading">{round.dish}</h3>
       <p>
         <strong>{round.yearLabel}</strong> · {decadeLabel(round.decade)} · your
-        guess: {decadeLabel(result.guess)} ({gapVerdict(gap)})
+        guess: {decadeLabel(result.guess)}
       </p>
       {result.hintsShown > 0 ? (
         <p className="hintline">

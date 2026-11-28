@@ -107,10 +107,24 @@ export function verdict(total: number, max: number): Verdict {
   };
 }
 
-/** One line under a round in the reveal and the score table. */
-export function gapVerdict(gap: number): string {
-  if (gap === 0) return "spot on";
-  if (gap === 1) return "one decade off";
-  if (gap <= 10) return `${gap} decades off`;
-  return `${gap} decades off, another century`;
+/** What a wrong guess is told: a vague direction, never the distance. */
+type MissDirection =
+  | "close"
+  | "a little too early"
+  | "a little too late"
+  | "much too early"
+  | "much too late";
+
+/**
+ * The words a miss earns (Evan, 2026-11-28: "just say more vaguely how far off
+ * you are"). A count of decades or years hands the answer to the player, so
+ * the neighbouring decade is "close", a few decades are "a little", the rest
+ * "much"; the direction alone comes from which side of the answer the guess
+ * fell on.
+ */
+export function missDirection(guess: number, answer: number): MissDirection {
+  const gap = gapInDecades(guess, answer);
+  if (gap <= 1) return "close";
+  const size = gap <= 3 ? "a little" : "much";
+  return `${size} too ${guess < answer ? "early" : "late"}`;
 }

@@ -4,10 +4,10 @@ import {
   DECADES,
   decadeLabel,
   gapInDecades,
-  gapVerdict,
   HINT_COST,
   isGridDecade,
   maxPoints,
+  missDirection,
   ROUND_VALUE,
   roundPoints,
   scoreForGap,
@@ -114,6 +114,30 @@ describe("totals and verdict", () => {
   });
 });
 
+describe("missDirection", () => {
+  test("calls the neighbouring decade close, on either side", () => {
+    expect(missDirection(1740, 1740)).toBe("close");
+    expect(missDirection(1730, 1740)).toBe("close");
+    expect(missDirection(1750, 1740)).toBe("close");
+  });
+
+  test("splits a few decades from a long way off, and keeps the side", () => {
+    expect(missDirection(1720, 1740)).toBe("a little too early");
+    expect(missDirection(1710, 1740)).toBe("a little too early");
+    expect(missDirection(1700, 1740)).toBe("much too early");
+    expect(missDirection(1760, 1740)).toBe("a little too late");
+    expect(missDirection(1800, 1740)).toBe("much too late");
+  });
+
+  test("never names a number, so a miss cannot be measured", () => {
+    for (let guess = 1500; guess <= 1910; guess += 10) {
+      for (const answer of [1500, 1660, 1740, 1910]) {
+        expect(missDirection(guess, answer)).not.toMatch(/\d/);
+      }
+    }
+  });
+});
+
 describe("labels and range", () => {
   test("a decade label names both end years", () => {
     expect(decadeLabel(1660)).toBe("1660–1669");
@@ -122,13 +146,6 @@ describe("labels and range", () => {
   test("centuries count the English way: 1500 starts the 16th", () => {
     expect(centuryLabel(1500)).toBe("16th");
     expect(centuryLabel(1900)).toBe("20th");
-  });
-
-  test("describes the distance in words", () => {
-    expect(gapVerdict(0)).toBe("spot on");
-    expect(gapVerdict(1)).toBe("one decade off");
-    expect(gapVerdict(4)).toBe("4 decades off");
-    expect(gapVerdict(14)).toContain("another century");
   });
 
   test("the range runs from 1500 to 1910 in decades", () => {
