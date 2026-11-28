@@ -1,7 +1,7 @@
 {
-  "name": "frontend-template",
+  "name": "kuechenuhr",
   "version": "0.1.0",
-  "description": "Minimal Bun + TypeScript + React template for web projects",
+  "description": "Küchenuhr: rate das Jahrzehnt eines historischen Rezepts an Zutaten und Originaltext",
   "type": "module",
   "scripts": {
     "dev": "bun index.html",
