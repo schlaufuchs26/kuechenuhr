@@ -8,20 +8,23 @@ Live: https://schlaufuchs26.github.io/kuechenuhr/
 
 ## How it plays
 
-- Eight rounds. Each shows a recipe as a modern German ingredient list plus a
-  short quote from the original text; the dish name and the year stay hidden.
-- The answer grid runs from 1500 to 1919 in decades. One guess per round.
+- Eight rounds. Each shows a recipe as a modern ingredient list plus a short
+  quote from the original text; the dish name and the year stay hidden.
+- A slider runs from 1500 to 1919 in decades, and its readout is the decade it
+  stands on. One click on "Guess" locks the decade in.
 - The guess is paid by its distance: exact 1000, one decade off 850, two 650,
   three 450, four to five 200, six to ten 80, further nothing.
-- Three hints per round, 120 points each: ingredient dates, kitchen technique,
-  a trace in the text. The reveal names the dish, the year, the edition, why
-  the recipe can be dated, and the fact worth keeping.
+- A wrong guess never reveals the answer. It shows one hint, chosen by the
+  direction of the miss (the evidence that the dish is later, or earlier, than
+  the guess), costs 120 points and earns one second guess. A correct guess sees
+  no hint at all. The reveal names the dish, the year, the edition, why the
+  recipe can be dated, and the fact worth keeping.
 
 ## Two independent inference routes
 
 Both are named in the game; the first one needs no specialist knowledge.
 
-1. **Ingredient anachronisms.** The collapsible "Spickzettel" lists when
+1. **Ingredient anachronisms.** The collapsible cheat sheet lists when
    ingredients reached European kitchens. Nobody in 1545 cooked with a tomato
    (Europe from about 1550), a potato (about 1570, on the plate much later) or
    baking powder (about 1850). Sugar in bulk only becomes ordinary once
@@ -41,7 +44,7 @@ Both are named in the game; the first one needs no specialist knowledge.
 The eight recipes are quoted from public-domain editions; every reveal links
 the scan it came from (archive.org copies of the Project Gutenberg texts and of
 the British Library scans). The Tudor print carries no date, so its card says
-"um 1550" and the reveal explains the editor's argument. Ingredient arrival
+"about 1550" and the reveal explains the editor's argument. Ingredient arrival
 dates in the reference card are rounded "about" dates, enough to rule centuries
 out, not to date a dish exactly.
 

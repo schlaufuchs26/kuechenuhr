@@ -1,51 +1,61 @@
-import { decadeLabel, gapInDecades, gapVerdict } from "../game/engine";
-import type { RecipeRound } from "../game/types";
+import {
+  decadeLabel,
+  gapInDecades,
+  gapVerdict,
+  HINT_COST,
+} from "../game/engine";
+import type { RecipeRound, RoundResult } from "../game/types";
 
 interface Props {
   round: RecipeRound;
-  guess: number;
-  points: number;
+  result: RoundResult;
   isLast: boolean;
   onNext: () => void;
 }
 
-export function Reveal({ round, guess, points, isLast, onNext }: Props) {
-  const gap = gapInDecades(guess, round.decade);
+export function Reveal({ round, result, isLast, onNext }: Props) {
+  const gap = gapInDecades(result.guess, round.decade);
   return (
     <section className="card reveal" aria-labelledby="reveal-heading">
       <div className="reveal-head">
-        <span className="eyebrow">Aufgelöst</span>
+        <span className="eyebrow">Revealed</span>
         <span className="points">
-          {points} <small>Punkte</small>
+          {result.points} <small>points</small>
         </span>
       </div>
       <h3 id="reveal-heading">{round.dish}</h3>
       <p>
-        <strong>{round.yearLabel}</strong> · {decadeLabel(round.decade)} · dein
-        Tipp: {decadeLabel(guess)} ({gapVerdict(gap)})
+        <strong>{round.yearLabel}</strong> · {decadeLabel(round.decade)} · your
+        guess: {decadeLabel(result.guess)} ({gapVerdict(gap)})
       </p>
+      {result.hintsShown > 0 ? (
+        <p className="hintline">
+          {result.hintsShown} hint{result.hintsShown === 1 ? "" : "s"} shown, −
+          {result.hintsShown * HINT_COST} points.
+        </p>
+      ) : null}
       <dl>
         <div>
-          <dt>Was daran datiert</dt>
+          <dt>What dates it</dt>
           <dd>{round.why}</dd>
         </div>
         <div>
-          <dt>Was du mitnimmst</dt>
+          <dt>What you take away</dt>
           <dd>{round.learn}</dd>
         </div>
         <div>
-          <dt>Quelle</dt>
+          <dt>Source</dt>
           <dd>
             {round.source} ·{" "}
             <a href={round.sourceUrl} target="_blank" rel="noreferrer">
-              Digitalisat
+              Scan
             </a>
           </dd>
         </div>
       </dl>
       <div className="submit-row">
         <button type="button" className="primary" onClick={onNext}>
-          {isLast ? "Zum Ergebnis" : "Nächstes Rezept"}
+          {isLast ? "See the score" : "Next recipe"}
         </button>
       </div>
     </section>

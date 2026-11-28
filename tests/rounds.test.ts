@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { HINT_COST, isGridDecade } from "../src/game/engine";
+import { isGridDecade } from "../src/game/engine";
 import { ROUNDS } from "../src/game/rounds";
 
 describe("the round data", () => {
@@ -16,7 +16,7 @@ describe("the round data", () => {
 
   test("keeps the exact year inside its decade, unless the print is undated", () => {
     for (const round of ROUNDS) {
-      if (round.yearLabel.startsWith("um")) continue;
+      if (round.yearLabel.startsWith("about")) continue;
       expect(round.year).toBeGreaterThanOrEqual(round.decade);
       expect(round.year).toBeLessThanOrEqual(round.decade + 9);
     }
@@ -26,24 +26,26 @@ describe("the round data", () => {
     expect(new Set(ROUNDS.map((r) => r.decade)).size).toBe(ROUNDS.length);
   });
 
-  test("gives every round three hints, one per route, at the standard cost", () => {
+  test("gives every round one hint per direction, both pointing the way", () => {
     for (const round of ROUNDS) {
-      expect(round.hints).toHaveLength(3);
-      expect(new Set(round.hints.map((h) => h.kind)).size).toBe(3);
-      for (const hint of round.hints) {
-        expect(hint.text.length).toBeGreaterThan(40);
-      }
-      expect(HINT_COST).toBeGreaterThan(0);
+      expect(round.tooEarly.length).toBeGreaterThan(60);
+      expect(round.tooLate.length).toBeGreaterThan(60);
+      expect(round.tooEarly).not.toBe(round.tooLate);
     }
   });
 
-  test("never lets the recipe itself name the answer", () => {
+  test("never lets the recipe or its hint name the answer", () => {
     for (const round of ROUNDS) {
-      const visible = [...round.ingredients, round.quote].join(" ");
-      expect(visible).not.toContain(String(round.year));
-      expect(visible).not.toContain(String(round.decade));
-      expect(visible.toLowerCase()).not.toContain("jahrhundert");
-      expect(visible).not.toContain(String(round.decade + 9));
+      const shown = [
+        ...round.ingredients,
+        round.quote,
+        round.tooEarly,
+        round.tooLate,
+      ].join(" ");
+      expect(shown).not.toContain(String(round.year));
+      expect(shown).not.toContain(String(round.decade));
+      expect(shown).not.toContain(String(round.decade + 9));
+      expect(shown.toLowerCase()).not.toContain("jahrhundert");
     }
   });
 

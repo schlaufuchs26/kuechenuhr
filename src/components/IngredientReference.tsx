@@ -3,11 +3,11 @@ import { INGREDIENT_TIMELINE } from "../game/ingredients";
 export function IngredientReference() {
   return (
     <details className="card reference">
-      <summary>Spickzettel: wann kam was in die Küche?</summary>
+      <summary>Cheat sheet: when did it reach the kitchen?</summary>
       <p className="hintline" style={{ marginTop: 8 }}>
-        Der Weg ohne Fachwissen: Prüfe, welche Zutat es zu welcher Zeit
-        überhaupt gab. Wer Tomaten sieht, ist nach 1550; wer Backpulver sieht,
-        nach 1850.
+        The route that needs no specialist knowledge: check which ingredients
+        even existed at the time. A tomato means after 1550; baking powder means
+        after 1850.
       </p>
       <ul>
         {INGREDIENT_TIMELINE.map((entry) => (

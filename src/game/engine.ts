@@ -1,10 +1,10 @@
 import type { RoundResult } from "./types";
 
-/** Full value of a round before hints. */
+/** Full value of a round before a hint. */
 export const ROUND_VALUE = 1000;
-/** What one opened hint costs. */
+/** What the hint shown after a wrong guess costs. */
 export const HINT_COST = 120;
-/** The answer grid: 1500 to 1919 in decade steps. */
+/** The answer range: 1500 to 1919 in decade steps. */
 const GRID_START = 1500;
 const GRID_END = 1910;
 const GRID_STEP = 10;
@@ -16,19 +16,14 @@ export const DECADES: number[] = Array.from(
 
 export const CENTURIES: number[] = [1500, 1600, 1700, 1800, 1900];
 
-/** "1660–1669": unambiguous, and short enough for a button label. */
+/** "1660–1669": unambiguous, and short enough for the slider readout. */
 export function decadeLabel(decade: number): string {
   return `${decade}–${decade + 9}`;
 }
 
-/** The two digits a grid cell shows; the century lives in the row label. */
-export function decadeCellLabel(decade: number): string {
-  return String(decade % 100).padStart(2, "0");
-}
-
-/** "16. Jh." for the row that starts in 1500 (German counting: 1500–1599). */
+/** "16th" for the tick under the slider that starts at 1500. */
 export function centuryLabel(century: number): string {
-  return `${Number(String(century).slice(0, 2)) + 1}. Jh.`;
+  return `${Number(String(century).slice(0, 2)) + 1}th`;
 }
 
 export function isGridDecade(value: number): boolean {
@@ -56,14 +51,14 @@ export function scoreForGap(gap: number): number {
   return 0;
 }
 
-/** Points for one round: the ladder minus what the hints cost, never below 0. */
+/** Points for one round: the ladder minus the hint, never below 0. */
 export function roundPoints(
   guess: number,
   answer: number,
-  hintsOpened: number,
+  hintsShown: number,
 ): number {
   const base = scoreForGap(gapInDecades(guess, answer));
-  const cost = HINT_COST * Math.max(0, Math.round(hintsOpened));
+  const cost = HINT_COST * Math.max(0, Math.round(hintsShown));
   return Math.max(0, base - cost);
 }
 
@@ -84,38 +79,38 @@ export function verdict(total: number, max: number): Verdict {
   const share = max === 0 ? 0 : total / max;
   if (share >= 0.85) {
     return {
-      label: "Küchenhistoriker:in",
-      text: "Du datierst wie eine Archivarin: Zutaten, Sprache und Technik lesen sich für dich wie ein Kalender.",
+      label: "Kitchen historian",
+      text: "You date a dish like an archivist: ingredients, spelling and technique read like a calendar to you.",
     };
   }
   if (share >= 0.65) {
     return {
-      label: "Archivfuchs",
-      text: "Sicher durch die Jahrhunderte. Ein paar Rezepte haben dich um Jahrzehnte hereingelegt, aber die Spur war meistens heiß.",
+      label: "Archive fox",
+      text: "Steady through the centuries. A few recipes caught you out by decades, but the trail was usually warm.",
     };
   }
   if (share >= 0.42) {
     return {
-      label: "Solide Datierung",
-      text: "Die grobe Richtung stimmt. Die Neue Welt und das Backpulver sind die zwei Hebel, an denen noch Punkte liegen.",
+      label: "Solid dating",
+      text: "The rough direction is right. The New World and baking powder are where the points you missed are hiding.",
     };
   }
   if (share >= 0.2) {
     return {
-      label: "Noch im selben Jahrhundert",
-      text: "Du triffst das Jahrhundert oft, das Jahrzehnt selten. Schau im Spickzettel nach, wann Tomate, Zucker und Backpulver kamen.",
+      label: "Same century, wrong decade",
+      text: "You often get the century and rarely the decade. Check the cheat sheet for when tomato, sugar and baking powder arrived.",
     };
   }
   return {
-    label: "Zeitreisende:r ohne Kalender",
-    text: "Alles daneben, aber das ist der Anfang: Die Auflösungen sind die halbe Miete. Zweiter Durchgang?",
+    label: "Time traveller without a calendar",
+    text: "All wrong, but that is a start: the reveals are half the game. Another round?",
   };
 }
 
 /** One line under a round in the reveal and the score table. */
 export function gapVerdict(gap: number): string {
-  if (gap === 0) return "genau getroffen";
-  if (gap === 1) return "ein Jahrzehnt daneben";
-  if (gap <= 10) return `${gap} Jahrzehnte daneben`;
-  return `${gap} Jahrzehnte daneben, anderes Jahrhundert`;
+  if (gap === 0) return "spot on";
+  if (gap === 1) return "one decade off";
+  if (gap <= 10) return `${gap} decades off`;
+  return `${gap} decades off, another century`;
 }
