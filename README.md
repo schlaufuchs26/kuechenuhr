@@ -61,8 +61,9 @@ bun scripts/nightly.ts status
   edition year, in digits or as a roman numeral.
 - `no-self-date`; the quote names neither the year, the decade, its end nor a
   century word.
-- `photo-clean`; the vision model's note starts with `CLEAN` (no modern object,
-  no lettering) and the photo is in `photos/`.
+- `photo-clean`; the vision model's note starts with `CLEAN` (a plain surface,
+  no lettering, no people, no modern appliance or packaged product, no period
+  prop; a plain modern plate is fine) and the photo is in `photos/`.
 - `shape`; the round carries every field, a kebab-case id, a decade on the
   grid, and prose long enough to be worth reading.
 
