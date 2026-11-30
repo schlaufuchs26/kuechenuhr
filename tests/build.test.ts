@@ -42,8 +42,18 @@ describe("build script", () => {
       expect(code).not.toContain("process.env");
       // react-dom.development is only part of React's dev build.
       expect(code).not.toContain("react-dom.development");
+      // The public bundle carries the accepted pool only: a candidate's
+      // fields or a gate name would mean the moderation data shipped.
+      expect(code).not.toContain("visionNote");
+      expect(code).not.toContain("proposedAt");
+      expect(code).not.toContain("quote-in-source");
     }
     // The dev bundle measured ~975 kB; production sits near 186 kB.
     expect(bytes).toBeLessThan(400_000);
+
+    const styles = [
+      ...new Glob("*.css").scanSync({ cwd: join(repoRoot, "dist") }),
+    ];
+    expect(styles.length).toBeGreaterThan(0);
   });
 });
