@@ -13,7 +13,9 @@ export function ScoreScreen({ results, rounds, onRestart }: Props) {
   const v = verdict(total, max);
   return (
     <section className="card" aria-labelledby="score-heading">
-      <span className="eyebrow">Eight recipes, eight decades</span>
+      <span className="eyebrow">
+        {rounds.length} recipes, {rounds.length} decades
+      </span>
       <h2 id="score-heading">Your dating</h2>
       <table className="score-table">
         <thead>

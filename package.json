@@ -5,6 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "bun index.html",
+    "dev:moderate": "bun scripts/dev-server.ts",
+    "nightly": "bun scripts/nightly.ts",
+    "assets": "bun scripts/nightly.ts assets",
     "build": "rm -rf dist && bun build index.html --outdir dist/ --target browser --minify --define 'process.env.NODE_ENV=\"production\"'",
     "start": "bun index.html",
     "tsc": "tsc --pretty --noEmit",

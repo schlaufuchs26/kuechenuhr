@@ -4,11 +4,12 @@ import type { RecipeRound, RoundResult } from "../game/types";
 interface Props {
   round: RecipeRound;
   result: RoundResult;
-  isLast: boolean;
-  onNext: () => void;
+  /** The moderation build has no next round of its own: it omits the button. */
+  nextLabel?: string;
+  onNext?: () => void;
 }
 
-export function Reveal({ round, result, isLast, onNext }: Props) {
+export function Reveal({ round, result, nextLabel, onNext }: Props) {
   return (
     <section className="card reveal" aria-labelledby="reveal-heading">
       <div className="reveal-head">
@@ -47,11 +48,13 @@ export function Reveal({ round, result, isLast, onNext }: Props) {
           </dd>
         </div>
       </dl>
-      <div className="submit-row">
-        <button type="button" className="primary" onClick={onNext}>
-          {isLast ? "See the score" : "Next recipe"}
-        </button>
-      </div>
+      {nextLabel && onNext ? (
+        <div className="submit-row">
+          <button type="button" className="primary" onClick={onNext}>
+            {nextLabel}
+          </button>
+        </div>
+      ) : null}
     </section>
   );
 }

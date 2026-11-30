@@ -2,6 +2,9 @@
   "$schema": "https://unpkg.com/knip@6/schema.json",
   "entry": [
     "frontend.tsx",
+    "moderate.html",
+    "src/moderate.tsx",
+    "e2e/prepare-pool.ts",
     "e2e/**/*.playwright.ts",
     "tests/**/*.test.ts",
     "tests/**/*.test.tsx"

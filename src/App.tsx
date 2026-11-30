@@ -1,85 +1,63 @@
 import { useState } from "react";
-import { DecadeSlider } from "./components/DecadeSlider";
-import { IngredientReference } from "./components/IngredientReference";
-import { MissHint } from "./components/MissHint";
-import { RecipeCard } from "./components/RecipeCard";
-import { Reveal } from "./components/Reveal";
+import { RoundStage } from "./components/RoundStage";
 import { ScoreScreen } from "./components/ScoreScreen";
-import { decadeLabel, roundPoints, totalPoints } from "./game/engine";
-import { ROUNDS } from "./game/rounds";
+import { addDays, utcDay } from "./game/daily";
+import { totalPoints } from "./game/engine";
+import { FIRST_ACCEPTED_DAY, roundsFor } from "./game/publicPool";
 import type { RoundResult } from "./game/types";
 
-/** The slider's resting place: the middle of the timeline. */
-const START_DECADE = 1700;
+/** `?day=YYYY-MM-DD`, or null when the query carries no usable day. */
+export function dayFromLocation(
+  search: string = window.location.search,
+): string | null {
+  const value = new URLSearchParams(search).get("day");
+  return value && /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : null;
+}
 
-type Phase = "guess" | "missed" | "revealed";
+function writeDayToLocation(day: string, today: string): void {
+  const url = new URL(window.location.href);
+  if (day === today) url.searchParams.delete("day");
+  else url.searchParams.set("day", day);
+  window.history.replaceState(
+    null,
+    "",
+    `${url.pathname}${url.search}${url.hash}`,
+  );
+}
 
-export function App() {
+interface Props {
+  /** Tests pin the day; the page reads `?day=` and otherwise plays today. */
+  day?: string;
+}
+
+/**
+ * The public game: one day's five accepted rounds, and an archive of every
+ * earlier day (`?day=YYYY-MM-DD`). The pool it draws from is the accepted half
+ * of `src/game/pool.json`; nothing pending or refused is in the bundle.
+ */
+export function App({ day: pinnedDay }: Props = {}) {
+  const today = utcDay();
+  const first = FIRST_ACCEPTED_DAY ?? today;
+  const [day, setDay] = useState(pinnedDay ?? dayFromLocation() ?? today);
   const [roundIndex, setRoundIndex] = useState(0);
-  const [guess, setGuess] = useState(START_DECADE);
-  const [firstGuess, setFirstGuess] = useState<number | null>(null);
-  const [phase, setPhase] = useState<Phase>("guess");
   const [results, setResults] = useState<RoundResult[]>([]);
 
-  const round = ROUNDS[roundIndex];
+  const rounds = roundsFor(day);
+  const round = rounds[roundIndex];
   const score = totalPoints(results);
+
+  function changeDay(next: string) {
+    const clamped = next < first ? first : next > today ? today : next;
+    setDay(clamped);
+    setRoundIndex(0);
+    setResults([]);
+    writeDayToLocation(clamped, today);
+  }
 
   function restart() {
     setRoundIndex(0);
-    setGuess(START_DECADE);
-    setFirstGuess(null);
-    setPhase("guess");
     setResults([]);
   }
-
-  if (!round) {
-    return (
-      <main className="board">
-        <ScoreScreen results={results} rounds={ROUNDS} onRestart={restart} />
-      </main>
-    );
-  }
-
-  const last = results[results.length - 1];
-  // The handlers below outlive this render, where TypeScript stops narrowing
-  // `round`; `game` carries the narrowed type into them.
-  const game = round;
-
-  function finish(finalGuess: number, hintsShown: number) {
-    setResults([
-      ...results,
-      {
-        roundId: game.id,
-        guess: finalGuess,
-        answer: game.decade,
-        hintsShown,
-        points: roundPoints(finalGuess, game.decade, hintsShown),
-      },
-    ]);
-    setPhase("revealed");
-  }
-
-  function submit() {
-    if (phase === "guess") {
-      if (guess === game.decade) {
-        finish(guess, 0);
-        return;
-      }
-      setFirstGuess(guess);
-      setPhase("missed");
-      return;
-    }
-    if (phase === "missed") finish(guess, 1);
-  }
-
-  function next() {
-    setRoundIndex(roundIndex + 1);
-    setGuess(START_DECADE);
-    setFirstGuess(null);
-    setPhase("guess");
-  }
-
-  const missed = phase === "missed" && firstGuess !== null;
 
   return (
     <main>
@@ -89,14 +67,15 @@ export function App() {
             Küchen<span>uhr</span>
           </h1>
           <p className="tagline">
-            Eight recipes from five centuries. Which decade do they belong to?
+            Five recipes a day from five centuries. Which decade do they belong
+            to?
           </p>
         </div>
         <div className="status">
           <span className="chip">
             Recipe{" "}
             <strong>
-              {roundIndex + 1}/{ROUNDS.length}
+              {rounds.length === 0 ? 0 : roundIndex + 1}/{rounds.length}
             </strong>
           </span>
           <span className="chip">
@@ -105,51 +84,81 @@ export function App() {
         </div>
       </header>
 
+      <nav className="archive" aria-label="Archive">
+        <button
+          type="button"
+          className="archive-step"
+          onClick={() => changeDay(addDays(day, -1))}
+          disabled={day <= first}
+        >
+          ← Earlier
+        </button>
+        <label className="archive-date">
+          <span>Play</span>
+          <input
+            type="date"
+            aria-label="Play a day"
+            min={first}
+            max={today}
+            value={day}
+            onChange={(event) => changeDay(event.target.value)}
+          />
+        </label>
+        <button
+          type="button"
+          className="archive-step"
+          onClick={() => changeDay(addDays(day, 1))}
+          disabled={day >= today}
+        >
+          Later →
+        </button>
+        {day !== today ? (
+          <button
+            type="button"
+            className="archive-today"
+            onClick={() => changeDay(today)}
+          >
+            Today
+          </button>
+        ) : null}
+      </nav>
+
       <div className="board">
-        {phase === "revealed" && last ? (
-          <Reveal
+        {rounds.length === 0 ? (
+          <section className="card" aria-labelledby="empty-heading">
+            <span className="eyebrow">Nothing to play</span>
+            <h2 id="empty-heading">No recipes were accepted for {day}.</h2>
+            <p>
+              The nightly run proposes five rounds and a person accepts them in
+              the moderation build; the archive starts with the first accepted
+              round.
+            </p>
+            {day !== today ? (
+              <div className="submit-row">
+                <button
+                  type="button"
+                  className="primary"
+                  onClick={() => changeDay(today)}
+                >
+                  Play today
+                </button>
+              </div>
+            ) : null}
+          </section>
+        ) : round ? (
+          <RoundStage
+            key={`${day}:${round.id}`}
             round={round}
-            result={last}
-            isLast={roundIndex + 1 === ROUNDS.length}
-            onNext={next}
+            index={roundIndex}
+            total={rounds.length}
+            onRevealed={(result) => setResults((all) => [...all, result])}
+            onNext={() => setRoundIndex((index) => index + 1)}
+            nextLabel={
+              roundIndex + 1 === rounds.length ? "See the score" : "Next recipe"
+            }
           />
         ) : (
-          <>
-            <RecipeCard
-              round={round}
-              index={roundIndex}
-              total={ROUNDS.length}
-            />
-            {missed ? (
-              <MissHint
-                guess={firstGuess}
-                answer={round.decade}
-                hint={
-                  firstGuess < round.decade ? round.tooEarly : round.tooLate
-                }
-              />
-            ) : null}
-            <section className="card" aria-labelledby="dating-heading">
-              <span className="eyebrow">Dating</span>
-              <h2 id="dating-heading">
-                {missed
-                  ? "Where else could it sit?"
-                  : "Which decade does this recipe belong to?"}
-              </h2>
-              <DecadeSlider value={guess} onChange={setGuess} />
-              <div className="submit-row">
-                <button type="button" className="primary" onClick={submit}>
-                  {missed ? "Guess again" : "Guess"} {decadeLabel(guess)}
-                </button>
-                <span className="hintline">
-                  {missed
-                    ? `Your first guess: ${decadeLabel(firstGuess)}`
-                    : "Drag or tap the slider, then lock your decade in."}
-                </span>
-              </div>
-            </section>
-            <IngredientReference />
-          </>
+          <ScoreScreen results={results} rounds={rounds} onRestart={restart} />
         )}
       </div>
     </main>
