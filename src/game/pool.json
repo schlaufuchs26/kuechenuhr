@@ -230,6 +230,236 @@
           "detail": "CLEAN: a baked beef-steak pudding in a plain white pie dish on a neutral linen table, no lettering, no people, no modern appliance or packaged product, no period prop."
         }
       ]
+    },
+    {
+      "id": "sillibub",
+      "dish": "Sillibub",
+      "decade": 1670,
+      "year": 1672,
+      "yearLabel": "1672",
+      "source": "Hannah Woolley, The Queen-like Closet, or Rich Cabinet (second edition, 1672)",
+      "sourceUrl": "https://archive.org/details/bim_early-english-books-1641-1700_the-queen-like-closet-_wolley-hannah_1672",
+      "textUrl": "https://archive.org/download/bim_early-english-books-1641-1700_the-queen-like-closet-_wolley-hannah_1672/bim_early-english-books-1641-1700_the-queen-like-closet-_wolley-hannah_1672_djvu.txt",
+      "imprint": "1672.",
+      "photo": "photos/round-14.jpg",
+      "quote": "Take one Quart of Cream, one Pint \nand an half of Wine or Sack , the Juice \nol two Limons with ſome of the Pill, and a \nBranch of Roſemary, ſweeten it very well, \nthen put a little of this Liquor, and a little \nof the Cream into a Baſin, beat them till it \nfroth , put that Froth into the Sillibub pot, \nand ſo do til] the Cream and Wine be done, \nthen cover it cloſe, and ſet it in a cool Cel- \nlar for twelye hours, then eat it.",
+      "why": "Sack, lemon peel and rosemary beaten into cream and left to stand in a cool cellar: the wine curdles the cream, so the dish sets with no gelatine and no eggs, and the long s and the spelling 'Sillibub' belong to a still-room book of the 1670s.",
+      "learn": "A syllabub was cream curdled with sweet wine, not a whipped-cream dessert: the later version, cream whipped and laid over wine poured into a glass, is a different dish with the same name.",
+      "tooEarly": "The dish is set only by wine curdling cream, sweetened to taste and left in a cellar; there is no gelatine, no whisked white of egg and no glass of wine with cream floated on it.",
+      "tooLate": "Sack, rosemary and lemon peel are the spiced wine drinks of the still-room, and the cream is curdled in a pot and left to stand; the later syllabub is whipped cream and white wine served in a glass.",
+      "visionNote": "CLEAN: a glass of pale cream syllabub on a plain white plate on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop.",
+      "proposedAt": "2026-12-01T02:22:00.132Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 129920 of 374136 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1672 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a glass of pale cream syllabub on a plain white plate on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop."
+        }
+      ]
+    },
+    {
+      "id": "maccaroni",
+      "dish": "Maccaroni",
+      "decade": 1780,
+      "year": 1789,
+      "yearLabel": "1789",
+      "source": "John Farley, The London Art of Cookery (sixth edition, 1789)",
+      "sourceUrl": "https://archive.org/details/b2152967x",
+      "textUrl": "https://archive.org/download/b2152967x/b2152967x_djvu.txt",
+      "imprint": "St.  Paul’s  Church-Yard.  1789,",
+      "photo": "photos/round-15.jpg",
+      "quote": "HAVING  boiled  four  ounces  of  maccaroni  till  it \nbe  quite  tender,  lay  it  on  a fieve  to  drain,  and  then  put \nit  into  a toffmg-pan,  with  about  a gill  of  cream,  and  a \npiece  of  butter  rolled  in  flour.  Boil  it  five  minutes, \npour  it  on  a plate,  lay  Parmefan  cheefe  toafted  all  over \nit,  and,  as  it  foon  grows  cold,  fend  it  up  on  a water-plate",
+      "why": "Pasta boiled, drained and finished in a tossing-pan with cream, butter and toasted Parmesan, then sent up on a water-plate to keep it hot: a fashionable Italian import in an English cook's book, in the long-s OCR of an eighteenth-century edition.",
+      "learn": "In the eighteenth century macaroni was a luxury import cooked with cream and Parmesan, not the cheap baked dish of later decades; the word also named the fashionable young men who had eaten it on the Grand Tour.",
+      "tooEarly": "Parmesan and pipe macaroni are bought goods, and the dish is finished with cream in a tossing-pan: that is a kitchen trading with Italy, not one that makes its own pasta from a board of flour.",
+      "tooLate": "The pasta is boiled first and only then dressed with cream and cheese on a water-plate: no tin of tomatoes, no baking dish and no oven gratin.",
+      "visionNote": "CLEAN: baked macaroni with a cheese crust on a plain white plate on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop.",
+      "proposedAt": "2026-12-01T02:22:00.132Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 299819 of 890429 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1789 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: baked macaroni with a cheese crust on a plain white plate on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop."
+        }
+      ]
+    },
+    {
+      "id": "yorkshire-pudding",
+      "dish": "Yorkshire pudding",
+      "decade": 1800,
+      "year": 1809,
+      "yearLabel": "1809",
+      "source": "Maria Eliza Rundell, A New System of Domestic Cookery (new edition, 1809)",
+      "sourceUrl": "https://archive.org/details/b21530749",
+      "textUrl": "https://archive.org/download/b21530749/b21530749_djvu.txt",
+      "imprint": "1809.",
+      "photo": "photos/round-16.jpg",
+      "quote": "Mix  five  spoonfuls  of  flour,  with  a quart  of  milk,  and \nthree  eggs  well  beaten.  Butter  the  pan.  When  brown \nby  baking  under  the  meat,  turn  the  other  side  upwards, \nand  brown  that.  It  should  be  made  in  a square  pan, \nand  cut  into  pieces  to  come  to  table.  Set  it  over  a \nchafing-dish  at  first,  and  stir  it  some  minutes.",
+      "why": "A batter of flour, milk and eggs baked in the dripping under the roasting meat and then turned to brown the other side: the savoury pudding that took the name of the county where it cooked under a spit.",
+      "learn": "Yorkshire pudding began as a slab of batter baked under the joint, cut into squares and served with the meat; the individual puffed tins and the set order of the Sunday roast came later.",
+      "tooEarly": "The batter bakes under the meat and is turned to brown, and the pan is set over a chafing-dish at first: a coal fire with a spit and a dripping pan, not an oven with a dial.",
+      "tooLate": "Flour, milk and eggs with no raising agent, baked in the fat that falls from the roast: before the tin of baking powder and the measured cup.",
+      "visionNote": "CLEAN: a piece of golden baked batter pudding on a plain white plate on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop.",
+      "proposedAt": "2026-12-01T02:22:00.132Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 361921 of 726608 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1809 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a piece of golden baked batter pudding on a plain white plate on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop."
+        }
+      ]
+    },
+    {
+      "id": "mince-pies",
+      "dish": "Mince pies",
+      "decade": 1840,
+      "year": 1845,
+      "yearLabel": "1845",
+      "source": "Eliza Acton, Modern Cookery, in All Its Branches (1845)",
+      "sourceUrl": "https://archive.org/details/b21531857",
+      "textUrl": "https://archive.org/download/b21531857/b21531857_djvu.txt",
+      "imprint": "1845,",
+      "photo": "photos/round-17.jpg",
+      "quote": "Butter  some  tin  pattypans  well,  and  line  them  evenly \nwith  fine  puff  paste  rolled  thin ; fill  them  with  mince- \nmeat, moisten  the  edges  of  the  covers,  which  should  be \nnearly  a quarter-inch  thick,  close  the  pies  carefully, \ntrim  off  the  superfluous  paste,  make  a small  aperture  in \nthe  centre  of  the  crust  with  a fork  or  the  point  of  a \nknife,  ice  the  pies  with  cold  water  and  sifted  sugar, \n(see  page  402)  or  not,  at  pleasure,  and  bake  them  half  an \nhour  in  a well-heated  oven",
+      "why": "Small pies lined with fine puff paste in tin patty-pans, filled with mincemeat and iced with cold water and sifted sugar: a professional pastry kitchen that measures its covers to the quarter-inch and cross-refers to page 402 of its own book.",
+      "learn": "To ice a pie in this book is to brush it with cold water and dust it with sugar, not to cover it with fondant: the word moved with the sugar work, from the pastry cook to the confectioner.",
+      "tooEarly": "The paste is a fine puff paste worked in small tin patty-pans and the pies are iced with sifted sugar: refined sugar and a pastry cook's tins belong to a kitchen with a hot oven, not to a hearth with a pot.",
+      "tooLate": "The mincemeat is made beforehand and the pies bake in half an hour in a well-heated oven: no refrigerated pastry and no packet of ready-made mincemeat.",
+      "visionNote": "CLEAN: two small round mince pies with pastry lids on a plain white plate on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop.",
+      "proposedAt": "2026-12-01T02:22:00.132Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 850517 of 1490903 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1845 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: two small round mince pies with pastry lids on a plain white plate on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop."
+        }
+      ]
+    },
+    {
+      "id": "shepherds-pie",
+      "dish": "Shepherd's pie",
+      "decade": 1900,
+      "year": 1901,
+      "yearLabel": "1901",
+      "source": "Cassell and Company, Cassell's Universal Cookery Book (1901)",
+      "sourceUrl": "https://archive.org/details/b21528524",
+      "textUrl": "https://archive.org/download/b21528524/b21528524_djvu.txt",
+      "imprint": "1901",
+      "photo": "photos/round-18.jpg",
+      "quote": "Required:  two  pounds  of  meat, \nhalf-a-pint  of  canned  tomatoes,  half-a- \npound  of  fried  onions,  salt  and  black \npepper,  and  any  herbs  preferred,  four \npounds  of  potatoes,  and  some  gravy.",
+      "why": "Minced meat and fried onions under mashed potato, made from tinned meat and canned tomatoes and costed at one shilling and sixpence: a dish of the tinned-food economy, with the price printed beside the receipt.",
+      "learn": "The recipe is costed by the pound and built on canned tomatoes and tinned meat: the shepherd's pie had become a cheap way to stretch a tin rather than a way to use up a Sunday joint.",
+      "tooEarly": "The meat comes out of a tin and the tomatoes out of a can, and the cost is counted in shillings: that is a shop-bought kitchen, not one that has just killed a sheep.",
+      "tooLate": "The potato is mashed and forked over minced meat and baked until brown, with no refrigerated mince and no ready-meal tray: the dish is still made from separate ingredients.",
+      "visionNote": "CLEAN: shepherd's pie with a forked mashed potato crust in a plain white shallow dish on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop.",
+      "proposedAt": "2026-12-01T02:22:00.132Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 2026002 of 4920413 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1901 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: shepherd's pie with a forked mashed potato crust in a plain white shallow dish on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop."
+        }
+      ]
     }
   ],
   "accepted": [
