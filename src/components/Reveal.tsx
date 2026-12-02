@@ -1,4 +1,4 @@
-import { decadeLabel, HINT_COST } from "../game/engine";
+import { decadeLabel } from "../game/engine";
 import type { RecipeRound, RoundResult } from "../game/types";
 
 interface Props {
@@ -23,12 +23,6 @@ export function Reveal({ round, result, nextLabel, onNext }: Props) {
         <strong>{round.yearLabel}</strong> · {decadeLabel(round.decade)} · your
         guess: {decadeLabel(result.guess)}
       </p>
-      {result.hintsShown > 0 ? (
-        <p className="hintline">
-          {result.hintsShown} hint{result.hintsShown === 1 ? "" : "s"} shown, −
-          {result.hintsShown * HINT_COST} points.
-        </p>
-      ) : null}
       <dl>
         <div>
           <dt>What dates it</dt>

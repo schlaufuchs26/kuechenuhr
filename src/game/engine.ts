@@ -1,9 +1,7 @@
 import type { RoundResult } from "./types";
 
-/** Full value of a round before a hint. */
+/** Full value of a round. */
 export const ROUND_VALUE = 1000;
-/** What the hint shown after a wrong guess costs. */
-export const HINT_COST = 120;
 /** The answer range: 1500 to 1919 in decade steps. */
 const GRID_START = 1500;
 const GRID_END = 1910;
@@ -51,15 +49,12 @@ export function scoreForGap(gap: number): number {
   return 0;
 }
 
-/** Points for one round: the ladder minus the hint, never below 0. */
-export function roundPoints(
-  guess: number,
-  answer: number,
-  hintsShown: number,
-): number {
-  const base = scoreForGap(gapInDecades(guess, answer));
-  const cost = HINT_COST * Math.max(0, Math.round(hintsShown));
-  return Math.max(0, base - cost);
+/**
+ * Points for one round: the distance ladder alone. A round is one guess
+ * (TimeGuessr shape, Evan 2026-12-02), so nothing is subtracted from it.
+ */
+export function roundPoints(guess: number, answer: number): number {
+  return scoreForGap(gapInDecades(guess, answer));
 }
 
 export function totalPoints(results: RoundResult[]): number {
@@ -105,26 +100,4 @@ export function verdict(total: number, max: number): Verdict {
     label: "Time traveller without a calendar",
     text: "All wrong, but that is a start: the reveals are half the game. Another round?",
   };
-}
-
-/** What a wrong guess is told: a vague direction, never the distance. */
-type MissDirection =
-  | "close"
-  | "a little too early"
-  | "a little too late"
-  | "much too early"
-  | "much too late";
-
-/**
- * The words a miss earns (Evan, 2026-11-28: "just say more vaguely how far off
- * you are"). A count of decades or years hands the answer to the player, so
- * the neighbouring decade is "close", a few decades are "a little", the rest
- * "much"; the direction alone comes from which side of the answer the guess
- * fell on.
- */
-export function missDirection(guess: number, answer: number): MissDirection {
-  const gap = gapInDecades(guess, answer);
-  if (gap <= 1) return "close";
-  const size = gap <= 3 ? "a little" : "much";
-  return `${size} too ${guess < answer ? "early" : "late"}`;
 }

@@ -4,10 +4,8 @@ import {
   DECADES,
   decadeLabel,
   gapInDecades,
-  HINT_COST,
   isGridDecade,
   maxPoints,
-  missDirection,
   ROUND_VALUE,
   roundPoints,
   scoreForGap,
@@ -59,17 +57,10 @@ describe("scoreForGap", () => {
 });
 
 describe("roundPoints", () => {
-  test("subtracts the hint a wrong guess earned", () => {
-    expect(roundPoints(1660, 1660, 0)).toBe(ROUND_VALUE);
-    expect(roundPoints(1660, 1660, 1)).toBe(ROUND_VALUE - HINT_COST);
-  });
-
-  test("never goes below zero, even with a hint and a far guess", () => {
-    expect(roundPoints(1500, 1910, 1)).toBe(0);
-  });
-
-  test("the hint costs less than the round it spoils", () => {
-    expect(HINT_COST).toBeLessThan(ROUND_VALUE);
+  test("pays the distance ladder and nothing else", () => {
+    expect(roundPoints(1660, 1660)).toBe(ROUND_VALUE);
+    expect(roundPoints(1650, 1660)).toBe(scoreForGap(1));
+    expect(roundPoints(1500, 1910)).toBe(0);
   });
 });
 
@@ -79,14 +70,12 @@ describe("totals and verdict", () => {
       roundId: "a",
       guess: 1660,
       answer: 1660,
-      hintsShown: 0,
       points: 1000,
     },
     {
       roundId: "b",
       guess: 1740,
       answer: 1790,
-      hintsShown: 1,
       points: 80,
     },
   ];
@@ -111,30 +100,6 @@ describe("totals and verdict", () => {
       "Same century, wrong decade",
     );
     expect(verdict(100, 0).label).toBe("Time traveller without a calendar");
-  });
-});
-
-describe("missDirection", () => {
-  test("calls the neighbouring decade close, on either side", () => {
-    expect(missDirection(1740, 1740)).toBe("close");
-    expect(missDirection(1730, 1740)).toBe("close");
-    expect(missDirection(1750, 1740)).toBe("close");
-  });
-
-  test("splits a few decades from a long way off, and keeps the side", () => {
-    expect(missDirection(1720, 1740)).toBe("a little too early");
-    expect(missDirection(1710, 1740)).toBe("a little too early");
-    expect(missDirection(1700, 1740)).toBe("much too early");
-    expect(missDirection(1760, 1740)).toBe("a little too late");
-    expect(missDirection(1800, 1740)).toBe("much too late");
-  });
-
-  test("never names a number, so a miss cannot be measured", () => {
-    for (let guess = 1500; guess <= 1910; guess += 10) {
-      for (const answer of [1500, 1660, 1740, 1910]) {
-        expect(missDirection(guess, answer)).not.toMatch(/\d/);
-      }
-    }
   });
 });
 

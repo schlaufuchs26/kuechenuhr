@@ -9,9 +9,10 @@
  * the generated asset map. One dish per round, shot in a single neutral style
  * so the picture cannot date itself (ticket #6395).
  *
- * The two hints answer a wrong guess: `tooEarly` names the evidence that the
- * dish is later than a guess placed before the answer, `tooLate` the evidence
- * that it is earlier. Neither names the answer's year or decade.
+ * The two hint fields stay in the pool schema, and the nightly run still
+ * proposes and gates them, but the one-guess round no longer shows them
+ * (ticket #6473). `tooEarly` names the evidence that the dish is later than a
+ * guess placed before the answer, `tooLate` the evidence that it is earlier.
  */
 export interface RecipeRound {
   id: string;
@@ -33,7 +34,6 @@ export interface RoundResult {
   roundId: string;
   guess: number;
   answer: number;
-  hintsShown: number;
   points: number;
 }
 
