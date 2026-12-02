@@ -67,7 +67,7 @@ export function ModerationApp({ pool, onAccept, onReject }: Props) {
         {candidate ? (
           <RoundStage
             key={candidate.id}
-            round={{ ...candidate, photo: `/${candidate.photo}` }}
+            round={{ ...candidate, photo: candidate.photo }}
             index={0}
             total={1}
             onRevealed={() => undefined}
