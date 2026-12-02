@@ -31,6 +31,8 @@ describe("Küchenuhr", () => {
     // The dish name and the source stay hidden until the reveal.
     expect(document.body.textContent).not.toContain("War bread");
     expect(document.body.textContent).not.toContain("Foods That Will Win");
+    // The public game keeps the cheat sheet the moderation build hides.
+    expect(screen.getByText(/Cheat sheet/)).toBeInTheDocument();
   });
 
   test("an earlier day plays the five newest rounds as of that day", () => {
