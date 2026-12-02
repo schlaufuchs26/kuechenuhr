@@ -460,6 +460,236 @@
           "detail": "CLEAN: shepherd's pie with a forked mashed potato crust in a plain white shallow dish on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop."
         }
       ]
+    },
+    {
+      "id": "spinach-fritters",
+      "dish": "Spinach fritters",
+      "decade": 1580,
+      "year": 1587,
+      "yearLabel": "1587",
+      "source": "Thomas Dawson, The Good Huswifes Jewell (1587 edition; first printed 1585)",
+      "sourceUrl": "https://archive.org/details/bim_early-english-books-1475-1640_the-good-huswifes-jewell_dawson-t_1587",
+      "textUrl": "https://archive.org/download/bim_early-english-books-1475-1640_the-good-huswifes-jewell_dawson-t_1587/bim_early-english-books-1475-1640_the-good-huswifes-jewell_dawson-t_1587_djvu.txt",
+      "photo": "photos/round-19.jpg",
+      "quote": "god deale of Spinnedge, and \n\nwaſh it cleane, then boile it in faire was \nter, and when it is boiled, then take it ſoꝛth \nand let the water runne from it, then chop \nit with the backe of a knife, and then put in \nſome egges and grated bꝛead, and ſeaſon \nit with ſuger, ſinamom, ginger and pepper, \ndates minced fine, and currants, and rowle \nthem like a ball, and dippe them in butter \nmade of Ale and flower.",
+      "imprint": "of the gane. 1587,",
+      "why": "Spinach, eggs, bread, sugar, cinnamon, ginger, pepper, dates and currants in one fritter: the sweet-savoury spice mix and the ale batter belong to the Tudor kitchen, and spinach was a Lenten green before the potato or tomato reached England.",
+      "learn": "Spinach fritters were a Lenten dish sweetened with sugar and dried fruit; the batter was made with ale, and the same spiced mixture of sugar, cinnamon and pepper ran through both meat and vegetable dishes.",
+      "tooEarly": "The fritter is sweetened with sugar and dried dates and currants and bound with bread and egg: a Tudor kitchen with a spice cupboard, not the medieval pottage.",
+      "tooLate": "The batter is made with ale and the spinach is boiled and chopped by hand, before the chemical raising agent and the wire whisk of the Victorian kitchen.",
+      "visionNote": "CLEAN: the fritters sit on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
+      "proposedAt": "2026-12-02T02:24:43.341Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 10662 of 65358 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1587 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: the fritters sit on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "tansy",
+      "dish": "Tansy",
+      "decade": 1660,
+      "year": 1669,
+      "yearLabel": "1669",
+      "source": "Sir Kenelm Digby, The Closet of the Eminently Learned Sir Kenelme Digbie Kt. Opened (1669)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/16441",
+      "textUrl": "https://readingroo.ms/1/6/4/4/16441/16441.txt",
+      "photo": "photos/round-20.jpg",
+      "quote": "Take three pints of Cream, fourteen New-laid-eggs (seven whites put away)\r\none pint of juyce of Spinage, six or seven spoonfuls of juyce of Tansy, a\r\nNutmeg (or two) sliced small, half a pound of Sugar, and a little Salt.\r\nBeat all these well together, then fryit in a pan with no more Butter then\r\nis necessary. When it is enough, serve it up with juyce of Orange or slices\r\nof Limon upon it.",
+      "imprint": "Printed by _E.C._ for _H. Brome_, at\r\nthe Star in _Little Britain_. 1669.",
+      "why": "Cream, fourteen eggs, spinach juice, tansy juice, nutmeg, sugar and a squeeze of orange: a set herb custard fried in butter, the sweet green pancake that closed a seventeenth-century meal.",
+      "learn": "A tansy was a bitter green herb pudding named for the tansy leaf; spinach juice gave the colour and tansy juice the bitter edge, which orange or lemon corrected at the table.",
+      "tooEarly": "Cream, sugar by the half pound, nutmeg and orange juice in a fried custard: a Stuart dessert from a kitchen with a sugar loaf, not a medieval one.",
+      "tooLate": "The pudding is set with eggs alone and fried in butter, before gelatine sheets and the moulded Victorian pudding; the bitter herb is still the point of the dish.",
+      "visionNote": "CLEAN: the green wedge-cut custard sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
+      "proposedAt": "2026-12-02T02:24:43.341Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 344613 of 516405 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1669 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: the green wedge-cut custard sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "seed-cake",
+      "dish": "Seed cake",
+      "decade": 1760,
+      "year": 1769,
+      "yearLabel": "1769",
+      "source": "Elizabeth Raffald, The Experienced English House-keeper (1769)",
+      "sourceUrl": "https://archive.org/details/b30522134",
+      "textUrl": "https://archive.org/download/b30522134/b30522134_djvu.txt",
+      "photo": "photos/round-21.jpg",
+      "quote": "a  Pound  of  Flour  well  dried,  a  Pound \nof  Butter,  a  Pound  of  Loaf  Sugar  beat  and \nlifted,  eight  Eggs,  two  Ounces  of  Carriway \nSeeds,  one  Nutmeg  grated,  and  its  Weight  of \nCinnamon  ;  firft  beat  your  Butter  to  a  Cream, \nthen  put  in  your  Sugar,  beat  the  Whites  of \nyour  Eggs  half  an  Hour,  mix  them  with  your \nSugar  and  Butter,  then  beat  the  Yolks  half  an \nHour,  put  it  to  the  Whites,  beat  in  your  Flour, \nSpiees,  and  Seeds,  a  little  before  it  goes  to  the \nOven,  put  it  in  the  Hoop  and  bake  it  two \nHours  in  a  quick  Oven,  and  let  it  Hand  two \nHours.— It  will  take  two  Hours  beating.",
+      "imprint": "Eliz,  Raffald)  ConfeCtioner,  near  the  Exchange,  Mancbej}er>  1769.",
+      "why": "A pound each of flour, butter and loaf sugar, eight eggs, caraway seeds and nutmeg, beaten for two hours and baked in a hoop: the rich eighteenth-century seed cake of a professional housekeeper's book.",
+      "learn": "Caraway seeds were the standard flavouring of the English seed cake; two hours of beating and a hoop to bake in are the marks of a hand-raised Georgian cake.",
+      "tooEarly": "A pound of loaf sugar and a pound of butter to a pound of flour, with eight eggs: a Georgian cake for a household with a sugar loaf and a good oven, not a Tudor one.",
+      "tooLate": "The cake is raised by beaten eggs alone and baked in a hoop, before baking powder and the Victorian tin; caraway seed is still the only flavouring.",
+      "visionNote": "CLEAN: the sliced seed cake sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
+      "proposedAt": "2026-12-02T02:24:43.341Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 319463 of 474019 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1769 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: the sliced seed cake sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "casserole-of-potatoes",
+      "dish": "Casserole of potatoes",
+      "decade": 1810,
+      "year": 1817,
+      "yearLabel": "1817",
+      "source": "William Kitchiner, Apicius Redivivus; or, The Cook's Oracle (1817)",
+      "sourceUrl": "https://archive.org/details/b21533908",
+      "textUrl": "https://archive.org/download/b21533908/b21533908_djvu.txt",
+      "photo": "photos/round-22.jpg",
+      "quote": "Peel,  wash,  and -boil  your  potatoes  till  they  are \nsoft  enough  to  mash  ; drain  and  dry  them  well, \nthen  mash  them  till  thej^  are  very  fine;  season  with \na little  salt,  some  butter  and  milk  ; make  a wall \nof  about  three  inches  high  and  an  inch  and  a \nhalf  thick  all  rouud  the  dish;  set  it  in  a Dutch \noven  till  it  is  of  a fine  light  brown  colour.",
+      "imprint": "By  J.  Moyes,  Greville  Street. \n\n\n1817",
+      "why": "Mashed potato built into a wall around a stewed filling and browned in a Dutch oven: the potato as an everyday English vegetable, in a book that weighs every ingredient.",
+      "learn": "Kitchiner's casserole of potatoes is a mashed-potato ring filled with stewed meat; the Dutch oven in front of the fire, not a temperature dial, browns it.",
+      "tooEarly": "Potatoes mashed with butter and milk and browned in a Dutch oven: the dish belongs after the potato became an everyday English crop, not to the Tudor table.",
+      "tooLate": "The potato wall is set before a coal-fired Dutch oven and filled with stewed chops, before the gas range and the potato ricer.",
+      "visionNote": "CLEAN: the potato ring and stew sit on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
+      "proposedAt": "2026-12-02T02:24:43.341Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 168415 of 560688 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1817 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: the potato ring and stew sit on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "boston-cream-pie",
+      "dish": "Boston cream pie",
+      "decade": 1880,
+      "year": 1887,
+      "yearLabel": "1887",
+      "source": "Mrs. F. L. Gillette and Hugo Ziemann, The White House Cook Book (1887)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/13923",
+      "textUrl": "https://readingroo.ms/1/3/9/2/13923/13923-0.txt",
+      "photo": "photos/round-23.jpg",
+      "quote": "Put on a pint of milk to boil. Break two eggs into a\r\ndish and add one cup of sugar and half a cup of flour previously mixed\r\nafter beating well, stir it into the milk just as the milk commences\r\nto boil; add an ounce of butter and keep on stirring one way until it\r\nthickens; flavor with vanilla or lemon.\r\n\r\n_Crust Part._--Three eggs beaten separately, one cup of granulated\r\nsugar, one and a half cups of sifted flour, one large teaspoonful of\r\nbaking powder and two tablespoonfuls of milk or water. Divide the\r\nbatter in half and bake on two medium-sized pie-tins. Bake in a rather\r\nquick oven to a straw color. When done and cool, split each one in\r\nhalf with a sharp broad-bladed knife, and spread half the cream\r\nbetween each. Serve cold.",
+      "imprint": "HUGO ZIEMANN, Steward of the White house\r\n\r\n\r\n\r\n1887",
+      "why": "A sponge cake split and filled with a boiled milk custard, leavened with baking powder and baked in two pie tins: the American hotel dessert of the later nineteenth century.",
+      "learn": "Boston cream pie is a cake, not a pie: two sponge layers with a vanilla custard between them, named for the Boston hotel kitchen where the cream pie became a standard.",
+      "tooEarly": "The sponge is raised with baking powder and the cream is a stirred milk custard: an American kitchen after chemical leavening, not a colonial one.",
+      "tooLate": "The cake is still baked in two pie tins and split by hand, before the packaged cake mix and the refrigerated cream.",
+      "visionNote": "CLEAN: the two-layer cream-filled cake sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
+      "proposedAt": "2026-12-02T02:24:43.341Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 657880 of 1233704 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1887 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: the two-layer cream-filled cake sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
+        }
+      ]
     }
   ],
   "accepted": [
