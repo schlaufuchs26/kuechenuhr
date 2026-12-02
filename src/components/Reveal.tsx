@@ -8,18 +8,29 @@ interface Props {
   /** The moderation build has no next round of its own: it omits the button. */
   nextLabel?: string;
   onNext?: () => void;
+  /**
+   * The count-up, off under `bun test` so the tests read the final number;
+   * a test that measures the climb turns it on.
+   */
+  animate?: boolean;
 }
 
 /** Tests read the final number; the browser watches it climb (TimeGuessr). */
 const ANIMATE = process.env.NODE_ENV !== "test";
 const COUNT_MS = 700;
 
-export function Reveal({ round, result, nextLabel, onNext }: Props) {
+export function Reveal({
+  round,
+  result,
+  nextLabel,
+  onNext,
+  animate = ANIMATE,
+}: Props) {
   const max = roundPoints(round.decade, round.decade);
-  const [shown, setShown] = useState(ANIMATE ? 0 : result.points);
+  const [shown, setShown] = useState(animate ? 0 : result.points);
 
   useEffect(() => {
-    if (!ANIMATE) return;
+    if (!animate) return;
     const started = performance.now();
     let frame = 0;
     const step = (now: number) => {
@@ -30,7 +41,7 @@ export function Reveal({ round, result, nextLabel, onNext }: Props) {
     };
     frame = requestAnimationFrame(step);
     return () => cancelAnimationFrame(frame);
-  }, [result.points]);
+  }, [animate, result.points]);
 
   return (
     <section className="card reveal" aria-labelledby="reveal-heading">
