@@ -233,6 +233,10 @@ button {
   font-size: 1.35rem;
   margin-top: 6px;
 }
+.reveal .dish-photo {
+  max-width: 420px;
+  margin: 12px 0 16px;
+}
 .reveal dl {
   margin-top: 14px;
   display: grid;
