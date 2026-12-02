@@ -2,8 +2,8 @@ import { expect, type Page, test } from "@playwright/test";
 
 /**
  * Browser checks for what happy-dom cannot see: the slider and the photo on a
- * phone width, the reveal link, the vague miss feedback, the archive, and a
- * full five-round run through the real CSS.
+ * phone width, the reveal link, the one-guess reveal, the archive, and a full
+ * five-round run through the real CSS.
  */
 
 const LAPTOP = { width: 1280, height: 757 };
@@ -63,27 +63,22 @@ test("a guess reveals the recipe, its year and its points", async ({
   await expect(page.locator(".reveal")).not.toContainText("decades off");
 });
 
-test("a wrong guess gets a vague direction, a hint and a retry", async ({
+test("one guess reveals the recipe and pays by its distance", async ({
   page,
 }) => {
   await page.setViewportSize(LAPTOP);
   await page.goto(ONE_ROUND_DAY);
 
-  await pick(page, 1800);
-  await page.getByRole("button", { name: "Guess 1800–1809" }).click();
-  const heading = page.getByRole("heading", { name: /That is/ });
-  await expect(heading).toHaveText("That is much too late");
-  await expect(heading).not.toContainText(/\d/);
-  await expect(page.locator(".hint-box")).toContainText(
-    "Nothing in this recipe comes from the Americas",
-  );
-  await expect(page.getByRole("heading", { name: "Prune tart" })).toBeHidden();
-  await expect(page.locator(".dish-photo")).toBeVisible();
-
-  await pick(page, 1550);
-  await page.getByRole("button", { name: "Guess again 1550–1559" }).click();
+  await pick(page, 1560);
+  await page.getByRole("button", { name: "Guess 1560–1569" }).click();
   await expect(page.getByRole("heading", { name: "Prune tart" })).toBeVisible();
-  await expect(page.locator(".points")).toContainText("880");
+  await expect(page.locator(".points")).toContainText("850");
+  // One guess ends the round: no hint in between and nothing to retry.
+  await expect(page.locator(".hint-box")).toHaveCount(0);
+  await expect(page.getByRole("button", { name: /^Guess again/ })).toHaveCount(
+    0,
+  );
+  await expect(page.getByRole("slider", { name: "Decade" })).toHaveCount(0);
 });
 
 test("the slider and the photo fit a phone width", async ({ page }) => {
@@ -118,8 +113,6 @@ test("five rounds end on the score screen", async ({ page }) => {
   for (let i = 0; i < 5; i++) {
     await pick(page, 1550);
     await page.getByRole("button", { name: /^Guess 1550/ }).click();
-    const retry = page.getByRole("button", { name: /^Guess again/ });
-    if (await retry.isVisible()) await retry.click();
     await page
       .getByRole("button", {
         name: i === 4 ? "See the score" : "Next recipe",

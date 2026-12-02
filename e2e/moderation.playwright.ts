@@ -8,10 +8,9 @@ import { expect, type Page, test } from "@playwright/test";
  */
 const MODERATION = "http://localhost:4174";
 
-/** Plays the round from the slider's resting decade: one miss, then the retry. */
+/** Plays the round from the slider's resting decade: one guess ends it. */
 async function playRound(page: Page) {
   await page.getByRole("button", { name: /^Guess / }).click();
-  await page.getByRole("button", { name: /^Guess again/ }).click();
   await expect(
     page.getByRole("heading", { name: "Judge this round" }),
   ).toBeVisible();

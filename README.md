@@ -15,15 +15,12 @@ Live: https://schlaufuchs26.github.io/kuechenuhr/
   newest rounds accepted as of that day. A later acceptance never changes an
   earlier day.
 - A slider runs from 1500 to 1919 in decades, and its readout is the decade it
-  stands on. One click on "Guess" locks the decade in.
+  stands on. One click on "Guess" locks the decade in and ends the round:
+  there is no retry and no hint in between.
 - The guess is paid by its distance: exact 1000, one decade off 850, two 650,
-  three 450, four to five 200, six to ten 80, further nothing.
-- A wrong guess never reveals the answer and never names a distance. It says
-  only how the guess sits ("close", "a little too early", "much too late"),
-  shows one hint, chosen by that direction (the evidence that the dish is
-  later, or earlier, than the guess), costs 120 points and earns one second
-  guess. A correct guess sees no hint at all. The reveal names the dish, the
-  year, the edition, why the recipe can be dated, and the fact worth keeping.
+  three 450, four to five 200, six to ten 80, further nothing. The reveal names
+  the dish, the year, the edition, why the recipe can be dated, and the fact
+  worth keeping.
 
 ## The pool
 

@@ -152,14 +152,6 @@ button {
   color: var(--ink-soft);
 }
 
-.hint-box {
-  margin-top: 10px;
-  background: #fbf1e2;
-  border: 1px solid var(--accent-soft);
-  border-radius: 8px;
-  padding: 10px 12px;
-  font-size: 0.9rem;
-}
 .status .chip strong {
   font-family: var(--serif);
   font-size: 1rem;
@@ -195,10 +187,6 @@ button {
   top: 0;
   white-space: nowrap;
 }
-.miss {
-  border-color: var(--accent);
-}
-
 .submit-row {
   display: flex;
   flex-wrap: wrap;

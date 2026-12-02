@@ -93,7 +93,7 @@ describe("Küchenuhr", () => {
     expect(screen.getByText("1660–1669")).toBeInTheDocument();
   });
 
-  test("an exact guess pays the full round and never shows a hint", () => {
+  test("an exact guess pays the full round and reveals at once", () => {
     render(<App day="2026-11-21" />);
     pick(1550);
     fireEvent.click(screen.getByRole("button", { name: "Guess 1550–1559" }));
@@ -105,47 +105,42 @@ describe("Küchenuhr", () => {
       screen.getByText(/A Proper Newe Booke of Cokerye/),
     ).toBeInTheDocument();
     expect(pointsText()).toContain("1000");
-    expect(document.body.textContent).not.toContain("One hint");
+    expect(screen.queryByRole("button", { name: /^Guess again/ })).toBeNull();
     expect(document.body.textContent).not.toMatch(/decades? off/);
   });
 
-  test("a neighbouring decade is called close and never gets a count", () => {
+  test("a neighbouring decade reveals at once and pays 850", () => {
     render(<App day="2026-11-21" />);
     pick(1560);
     fireEvent.click(screen.getByRole("button", { name: "Guess 1560–1569" }));
 
-    const heading = screen.getByRole("heading", { name: /That is/ });
-    expect(heading).toHaveTextContent("That is close");
-    expect(heading.textContent).not.toMatch(/\d/);
+    expect(pointsText()).toBe("850 points");
     expect(
-      screen.getByText(/Nothing in this recipe comes from the Americas/),
+      screen.getByRole("heading", { name: "Prune tart" }),
     ).toBeInTheDocument();
-    expect(document.body.textContent).not.toContain("Prune tart");
+    expect(screen.getByText(/your guess: 1560–1569/)).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: /^Guess again/ })).toBeNull();
   });
 
-  test("a far early guess is 'much too early' and gets the later clue", () => {
+  test("a wrong-century guess pays nothing and still ends the round", () => {
     render(<App day="2026-11-21" />);
-    pick(1500);
-    fireEvent.click(screen.getByRole("button", { name: "Guess 1500–1509" }));
+    pick(1800);
+    fireEvent.click(screen.getByRole("button", { name: "Guess 1800–1809" }));
 
-    const heading = screen.getByRole("heading", { name: /That is/ });
-    expect(heading).toHaveTextContent("That is much too early");
-    expect(heading.textContent).not.toMatch(/\d/);
+    expect(pointsText()).toBe("0 points");
     expect(
-      screen.getByText(/first generation of English printed cookery/),
+      screen.getByRole("heading", { name: "Prune tart" }),
     ).toBeInTheDocument();
   });
 
-  test("a hinted retry costs 120 points of the round", () => {
+  test("one guess ends the round: no retry button and no slider", () => {
     render(<App day="2026-11-21" />);
     pick(1560);
     fireEvent.click(screen.getByRole("button", { name: "Guess 1560–1569" }));
-    pick(1550);
-    fireEvent.click(
-      screen.getByRole("button", { name: "Guess again 1550–1559" }),
-    );
-    expect(pointsText()).toContain("880");
-    expect(screen.getByText(/1 hint shown, −120 points/)).toBeInTheDocument();
+
+    expect(screen.queryByRole("button", { name: /^Guess again/ })).toBeNull();
+    expect(screen.queryByRole("slider", { name: "Decade" })).toBeNull();
+    expect(document.body.textContent).not.toContain("One hint");
   });
 
   test("five rounds end on the score screen, which can restart", () => {
@@ -153,8 +148,6 @@ describe("Küchenuhr", () => {
     for (let i = 0; i < 5; i++) {
       pick(1550);
       fireEvent.click(screen.getByRole("button", { name: /^Guess 1550/ }));
-      const retry = screen.queryByRole("button", { name: /^Guess again/ });
-      if (retry) fireEvent.click(retry);
       fireEvent.click(
         screen.getByRole("button", {
           name: i === 4 ? "See the score" : "Next recipe",
