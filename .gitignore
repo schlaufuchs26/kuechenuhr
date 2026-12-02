@@ -10,3 +10,6 @@ coverage/
 # Playwright browser-test artifacts (ticket #1197)
 test-results/
 playwright-report/
+
+# The moderation bundle served at fuchs.science/kuechenuhr/ (ticket #6459)
+dist-moderate/
