@@ -19,7 +19,12 @@ export function ModerationApp({ pool, onAccept, onReject }: Props) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [revealed, setRevealed] = useState<string | null>(null);
-  const candidate = pool.candidates[0];
+  // Skipping is not a judgment (Evan, 2026-12-02): a candidate can be passed
+  // over to look at the next one, and the pool keeps it queued.
+  const [skipped, setSkipped] = useState<string[]>([]);
+  const candidate = pool.candidates.find(
+    (entry) => !skipped.includes(entry.id),
+  );
   // The judge panel names the dish and the year, so it waits until the round
   // has been played to its reveal (Evan, 2026-12-02): play first, then judge.
   const judged = candidate ? revealed === candidate.id : false;
@@ -75,6 +80,8 @@ export function ModerationApp({ pool, onAccept, onReject }: Props) {
             index={0}
             total={1}
             showReference={false}
+            nextLabel="Next round"
+            onNext={() => setSkipped((ids) => [...ids, candidate.id])}
             onRevealed={() => setRevealed(candidate.id)}
             aside={
               judged ? (
