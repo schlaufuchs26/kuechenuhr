@@ -3,8 +3,14 @@ import { createRoot } from "react-dom/client";
 import type { PoolFile } from "./game/types";
 import { ModerationApp } from "./ModerationApp";
 
+// The paths are relative (ticket #6459): the same page is served at /moderate
+// by the dev server and under /kuechenuhr/ on fuchs.science, and a relative
+// path resolves to /api/pool at the first and /kuechenuhr/api/pool at the
+// second. An absolute path would escape the prefix and reach fuchs2.
+const API = "api/pool";
+
 async function fetchPool(): Promise<PoolFile> {
-  const response = await fetch("/api/pool");
+  const response = await fetch(API);
   if (!response.ok) throw new Error(`pool load failed: ${response.status}`);
   return (await response.json()) as PoolFile;
 }
@@ -43,7 +49,8 @@ function ModerationPage() {
     return (
       <main>
         <p className="card moderation-error" role="alert">
-          {error} Start the dev build with <code>bun run dev:moderate</code>.
+          {error} The moderation server is not answering; start it with{" "}
+          <code>bun run dev:moderate</code>.
         </p>
       </main>
     );
@@ -58,8 +65,8 @@ function ModerationPage() {
   return (
     <ModerationApp
       pool={pool}
-      onAccept={(id) => decide("/api/pool/accept", { id })}
-      onReject={(id, reason) => decide("/api/pool/reject", { id, reason })}
+      onAccept={(id) => decide(`${API}/accept`, { id })}
+      onReject={(id, reason) => decide(`${API}/reject`, { id, reason })}
     />
   );
 }

@@ -8,7 +8,7 @@
     "dev:moderate": "bun scripts/dev-server.ts",
     "nightly": "bun scripts/nightly.ts",
     "assets": "bun scripts/nightly.ts assets",
-    "build": "rm -rf dist && bun build index.html --outdir dist/ --target browser --minify --define 'process.env.NODE_ENV=\"production\"'",
+    "build": "rm -rf dist dist-moderate && bun build index.html --outdir dist/ --target browser --minify --define 'process.env.NODE_ENV=\"production\"' && bun run build:moderate",
     "start": "bun index.html",
     "tsc": "tsc --pretty --noEmit",
     "format": "bun scripts/check-biome-config.ts && biome format --write .",
@@ -19,7 +19,8 @@
     "test:e2e": "playwright test",
     "test:coverage": "bun test --coverage",
     "test:ci": "bun test --coverage --coverage-reporter=lcov",
-    "prepare": "git config core.hooksPath .githooks"
+    "prepare": "git config core.hooksPath .githooks",
+    "build:moderate": "bun build moderate.html --outdir dist-moderate --target browser --minify --define 'process.env.NODE_ENV=\"production\"'"
   },
   "dependencies": {
     "react": "^19.1.0",
