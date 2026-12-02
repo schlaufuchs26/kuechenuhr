@@ -229,6 +229,11 @@ button {
   color: var(--ink-soft);
   letter-spacing: 0.08em;
 }
+.points-max {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  margin-left: 6px;
+}
 .reveal h3 {
   font-size: 1.35rem;
   margin-top: 6px;

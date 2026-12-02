@@ -1,4 +1,5 @@
-import { decadeLabel } from "../game/engine";
+import { useEffect, useState } from "react";
+import { decadeLabel, roundPoints } from "../game/engine";
 import type { RecipeRound, RoundResult } from "../game/types";
 
 interface Props {
@@ -9,13 +10,35 @@ interface Props {
   onNext?: () => void;
 }
 
+/** Tests read the final number; the browser watches it climb (TimeGuessr). */
+const ANIMATE = process.env.NODE_ENV !== "test";
+const COUNT_MS = 700;
+
 export function Reveal({ round, result, nextLabel, onNext }: Props) {
+  const max = roundPoints(round.decade, round.decade);
+  const [shown, setShown] = useState(ANIMATE ? 0 : result.points);
+
+  useEffect(() => {
+    if (!ANIMATE) return;
+    const started = performance.now();
+    let frame = 0;
+    const step = (now: number) => {
+      const part = Math.min(1, (now - started) / COUNT_MS);
+      const eased = 1 - (1 - part) ** 3;
+      setShown(Math.round(result.points * eased));
+      if (part < 1) frame = requestAnimationFrame(step);
+    };
+    frame = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(frame);
+  }, [result.points]);
+
   return (
     <section className="card reveal" aria-labelledby="reveal-heading">
       <div className="reveal-head">
         <span className="eyebrow">Revealed</span>
         <span className="points">
-          {result.points} <small>points</small>
+          {shown} <small>points</small>{" "}
+          <span className="points-max">of {max}</span>
         </span>
       </div>
       <h3 id="reveal-heading">{round.dish}</h3>
