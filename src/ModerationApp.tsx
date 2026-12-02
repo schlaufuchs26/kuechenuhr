@@ -18,7 +18,11 @@ interface Props {
 export function ModerationApp({ pool, onAccept, onReject }: Props) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [revealed, setRevealed] = useState<string | null>(null);
   const candidate = pool.candidates[0];
+  // The judge panel names the dish and the year, so it waits until the round
+  // has been played to its reveal (Evan, 2026-12-02): play first, then judge.
+  const judged = candidate ? revealed === candidate.id : false;
 
   async function decide(action: () => Promise<void>) {
     setBusy(true);
@@ -70,14 +74,17 @@ export function ModerationApp({ pool, onAccept, onReject }: Props) {
             round={{ ...candidate, photo: candidate.photo }}
             index={0}
             total={1}
-            onRevealed={() => undefined}
+            showReference={false}
+            onRevealed={() => setRevealed(candidate.id)}
             aside={
-              <ModerationPanel
-                candidate={candidate}
-                busy={busy}
-                onAccept={(id) => decide(() => onAccept(id))}
-                onReject={(id, reason) => decide(() => onReject(id, reason))}
-              />
+              judged ? (
+                <ModerationPanel
+                  candidate={candidate}
+                  busy={busy}
+                  onAccept={(id) => decide(() => onAccept(id))}
+                  onReject={(id, reason) => decide(() => onReject(id, reason))}
+                />
+              ) : null
             }
           />
         ) : (

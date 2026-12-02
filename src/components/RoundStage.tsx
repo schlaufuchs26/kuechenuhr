@@ -23,6 +23,8 @@ interface Props {
   nextLabel?: string;
   /** The moderation panel, rendered beside the game without changing it. */
   aside?: ReactNode;
+  /** The ingredient cheat sheet; the moderation build hides it (Evan, 2026-12-02). */
+  showReference?: boolean;
 }
 
 /**
@@ -38,6 +40,7 @@ export function RoundStage({
   onNext,
   nextLabel,
   aside,
+  showReference = true,
 }: Props) {
   const [guess, setGuess] = useState(START_DECADE);
   const [firstGuess, setFirstGuess] = useState<number | null>(null);
@@ -112,7 +115,7 @@ export function RoundStage({
           </span>
         </div>
       </section>
-      <IngredientReference />
+      {showReference ? <IngredientReference /> : null}
     </>
   );
 }
