@@ -19,29 +19,26 @@ export function Reveal({ round, result, nextLabel, onNext }: Props) {
         </span>
       </div>
       <h3 id="reveal-heading">{round.dish}</h3>
+      <img
+        className="dish-photo"
+        src={round.photo}
+        alt={round.dish}
+        width={900}
+        height={675}
+      />
       <p>
         <strong>{round.yearLabel}</strong> · {decadeLabel(round.decade)} · your
         guess: {decadeLabel(result.guess)}
       </p>
-      <dl>
-        <div>
-          <dt>What dates it</dt>
-          <dd>{round.why}</dd>
-        </div>
-        <div>
-          <dt>What you take away</dt>
-          <dd>{round.learn}</dd>
-        </div>
-        <div>
-          <dt>Source</dt>
-          <dd>
-            {round.source} ·{" "}
-            <a href={round.sourceUrl} target="_blank" rel="noreferrer">
-              Scan
-            </a>
-          </dd>
-        </div>
-      </dl>
+      <p>
+        {round.why} {round.learn}
+      </p>
+      <p className="hintline">
+        {round.source} ·{" "}
+        <a href={round.sourceUrl} target="_blank" rel="noreferrer">
+          Scan
+        </a>
+      </p>
       {nextLabel && onNext ? (
         <div className="submit-row">
           <button type="button" className="primary" onClick={onNext}>
