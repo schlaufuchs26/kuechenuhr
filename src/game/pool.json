@@ -2,190 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "gooseberry-fool",
-      "dish": "Gooseberry fool",
-      "decade": 1740,
-      "year": 1748,
-      "yearLabel": "1748",
-      "source": "Hannah Glasse, The Art of Cookery Made Plain and Easy (1748)",
-      "sourceUrl": "https://archive.org/details/bim_eighteenth-century_the-art-of-cookery-made_glasse-hannah_1748",
-      "textUrl": "https://archive.org/download/bim_eighteenth-century_the-art-of-cookery-made_glasse-hannah_1748/bim_eighteenth-century_the-art-of-cookery-made_glasse-hannah_1748_djvu.txt",
-      "imprint": "the Great Towns in Eng 1748.",
-      "photo": "photos/round-9.jpg",
-      "quote": "T AK E two Quarts of Gooſeberries, ſet them on the Fire in about a Quart of Water. When they begin to fimmer, and turn yellow, and begin to plump, throw them into a Cullender to drain the Water out; then with the Back of a Spoon carefully {queeze the Pulp, throw the Sieve into a Diſh, make them pretty {weer, and let them ſtand till they are cold.",
-      "why": "A fool is stewed fruit folded into scalded cream and eggs, set to cool with no gelatine and no chemical raising agent: English summer cooking of the mid-eighteenth century, in the spelling and long s of the 1748 edition.",
-      "learn": "A 'fool' is fruit folded into cream or custard, and gooseberry was its classic fruit; the dessert is older than the Victorian moulded pudding that later took its place on the table.",
-      "tooEarly": "Fruit, cream and eggs scalded over an open fire, with no gelatine, no baking powder and no measured cups: the dish belongs to the kitchen before the Victorian mould.",
-      "tooLate": "The cream is still set with eggs alone and the fruit sweetened by taste, before the tin of custard and the refrigerated mould.",
-      "visionNote": "CLEAN: a plain white bowl of gooseberry fool on a neutral linen table, no lettering, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-11-30T17:39:25.215Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 388987 of 784733 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1748 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a plain white bowl of gooseberry fool on a neutral linen table, no lettering, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "cheshire-pork-pie",
-      "dish": "Cheshire pork pie",
-      "decade": 1740,
-      "year": 1748,
-      "yearLabel": "1748",
-      "source": "Hannah Glasse, The Art of Cookery Made Plain and Easy (1748)",
-      "sourceUrl": "https://archive.org/details/bim_eighteenth-century_the-art-of-cookery-made_glasse-hannah_1748",
-      "textUrl": "https://archive.org/download/bim_eighteenth-century_the-art-of-cookery-made_glasse-hannah_1748/bim_eighteenth-century_the-art-of-cookery-made_glasse-hannah_1748_djvu.txt",
-      "imprint": "the Great Towns in Eng 1748.",
-      "photo": "photos/round-10.jpg",
-      "quote": "TA K E ſome ſalt Pork that has been boiled, cut it into thin Slices, an equal Quantity of Potatoes, pared and ſliced thin, make a good Cruſt, cover the Diſh, lay a Layer of Meat, ſeaſoned with a little Pepper, and a Layer of Potatoes ; then a Layer of Meat, a Layer of Potatoes, and ſo on till your Pye is full.",
-      "why": "Potatoes layered with salt pork under a standing crust: the potato reached English kitchens slowly, and a savoury pie built on it belongs to the eighteenth century, not to the Tudor table.",
-      "learn": "The potato came from the Andes and took two centuries to reach ordinary English pies; this 'Cheshire' pie is a layered pie, not the cold raised pork pie of later shops.",
-      "tooEarly": "Potatoes, pepper and a standing crust, with no tomato and no measured cups: the pie belongs after the potato reached English kitchens, not to the Tudor table.",
-      "tooLate": "The pie is still built in layers under a hand-raised crust and baked in a gentle oven, before the shop pie and the gas range.",
-      "visionNote": "CLEAN: a layered pork and potato pie in plain white dishes on a neutral linen table, no lettering, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-11-30T17:39:25.215Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 591566 of 784733 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1748 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a layered pork and potato pie in plain white dishes on a neutral linen table, no lettering, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "apple-tapioca",
-      "dish": "Apple tapioca",
-      "decade": 1890,
-      "year": 1896,
-      "yearLabel": "1896",
-      "source": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1896)",
-      "sourceUrl": "https://archive.org/details/bwb_S0-CJG-167",
-      "textUrl": "https://archive.org/download/bwb_S0-CJG-167/bwb_S0-CJG-167_djvu.txt",
-      "imprint": "Copyright, 1896, by Fannie Merritt Farmer",
-      "photo": "photos/round-11.jpg",
-      "quote": "Soak tapioca one hour in cold water to cover, drain, add boiling water and salt; cook in double boiler until trans- parent. Core and pare apples, arrange in buttered pud- ding-dish, fill cavities with sugar, pour over tapioca, and bake in moderate oven until apples are soft. Serve with sugar and cream or Cream Sauce I.",
-      "why": "Tapioca, a double boiler and a measured oven: the recipe comes from the cooking-school kitchen of the late nineteenth century, where every step is timed and every ingredient is weighed.",
-      "learn": "Fannie Farmer's school made 'moderate oven' and level cups standard; tapioca pudding was a cheap, filling dessert of the American home kitchen.",
-      "tooEarly": "Pearl tapioca from the shop and a double boiler on the stove: the dish belongs after packaged starch and measured heat arrived, not to the open-hearth kitchen.",
-      "tooLate": "The pudding is still baked from raw apples and pearl tapioca in a home oven, before the instant pudding packet.",
-      "visionNote": "CLEAN: baked apple tapioca in a plain white baking dish on a neutral linen table, no lettering, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-11-30T17:39:25.215Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 515389 of 869070 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1896 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: baked apple tapioca in a plain white baking dish on a neutral linen table, no lettering, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "tapioca-custard-pudding",
-      "dish": "Tapioca custard pudding",
-      "decade": 1890,
-      "year": 1896,
-      "yearLabel": "1896",
-      "source": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1896)",
-      "sourceUrl": "https://archive.org/details/bwb_S0-CJG-167",
-      "textUrl": "https://archive.org/download/bwb_S0-CJG-167/bwb_S0-CJG-167_djvu.txt",
-      "imprint": "Copyright, 1896, by Fannie Merritt Farmer",
-      "photo": "photos/round-12.jpg",
-      "quote": "Soak tapioca one hour in cold water to cover, drain, add to milk, and cook in double boiler thirty minutes; beat eges slightly, add sugar and salt, pour on gradually hot mixture, turn into buttered pudding-dish, add butter, pee thirty minutes in slow oven.",
-      "why": "A double boiler, a measured thirty minutes and a slow oven: the cooking school's exact method, and tapioca as an everyday starch of the American kitchen.",
-      "learn": "Custard puddings thickened with tapioca were a standard of the cooking-school repertoire; the double boiler kept the eggs from curdling.",
-      "tooEarly": "Pearl tapioca and a double boiler, with the oven timed to the minute: the pudding belongs to the measured kitchen, not to the hearth.",
-      "tooLate": "The custard is still made from milk, eggs and starch in a home oven, before the instant mix.",
-      "visionNote": "CLEAN: a tapioca custard pudding in a plain white bowl on a neutral linen table, no lettering, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-11-30T17:39:25.215Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 515838 of 869070 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1896 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a tapioca custard pudding in a plain white bowl on a neutral linen table, no lettering, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
       "id": "baked-beefsteak-pudding",
       "dish": "Baked beef-steak pudding",
       "decade": 1860,
@@ -228,52 +44,6 @@
           "name": "photo-clean",
           "ok": true,
           "detail": "CLEAN: a baked beef-steak pudding in a plain white pie dish on a neutral linen table, no lettering, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "sillibub",
-      "dish": "Sillibub",
-      "decade": 1670,
-      "year": 1672,
-      "yearLabel": "1672",
-      "source": "Hannah Woolley, The Queen-like Closet, or Rich Cabinet (second edition, 1672)",
-      "sourceUrl": "https://archive.org/details/bim_early-english-books-1641-1700_the-queen-like-closet-_wolley-hannah_1672",
-      "textUrl": "https://archive.org/download/bim_early-english-books-1641-1700_the-queen-like-closet-_wolley-hannah_1672/bim_early-english-books-1641-1700_the-queen-like-closet-_wolley-hannah_1672_djvu.txt",
-      "imprint": "1672.",
-      "photo": "photos/round-14.jpg",
-      "quote": "Take one Quart of Cream, one Pint \nand an half of Wine or Sack , the Juice \nol two Limons with ſome of the Pill, and a \nBranch of Roſemary, ſweeten it very well, \nthen put a little of this Liquor, and a little \nof the Cream into a Baſin, beat them till it \nfroth , put that Froth into the Sillibub pot, \nand ſo do til] the Cream and Wine be done, \nthen cover it cloſe, and ſet it in a cool Cel- \nlar for twelye hours, then eat it.",
-      "why": "Sack, lemon peel and rosemary beaten into cream and left to stand in a cool cellar: the wine curdles the cream, so the dish sets with no gelatine and no eggs, and the long s and the spelling 'Sillibub' belong to a still-room book of the 1670s.",
-      "learn": "A syllabub was cream curdled with sweet wine, not a whipped-cream dessert: the later version, cream whipped and laid over wine poured into a glass, is a different dish with the same name.",
-      "tooEarly": "The dish is set only by wine curdling cream, sweetened to taste and left in a cellar; there is no gelatine, no whisked white of egg and no glass of wine with cream floated on it.",
-      "tooLate": "Sack, rosemary and lemon peel are the spiced wine drinks of the still-room, and the cream is curdled in a pot and left to stand; the later syllabub is whipped cream and white wine served in a glass.",
-      "visionNote": "CLEAN: a glass of pale cream syllabub on a plain white plate on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-12-01T02:22:00.132Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 129920 of 374136 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1672 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a glass of pale cream syllabub on a plain white plate on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop."
         }
       ]
     },
@@ -690,9 +460,319 @@
           "detail": "CLEAN: the two-layer cream-filled cake sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
         }
       ]
+    },
+    {
+      "id": "damson-marmalade",
+      "dish": "Damson marmalade",
+      "decade": 1650,
+      "year": 1656,
+      "yearLabel": "1656",
+      "source": "W. M., The Queens Closet Opened (1656)",
+      "sourceUrl": "https://archive.org/details/bim_early-english-books-1641-1700_the-queens-closet-opened_m-w_1656",
+      "textUrl": "https://archive.org/download/bim_early-english-books-1641-1700_the-queens-closet-opened_m-w_1656/bim_early-english-books-1641-1700_the-queens-closet-opened_m-w_1656_djvu.txt",
+      "imprint": "Printed for Nathaniel Brock, at the Angel 1a Cornhill, 1656,",
+      "photo": "photos/round-24.jpg",
+      "why": "A conserve of damsons and their own weight of hard loaf sugar, boiled in an earthen pipkin set inside a pan of water: sugar alone sets it, and the recipe is written for a still-room with no pectin, no thermometer and no sealed jar.",
+      "learn": "Marmalade began as a stiff fruit paste, not a breakfast spread: the word came from quince paste, and any orchard fruit could be boiled down with its own weight of sugar and cut in slices like cheese.",
+      "tooEarly": "The fruit is set only by an equal weight of hard loaf sugar, broken from a cone and boiled in an earthen pipkin in a water bath, so the conserve belongs to a kitchen without pectin bottles or sugar thermometers.",
+      "tooLate": "The paste is dried and stored without a sealed glass jar or a waxed paper lid, and the sugar comes in hard loaves rather than as preserving sugar in paper bags.",
+      "visionNote": "CLEAN: a thick slice of dark plum paste on a plain white plate on a linen cloth, with a small stoneware jar, a knife and a glass of water out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop.",
+      "quote": "and when they are tender put them out into an earthen pan, and take out all the ſtones and skins, then weigh them, and take the weight with hard Sugar",
+      "proposedAt": "2026-12-03T02:23:09.420Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 237813 of 438387 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1656 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a thick slice of dark plum paste on a plain white plate on a linen cloth, with a small stoneware jar, a knife and a glass of water out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop."
+        }
+      ]
+    },
+    {
+      "id": "portable-soup",
+      "dish": "Portable soup",
+      "decade": 1760,
+      "year": 1769,
+      "yearLabel": "1769",
+      "source": "Elizabeth Raffald, The Experienced English Housekeeper (1769)",
+      "sourceUrl": "https://archive.org/details/experiencedengl01raffgoog",
+      "textUrl": "https://archive.org/download/experiencedengl01raffgoog/experiencedengl01raffgoog_djvu.txt",
+      "imprint": "Eliz. Rafald, Confectioner, near the Exchange, Manchefter, 1769.",
+      "photo": "photos/round-25.jpg",
+      "why": "Veal, beef and ham are boiled down until the liquor is thick like glue, poured into flat dishes, dried in the sun and cut into cakes with round tins: a traveller's provision from a kitchen with no extract factory and no stock cube.",
+      "learn": "Portable soup was the ancestor of the stock cube: a meat glue boiled down, dried hard and packed in a tin box, to be dissolved in boiling water for broth on the road or at sea.",
+      "tooEarly": "The liquor is reduced in an open caldron and dried in the sun on flat earthen dishes, before Liebig's meat extract, the commercial stock cube and the pressure cooker.",
+      "tooLate": "Whole legs of veal and a ham still go into a caldron for hours and the cakes dry in the open air, before factory bouillon, the sealed tin and the refrigerated stock.",
+      "visionNote": "CLEAN: three small dark-brown dried cakes on a plain white plate on a linen cloth, a wooden table edge behind them; no lettering or text, no people, no modern appliance or packaged product, no period prop.",
+      "quote": "put in Chyan Pepper to your Tafte, then pour it on flat Earthen Difhes, a Quarter of an Inch thick, and let it ftand ’till the next. Day, and cut it out with round Tins a little larger than a Crown Piece; lay the Cakes on Difhes, and fet them in the Sun to dry",
+      "proposedAt": "2026-12-03T02:23:09.420Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 14593 of 477594 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1769 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: three small dark-brown dried cakes on a plain white plate on a linen cloth, a wooden table edge behind them; no lettering or text, no people, no modern appliance or packaged product, no period prop."
+        }
+      ]
+    },
+    {
+      "id": "vegetable-pudding",
+      "dish": "Vegetable pudding",
+      "decade": 1850,
+      "year": 1858,
+      "yearLabel": "1858",
+      "source": "Alexis Soyer, A Shilling Cookery for the People (1858 printing)",
+      "sourceUrl": "https://archive.org/details/shillingcookeryf00soye",
+      "textUrl": "https://archive.org/download/shillingcookeryf00soye/shillingcookeryf00soye_djvu.txt",
+      "imprint": "NEW YORK: 18, BEEKMAN STREET. 1858.",
+      "photo": "photos/round-27.jpg",
+      "why": "A pudding of cabbage and roots chopped and turned out whole, printed in a shilling cookery book for working families: the vegetables come from a cottage garden and the kitchen has no tinned food, no gas and no refrigerator.",
+      "learn": "Meatless cookery was sold as economy long before it was a fashion: the vegetarian chapter of a cheap cookery book is addressed to cottagers whose garden grew cabbage and roots.",
+      "tooEarly": "The pudding is built from garden cabbage and roots, boiled and bound and turned out of a cloth, in a kitchen without tinned vegetables, gas or a refrigerator.",
+      "tooLate": "Every vegetable is fresh from the garden and chopped by hand, and the pudding is turned out of a cloth, before tinned and frozen vegetables and the vegetarian restaurant.",
+      "visionNote": "CLEAN: a domed moulded pudding of chopped cabbage and pale root vegetables on a plain white plate on a linen cloth, a bowl and a glass out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop.",
+      "quote": "You must observe, Eloise, that the above receipts are all made with cabbage only. I have made them so, because, while travelling last winter, I found that every cottager grew cabbage, while no other vegetable was to be seen in his garden ; but now that summer is here, I will give you the receipts in the way the monks used to make them ; and, mind, they were all good cooks in those days.",
+      "proposedAt": "2026-12-03T02:23:09.420Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 102255 of 455554 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1858 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a domed moulded pudding of chopped cabbage and pale root vegetables on a plain white plate on a linen cloth, a bowl and a glass out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop."
+        }
+      ]
+    },
+    {
+      "id": "cream-timbales",
+      "dish": "Cream timbales of trumese and nutmese",
+      "decade": 1910,
+      "year": 1911,
+      "yearLabel": "1911",
+      "source": "Evora Bucknum Perkins, The Laurel Health Cookery (1911)",
+      "sourceUrl": "https://archive.org/details/laurelhealthcook00perk",
+      "textUrl": "https://archive.org/download/laurelhealthcook00perk/laurelhealthcook00perk_djvu.txt",
+      "imprint": "Copyright, 1911, by EVORA BUCKNUM PERKINS.",
+      "photo": "photos/round-28.jpg",
+      "why": "The recipe is built on trumese and nutmese, branded nut-and-gluten meats sold by the Sanitarium food companies, and bakes the mixture in small moulds set in a pan of hot water: American vegetarian cookery of the early twentieth century.",
+      "learn": "Meat analogues are older than the modern veggie burger: vegetarian restaurants and sanitariums were cooking with tinned gluten and branded nut meats long before the supermarket freezer.",
+      "tooEarly": "The timbales depend on bought, branded nut-and-gluten meats made in a food factory, so the dish belongs after commercial vegetarian food was being sold by the tin.",
+      "tooLate": "The moulds are set in a pan of water in a moderate oven and the mixture is bound with bread crumbs and eggs, not with the textured soy protein of a later wholefood kitchen.",
+      "visionNote": "CLEAN: two pale moulded timbales and a spoonful of green puree on a plain white plate on a linen cloth, a glass out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop.",
+      "quote": "Put the bread crumbs and milk in a sauce pan or double boiler over the fire, stir until smooth. Remove from the fire, cool, add trumese and nutmese which have been rubbed to a cream together. Stir all very smooth. Add salt and cream and rub through a fine colander.",
+      "proposedAt": "2026-12-03T02:23:09.420Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 286629 of 839288 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1911 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: two pale moulded timbales and a spoonful of green puree on a plain white plate on a linen cloth, a glass out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop."
+        }
+      ]
+    },
+    {
+      "id": "tomato-catsup",
+      "dish": "Tomato catsup",
+      "decade": 1840,
+      "year": 1846,
+      "yearLabel": "1846",
+      "source": "Catharine Beecher, Miss Beecher's Domestic Receipt-Book (1846)",
+      "sourceUrl": "https://archive.org/details/missbeechersdome00beec",
+      "textUrl": "https://archive.org/download/missbeechersdome00beec/missbeechersdome00beec_djvu.txt",
+      "imprint": "HARPER & BROTHERS, 82 CLIFF STREET. 1846.",
+      "photo": "photos/round-26.jpg",
+      "why": "Tomatoes are scalded, salted for a day, then boiled with cloves, pepper and nutmeg and thinned with wine: an American preserve from the years when the tomato had only just become an ordinary garden crop and catsup was a thin spiced sauce.",
+      "learn": "Ketchup was a spiced, salty preserve rather than the sweet bottled sauce of later shops, and the tomato version is American; the word itself came from a fermented fish sauce of East Asia by way of Malay.",
+      "tooEarly": "Tomatoes are a New World fruit used here by the quart, so the sauce belongs after the plant had spread from Mexico into American kitchen gardens; the formula has no sugar and no bottle.",
+      "tooLate": "The sauce keeps by salt, wine and spice and is bottled by hand, before the sweetened factory ketchup, the printed label and the tin cap.",
+      "visionNote": "CLEAN: a small white bowl of dark red sauce on a white plate with a spoon, on a linen cloth, a glass of water out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop.",
+      "quote": "Pour boiling water on the tomatoes, let them stand un- til you can rub off the skin, then cover them with salt, and let them stand twenty-four hours. Then strain them, and to two quarts put three ounces of cloves, two ounces of pepper, two nutmegs. Boil half an hour, then add a pint of wine.",
+      "proposedAt": "2026-12-03T02:23:44.903Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 148058 of 510407 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1846 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a small white bowl of dark red sauce on a white plate with a spoon, on a linen cloth, a glass of water out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop."
+        }
+      ]
     }
   ],
   "accepted": [
+    {
+      "id": "sillibub",
+      "dish": "Sillibub",
+      "decade": 1670,
+      "year": 1672,
+      "yearLabel": "1672",
+      "source": "Hannah Woolley, The Queen-like Closet, or Rich Cabinet (second edition, 1672)",
+      "sourceUrl": "https://archive.org/details/bim_early-english-books-1641-1700_the-queen-like-closet-_wolley-hannah_1672",
+      "photo": "photos/round-14.jpg",
+      "quote": "Take one Quart of Cream, one Pint \nand an half of Wine or Sack , the Juice \nol two Limons with ſome of the Pill, and a \nBranch of Roſemary, ſweeten it very well, \nthen put a little of this Liquor, and a little \nof the Cream into a Baſin, beat them till it \nfroth , put that Froth into the Sillibub pot, \nand ſo do til] the Cream and Wine be done, \nthen cover it cloſe, and ſet it in a cool Cel- \nlar for twelye hours, then eat it.",
+      "why": "Sack, lemon peel and rosemary beaten into cream and left to stand in a cool cellar: the wine curdles the cream, so the dish sets with no gelatine and no eggs, and the long s and the spelling 'Sillibub' belong to a still-room book of the 1670s.",
+      "learn": "A syllabub was cream curdled with sweet wine, not a whipped-cream dessert: the later version, cream whipped and laid over wine poured into a glass, is a different dish with the same name.",
+      "tooEarly": "The dish is set only by wine curdling cream, sweetened to taste and left in a cellar; there is no gelatine, no whisked white of egg and no glass of wine with cream floated on it.",
+      "tooLate": "Sack, rosemary and lemon peel are the spiced wine drinks of the still-room, and the cream is curdled in a pot and left to stand; the later syllabub is whipped cream and white wine served in a glass.",
+      "acceptedAt": "2026-12-02T23:17:59.524Z"
+    },
+    {
+      "id": "tapioca-custard-pudding",
+      "dish": "Tapioca custard pudding",
+      "decade": 1890,
+      "year": 1896,
+      "yearLabel": "1896",
+      "source": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1896)",
+      "sourceUrl": "https://archive.org/details/bwb_S0-CJG-167",
+      "photo": "photos/round-12.jpg",
+      "quote": "Soak tapioca one hour in cold water to cover, drain, add to milk, and cook in double boiler thirty minutes; beat eges slightly, add sugar and salt, pour on gradually hot mixture, turn into buttered pudding-dish, add butter, pee thirty minutes in slow oven.",
+      "why": "A double boiler, a measured thirty minutes and a slow oven: the cooking school's exact method, and tapioca as an everyday starch of the American kitchen.",
+      "learn": "Custard puddings thickened with tapioca were a standard of the cooking-school repertoire; the double boiler kept the eggs from curdling.",
+      "tooEarly": "Pearl tapioca and a double boiler, with the oven timed to the minute: the pudding belongs to the measured kitchen, not to the hearth.",
+      "tooLate": "The custard is still made from milk, eggs and starch in a home oven, before the instant mix.",
+      "acceptedAt": "2026-12-02T23:12:27.551Z"
+    },
+    {
+      "id": "apple-tapioca",
+      "dish": "Apple tapioca",
+      "decade": 1890,
+      "year": 1896,
+      "yearLabel": "1896",
+      "source": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1896)",
+      "sourceUrl": "https://archive.org/details/bwb_S0-CJG-167",
+      "photo": "photos/round-11.jpg",
+      "quote": "Soak tapioca one hour in cold water to cover, drain, add boiling water and salt; cook in double boiler until trans- parent. Core and pare apples, arrange in buttered pud- ding-dish, fill cavities with sugar, pour over tapioca, and bake in moderate oven until apples are soft. Serve with sugar and cream or Cream Sauce I.",
+      "why": "Tapioca, a double boiler and a measured oven: the recipe comes from the cooking-school kitchen of the late nineteenth century, where every step is timed and every ingredient is weighed.",
+      "learn": "Fannie Farmer's school made 'moderate oven' and level cups standard; tapioca pudding was a cheap, filling dessert of the American home kitchen.",
+      "tooEarly": "Pearl tapioca from the shop and a double boiler on the stove: the dish belongs after packaged starch and measured heat arrived, not to the open-hearth kitchen.",
+      "tooLate": "The pudding is still baked from raw apples and pearl tapioca in a home oven, before the instant pudding packet.",
+      "acceptedAt": "2026-12-02T23:10:00.832Z"
+    },
+    {
+      "id": "cheshire-pork-pie",
+      "dish": "Cheshire pork pie",
+      "decade": 1740,
+      "year": 1748,
+      "yearLabel": "1748",
+      "source": "Hannah Glasse, The Art of Cookery Made Plain and Easy (1748)",
+      "sourceUrl": "https://archive.org/details/bim_eighteenth-century_the-art-of-cookery-made_glasse-hannah_1748",
+      "photo": "photos/round-10.jpg",
+      "quote": "TA K E ſome ſalt Pork that has been boiled, cut it into thin Slices, an equal Quantity of Potatoes, pared and ſliced thin, make a good Cruſt, cover the Diſh, lay a Layer of Meat, ſeaſoned with a little Pepper, and a Layer of Potatoes ; then a Layer of Meat, a Layer of Potatoes, and ſo on till your Pye is full.",
+      "why": "Potatoes layered with salt pork under a standing crust: the potato reached English kitchens slowly, and a savoury pie built on it belongs to the eighteenth century, not to the Tudor table.",
+      "learn": "The potato came from the Andes and took two centuries to reach ordinary English pies; this 'Cheshire' pie is a layered pie, not the cold raised pork pie of later shops.",
+      "tooEarly": "Potatoes, pepper and a standing crust, with no tomato and no measured cups: the pie belongs after the potato reached English kitchens, not to the Tudor table.",
+      "tooLate": "The pie is still built in layers under a hand-raised crust and baked in a gentle oven, before the shop pie and the gas range.",
+      "acceptedAt": "2026-12-02T23:08:11.366Z"
+    },
+    {
+      "id": "gooseberry-fool",
+      "dish": "Gooseberry fool",
+      "decade": 1740,
+      "year": 1748,
+      "yearLabel": "1748",
+      "source": "Hannah Glasse, The Art of Cookery Made Plain and Easy (1748)",
+      "sourceUrl": "https://archive.org/details/bim_eighteenth-century_the-art-of-cookery-made_glasse-hannah_1748",
+      "photo": "photos/round-9.jpg",
+      "quote": "T AK E two Quarts of Gooſeberries, ſet them on the Fire in about a Quart of Water. When they begin to fimmer, and turn yellow, and begin to plump, throw them into a Cullender to drain the Water out; then with the Back of a Spoon carefully {queeze the Pulp, throw the Sieve into a Diſh, make them pretty {weer, and let them ſtand till they are cold.",
+      "why": "A fool is stewed fruit folded into scalded cream and eggs, set to cool with no gelatine and no chemical raising agent: English summer cooking of the mid-eighteenth century, in the spelling and long s of the 1748 edition.",
+      "learn": "A 'fool' is fruit folded into cream or custard, and gooseberry was its classic fruit; the dessert is older than the Victorian moulded pudding that later took its place on the table.",
+      "tooEarly": "Fruit, cream and eggs scalded over an open fire, with no gelatine, no baking powder and no measured cups: the dish belongs to the kitchen before the Victorian mould.",
+      "tooLate": "The cream is still set with eggs alone and the fruit sweetened by taste, before the tin of custard and the refrigerated mould.",
+      "acceptedAt": "2026-12-02T23:06:45.351Z"
+    },
     {
       "id": "war-bread",
       "dish": "War bread",

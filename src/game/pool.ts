@@ -101,7 +101,17 @@ export function acceptCandidate(
 ): PoolFile {
   const candidate = pool.candidates.find((entry) => entry.id === id);
   if (!candidate) throw new Error(`no candidate with id ${id}`);
-  const { proposedAt: _proposedAt, gates: _gates, ...round } = candidate;
+  // The accepted round is what the public game plays: the gate-only fields
+  // (the plain text URL, the imprint line, the vision note) must not travel
+  // with it, or the shipped bundle would carry candidate data.
+  const {
+    proposedAt: _proposedAt,
+    gates: _gates,
+    textUrl: _textUrl,
+    imprint: _imprint,
+    visionNote: _visionNote,
+    ...round
+  } = candidate;
   const accepted: AcceptedRound = { ...round, acceptedAt: now.toISOString() };
   return {
     ...pool,
@@ -151,7 +161,11 @@ export function writeDerivedFiles(pool: PoolFile, repoRoot: string): void {
   const acceptedFile: AcceptedFile = { version: 1, rounds: accepted };
   writeJson(join(repoRoot, ACCEPTED_PATH), acceptedFile);
 
-  const photos = [...new Set(accepted.map((round) => round.photo))].sort();
+  // Natural order, so round-2 comes before round-10: a plain lexicographic
+  // sort writes imports the import sorter then flags as unsorted.
+  const photos = [...new Set(accepted.map((round) => round.photo))].sort(
+    (a, b) => a.localeCompare(b, "en", { numeric: true }),
+  );
   const missing = photos.filter((photo) => !existsSync(join(repoRoot, photo)));
   if (missing.length > 0) {
     throw new Error(
