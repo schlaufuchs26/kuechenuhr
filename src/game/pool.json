@@ -2,98 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "baked-beefsteak-pudding",
-      "dish": "Baked beef-steak pudding",
-      "decade": 1860,
-      "year": 1869,
-      "yearLabel": "1869",
-      "source": "Isabella Beeton, The Book of Household Management (first edition 1861; the 1869 edition is quoted here)",
-      "sourceUrl": "https://archive.org/details/b21527805",
-      "textUrl": "https://archive.org/download/b21527805/b21527805_djvu.txt",
-      "imprint": "Warwick House, Paternoster Row, 1869.",
-      "photo": "photos/round-13.jpg",
-      "quote": "Mode. Cut the steaks into nice square pieces, with a small quantity of fat, and the kidney divided into small pieces. Make a batter of flour, eggs, and milk in the above proportion ; lay a little of it at the bottom of a pie-dish ; then put in the steaks and kidney, which should be well seasoned with pepper and salt, and pour over the re- mainder of the batter, and bake for i'/2 hour in a brisk, but not fierce oven",
-      "why": "A batter pudding around steak and kidney, with quantities for a whole household and the oven named only as 'brisk, but not fierce': Victorian middle-class cooking for servants, before the gas range and the thermostat.",
-      "learn": "Beeton's 'batter pudding' is meat baked inside a pour-over batter, a filling family dish of the Victorian middle class; the numbered format and the cost line are her book's signature.",
-      "tooEarly": "A batter poured over steak and kidney and baked in a named oven: the dish belongs to the household book with servants, not to the open-hearth kitchen.",
-      "tooLate": "The pudding is still made from flour, eggs and milk with no raising agent and no tin, before the packaged suet and the gas oven.",
-      "visionNote": "CLEAN: a baked beef-steak pudding in a plain white pie dish on a neutral linen table, no lettering, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-11-30T17:39:25.215Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 849181 of 3000408 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1869 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a baked beef-steak pudding in a plain white pie dish on a neutral linen table, no lettering, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "maccaroni",
-      "dish": "Maccaroni",
-      "decade": 1780,
-      "year": 1789,
-      "yearLabel": "1789",
-      "source": "John Farley, The London Art of Cookery (sixth edition, 1789)",
-      "sourceUrl": "https://archive.org/details/b2152967x",
-      "textUrl": "https://archive.org/download/b2152967x/b2152967x_djvu.txt",
-      "imprint": "St.  Paul’s  Church-Yard.  1789,",
-      "photo": "photos/round-15.jpg",
-      "quote": "HAVING  boiled  four  ounces  of  maccaroni  till  it \nbe  quite  tender,  lay  it  on  a fieve  to  drain,  and  then  put \nit  into  a toffmg-pan,  with  about  a gill  of  cream,  and  a \npiece  of  butter  rolled  in  flour.  Boil  it  five  minutes, \npour  it  on  a plate,  lay  Parmefan  cheefe  toafted  all  over \nit,  and,  as  it  foon  grows  cold,  fend  it  up  on  a water-plate",
-      "why": "Pasta boiled, drained and finished in a tossing-pan with cream, butter and toasted Parmesan, then sent up on a water-plate to keep it hot: a fashionable Italian import in an English cook's book, in the long-s OCR of an eighteenth-century edition.",
-      "learn": "In the eighteenth century macaroni was a luxury import cooked with cream and Parmesan, not the cheap baked dish of later decades; the word also named the fashionable young men who had eaten it on the Grand Tour.",
-      "tooEarly": "Parmesan and pipe macaroni are bought goods, and the dish is finished with cream in a tossing-pan: that is a kitchen trading with Italy, not one that makes its own pasta from a board of flour.",
-      "tooLate": "The pasta is boiled first and only then dressed with cream and cheese on a water-plate: no tin of tomatoes, no baking dish and no oven gratin.",
-      "visionNote": "CLEAN: baked macaroni with a cheese crust on a plain white plate on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-12-01T02:22:00.132Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 299819 of 890429 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1789 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: baked macaroni with a cheese crust on a plain white plate on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
       "id": "yorkshire-pudding",
       "dish": "Yorkshire pudding",
       "decade": 1800,
@@ -690,9 +598,271 @@
           "detail": "CLEAN: a small white bowl of dark red sauce on a white plate with a spoon, on a linen cloth, a glass of water out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop."
         }
       ]
+    },
+    {
+      "id": "olio-podrida",
+      "dish": "Olio podrida",
+      "decade": 1680,
+      "year": 1685,
+      "yearLabel": "1685",
+      "source": "Robert May, The Accomplisht Cook (fifth edition, 1685)",
+      "sourceUrl": "https://archive.org/details/theaccomplishtco22790gut",
+      "textUrl": "https://archive.org/download/theaccomplishtco22790gut/22790-8.txt",
+      "imprint": "in St. _Pauls Church-Yard_, 1685.",
+      "photo": "photos/round-29.jpg",
+      "quote": "Take a Pipkin or Pot of some three Gallons, fill it with fair water,\nand set it over a Fire of Charcoals, and put in first your hardest\nmeats, a rump of Beef, _Bolonia_ sausages, neats tongues two dry,\nand two green, boiled and larded, about two hours after the Pot is\nboil'd and scummed: but put in more presently after your Beef is\nscum'd, Mutton, Venison, Pork, Bacon, all the aforesaid in Gubbins,\nas big as a Ducks Egg, in equal pieces; put in also Carrots,\nTurnips, Onions, Cabbidge, in good big pieces, as big as your meat,\na faggot of sweet herbs, well bound up, and some whole Spinage,\nSorrel, Burrage, Endive, Marigolds, and other good Pot-Herbs a\nlittle chopped; and sometimes _French_ Barley, or Lupins green or\ndry.",
+      "why": "One pot over charcoal holding beef, mutton, venison, pork and bacon with roots and whole pot-herbs, finished with cloves, mace and saffron: the Spanish olla as an English court cook served it, with bought Bologna sausage and dried neats tongues standing in for fresh meat.",
+      "learn": "An olio is the English name for the Spanish olla podrida, a whole banquet cooked in one pot; the English version keeps the sausage and the saffron, adds French barley and pot-herbs, and the word survived in English for any mixed stew.",
+      "tooEarly": "A pipkin of three gallons set over a fire of charcoal and filled with beef, venison, mutton, bacon and whole birds is a kitchen that cooks one banquet in a single pot, with no range, no oven and no separate saucepans.",
+      "tooLate": "The pot is seasoned with cloves, mace and saffron rather than with pepper and cayenne, and the meat is salted, dried or bought as sausage instead of coming fresh from a shop; no potato, tomato or chilli appears anywhere in it.",
+      "visionNote": "CLEAN: a mixed meat and vegetable stew in a plain white bowl on a plain linen surface, no visible lettering or text, no people, no modern appliance or packaged product, no period prop.",
+      "proposedAt": "2026-12-04T02:17:33.570Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 44744 of 795945 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1685 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a mixed meat and vegetable stew in a plain white bowl on a plain linen surface, no visible lettering or text, no people, no modern appliance or packaged product, no period prop."
+        }
+      ]
+    },
+    {
+      "id": "cream-pancakes",
+      "dish": "Pancakes of cream and sack",
+      "decade": 1720,
+      "year": 1723,
+      "yearLabel": "1723",
+      "source": "Robert Smith, Court Cookery: or, The Compleat English Cook (1723)",
+      "sourceUrl": "https://archive.org/details/bim_eighteenth-century_court-cookery-_smith-robert-cook_1723",
+      "textUrl": "https://archive.org/download/bim_eighteenth-century_court-cookery-_smith-robert-cook_1723/bim_eighteenth-century_court-cookery-_smith-robert-cook_1723_djvu.txt",
+      "imprint": "M DCC XXIII.",
+      "photo": "photos/round-30.jpg",
+      "quote": "a Pint of thick Cream, three or \nfour ſpoonfuls of Sack, and half a Pint \nof the beſt Flower, ſix Eggs, but three \nWhites, a ſmall Nutmeg grated, a quarter of \na Pound of melted Butter, a little Salt and \nSixpenny Sugar; fry theſe thin over a clear \nFire, 1n a dry Pan.",
+      "why": "Cream, sack, grated nutmeg and sixpenny sugar with no raising agent at all, fried thin in a dry pan over a clear fire: a rich batter for a household that buys its spice and its sherry by the penny and has no griddle and no oven thermometer.",
+      "learn": "Sixpenny sugar is sugar sold at sixpence the pound, a price a household book could print; the batter is cream and sack rather than milk, so the pancakes are a rich dish and not a way of using up the dairy.",
+      "tooEarly": "The batter is cream, sack and grated nutmeg with no raising agent and no sugar bought by the loaf, and it is fried in a dry pan over an open fire rather than on a cast-iron range with a regulated hotplate.",
+      "tooLate": "Nothing leavens the batter and nothing is measured in cups: the cook grates her own nutmeg, melts butter by hand and fries thin pancakes in a pan she heats by eye, where a later kitchen would use baking powder and a measured cup.",
+      "visionNote": "CLEAN: folded thin pancakes on a plain white plate on a plain linen surface, with plain modern cutlery and a glass of water, no visible lettering or text, no people, no modern appliance or packaged product, no period prop.",
+      "proposedAt": "2026-12-04T02:17:33.570Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 89812 of 226216 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1723 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: folded thin pancakes on a plain white plate on a plain linen surface, with plain modern cutlery and a glass of water, no visible lettering or text, no people, no modern appliance or packaged product, no period prop."
+        }
+      ]
+    },
+    {
+      "id": "sally-lunn",
+      "dish": "Sally Lunn",
+      "decade": 1830,
+      "year": 1832,
+      "yearLabel": "1832",
+      "source": "A Boston Housekeeper, The Cook's Own Book (1832)",
+      "sourceUrl": "https://archive.org/details/cooksownbookbein00leeniala",
+      "textUrl": "https://archive.org/download/cooksownbookbein00leeniala/cooksownbookbein00leeniala_djvu.txt",
+      "imprint": "Entered,  according  to  act  of  Congress,  in  the  year  1832,  by",
+      "photo": "photos/round-31.jpg",
+      "quote": "Take  three  quarts \nof  dried  flour,  half  a  cupful  of  yeast,  a  quar- \nter of  a  pound  of  butter,  melted  in  a  sufficient \nquantity  of  milk  to  dissolve  it,  the  yolks  of \nthree  eggs,  and  a  little  salt:  make  these  in- \ngredients into  a  light  dough,  let  it  stand  be- \nfore the  fire  (covered),  for  an  hour  to  rise, \nand  bake  in  a  quick  oven.  The  above  may \nbe  made  into  small  cakes.",
+      "why": "A rich yeast dough of flour, butter, milk and egg yolks, stood before the fire to rise and baked in a quick oven, measured in quarts and cupfuls: the Bath bun as an American household book had taken it over.",
+      "learn": "Sally Lunn is a Bath baker's name that became a bread; the American version is a soft enriched bun raised with yeast, and 'half a cupful of yeast' is a household measure that an English book of the same years would not print.",
+      "tooEarly": "The dough rises on yeast stood before the fire, and the oven is only 'quick', its heat judged by hand: the leavening is a living plant and the cook has no thermometer and no chemical powder to fall back on.",
+      "tooLate": "No baking powder, no soda and no timed oven appear: the bread is raised by yeast alone and baked by eye, where a later American book would leaven with powder and give the oven a temperature in degrees.",
+      "visionNote": "CLEAN: a split round golden bun on a plain white plate on a plain linen surface, with plain modern cutlery and a glass of water, no visible lettering or text, no people, no modern appliance or packaged product, no period prop.",
+      "proposedAt": "2026-12-04T02:17:33.570Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 955643 of 1522189 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1832 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a split round golden bun on a plain white plate on a plain linen surface, with plain modern cutlery and a glass of water, no visible lettering or text, no people, no modern appliance or packaged product, no period prop."
+        }
+      ]
+    },
+    {
+      "id": "boston-baked-beans",
+      "dish": "Boston baked beans",
+      "decade": 1870,
+      "year": 1876,
+      "yearLabel": "1876",
+      "source": "Mary F. Henderson, Practical Cooking and Dinner Giving (1876)",
+      "sourceUrl": "https://archive.org/details/practicalcooking00hend",
+      "textUrl": "https://archive.org/download/practicalcooking00hend/practicalcooking00hend_djvu.txt",
+      "imprint": "Entered  according  to  Act  of  Congress,  in  the  year  1876,  by",
+      "photo": "photos/round-32.jpg",
+      "quote": "Put  one  and  one-half  pints  of  medium-sized  navy  beans  into \na  quart  bean-pot ;  fill  it  wdth  water,  and  let  it  stand  overnight. \nIn  the  morning,  pour  off  the  water,  and  cover  the  beans  with \nfresh  water  in  which  is  mixed  one  table-spoonful  of  molasses. \nPut  a  quarter  of  a  pound  of  pickled  pork  in  the  centre,  leaving \na  quarter  of  an  inch  of  pork  above  the  beans.  Bake  them \neight  hours  with  a  steady  fire,  and,  without  stirring  the  beans, \nadd  a  cupful  of  hot  water  every*  hour  but  the  last  two.",
+      "why": "Dried beans, molasses and a piece of pickled pork in a narrow-mouthed bean-pot, baked eight hours with hot water added every hour: the New England Saturday-night dish, sweetened with West Indian molasses and cooked in a pot made for it.",
+      "learn": "Boston baked beans are a Sabbath dish: baked overnight so that no work was done on Sunday, sweetened with molasses from the Caribbean, and kept whole by a narrow-mouthed earthenware pot instead of a wide pan.",
+      "tooEarly": "The beans are sweetened with molasses and baked for eight hours in a closed oven with a steady fire, in a pot turned expressly for the purpose: that is a kitchen with cheap plantation sugar and an oven door that shuts.",
+      "tooLate": "The beans are dried, soaked overnight and baked with a piece of home-pickled pork, with no tin, no label and no canned sauce anywhere: the dish is still made from the raw ingredients in a pot.",
+      "visionNote": "CLEAN: baked beans with a piece of pork in a plain white bowl on a plain linen surface, with plain modern cutlery, no visible lettering or text, no people, no modern appliance or packaged product, no period prop.",
+      "proposedAt": "2026-12-04T02:17:33.570Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 292008 of 700111 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1876 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: baked beans with a piece of pork in a plain white bowl on a plain linen surface, with plain modern cutlery, no visible lettering or text, no people, no modern appliance or packaged product, no period prop."
+        }
+      ]
+    },
+    {
+      "id": "whipped-cream-pie",
+      "dish": "Whipped cream pie",
+      "decade": 1910,
+      "year": 1911,
+      "yearLabel": "1911",
+      "source": "Minnie C. Fox, The Blue Grass Cook Book (Duffield & Company printing, 1911)",
+      "sourceUrl": "https://archive.org/details/bluegrasscookboo00foxmrich",
+      "textUrl": "https://archive.org/download/bluegrasscookboo00foxmrich/bluegrasscookboo00foxmrich_djvu.txt",
+      "imprint": "1911",
+      "photo": "photos/round-33.jpg",
+      "quote": "Make  a  moderately  rich  pastry  and  cook  and  set \naside  to  cool.  Take  1  cup  of  rich  sweet  cream, \nwhich  has  been  on  ice  for  1  hour,  sweeten  to  taste, \nand  flavor  with  vanilla  and  whip  to  a  froth. \nSpread  on  the  pie-crusts  and  serve.  A  little  jelly \nplaced  in  tiny  bits  over  the  pie  adds  to  its  appear- \nance. This  makes  2  pies.",
+      "why": "Cream kept on ice for an hour, then whipped with sugar and vanilla over a baked pastry shell and finished with bits of jelly: a Kentucky cook's icebox pie, which needs cold cream and a supply of ice brought in from outside.",
+      "learn": "Whipped cream holds its shape only when the cream is cold, so the pie depends on the ice trade: Southern kitchens had iceboxes and bottled vanilla extract well before they had electric refrigeration.",
+      "tooEarly": "The cream stands on ice for an hour before it is whipped and the flavour comes from a bottle of vanilla: that is a kitchen with an icebox and an extract, not one that churns butter and scrapes its own vanilla pods.",
+      "tooLate": "Nothing stabilises the cream but cold and beating: there is no gelatine, no condensed milk and no electric mixer, and the pie is set with jelly rather than with a modern whipping agent.",
+      "visionNote": "CLEAN: a cream pie with whipped cream and small red jelly pieces in a plain white dish on a plain linen surface, with a plain white plate and modern cutlery behind it, no visible lettering or text, no people, no modern appliance or packaged product, no period prop.",
+      "proposedAt": "2026-12-04T02:17:33.570Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 178166 of 267971 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1911 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a cream pie with whipped cream and small red jelly pieces in a plain white dish on a plain linen surface, with a plain white plate and modern cutlery behind it, no visible lettering or text, no people, no modern appliance or packaged product, no period prop."
+        }
+      ]
     }
   ],
   "accepted": [
+    {
+      "id": "maccaroni",
+      "dish": "Maccaroni",
+      "decade": 1780,
+      "year": 1789,
+      "yearLabel": "1789",
+      "source": "John Farley, The London Art of Cookery (sixth edition, 1789)",
+      "sourceUrl": "https://archive.org/details/b2152967x",
+      "photo": "photos/round-15.jpg",
+      "quote": "HAVING  boiled  four  ounces  of  maccaroni  till  it \nbe  quite  tender,  lay  it  on  a fieve  to  drain,  and  then  put \nit  into  a toffmg-pan,  with  about  a gill  of  cream,  and  a \npiece  of  butter  rolled  in  flour.  Boil  it  five  minutes, \npour  it  on  a plate,  lay  Parmefan  cheefe  toafted  all  over \nit,  and,  as  it  foon  grows  cold,  fend  it  up  on  a water-plate",
+      "why": "Pasta boiled, drained and finished in a tossing-pan with cream, butter and toasted Parmesan, then sent up on a water-plate to keep it hot: a fashionable Italian import in an English cook's book, in the long-s OCR of an eighteenth-century edition.",
+      "learn": "In the eighteenth century macaroni was a luxury import cooked with cream and Parmesan, not the cheap baked dish of later decades; the word also named the fashionable young men who had eaten it on the Grand Tour.",
+      "tooEarly": "Parmesan and pipe macaroni are bought goods, and the dish is finished with cream in a tossing-pan: that is a kitchen trading with Italy, not one that makes its own pasta from a board of flour.",
+      "tooLate": "The pasta is boiled first and only then dressed with cream and cheese on a water-plate: no tin of tomatoes, no baking dish and no oven gratin.",
+      "acceptedAt": "2026-12-03T22:21:46.153Z"
+    },
+    {
+      "id": "baked-beefsteak-pudding",
+      "dish": "Baked beef-steak pudding",
+      "decade": 1860,
+      "year": 1869,
+      "yearLabel": "1869",
+      "source": "Isabella Beeton, The Book of Household Management (first edition 1861; the 1869 edition is quoted here)",
+      "sourceUrl": "https://archive.org/details/b21527805",
+      "photo": "photos/round-13.jpg",
+      "quote": "Mode. Cut the steaks into nice square pieces, with a small quantity of fat, and the kidney divided into small pieces. Make a batter of flour, eggs, and milk in the above proportion ; lay a little of it at the bottom of a pie-dish ; then put in the steaks and kidney, which should be well seasoned with pepper and salt, and pour over the re- mainder of the batter, and bake for i'/2 hour in a brisk, but not fierce oven",
+      "why": "A batter pudding around steak and kidney, with quantities for a whole household and the oven named only as 'brisk, but not fierce': Victorian middle-class cooking for servants, before the gas range and the thermostat.",
+      "learn": "Beeton's 'batter pudding' is meat baked inside a pour-over batter, a filling family dish of the Victorian middle class; the numbered format and the cost line are her book's signature.",
+      "tooEarly": "A batter poured over steak and kidney and baked in a named oven: the dish belongs to the household book with servants, not to the open-hearth kitchen.",
+      "tooLate": "The pudding is still made from flour, eggs and milk with no raising agent and no tin, before the packaged suet and the gas oven.",
+      "acceptedAt": "2026-12-03T22:21:38.880Z"
+    },
     {
       "id": "sillibub",
       "dish": "Sillibub",

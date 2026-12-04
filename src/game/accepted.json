@@ -2,6 +2,38 @@
   "version": 1,
   "rounds": [
     {
+      "id": "maccaroni",
+      "dish": "Maccaroni",
+      "decade": 1780,
+      "year": 1789,
+      "yearLabel": "1789",
+      "source": "John Farley, The London Art of Cookery (sixth edition, 1789)",
+      "sourceUrl": "https://archive.org/details/b2152967x",
+      "photo": "photos/round-15.jpg",
+      "quote": "HAVING  boiled  four  ounces  of  maccaroni  till  it \nbe  quite  tender,  lay  it  on  a fieve  to  drain,  and  then  put \nit  into  a toffmg-pan,  with  about  a gill  of  cream,  and  a \npiece  of  butter  rolled  in  flour.  Boil  it  five  minutes, \npour  it  on  a plate,  lay  Parmefan  cheefe  toafted  all  over \nit,  and,  as  it  foon  grows  cold,  fend  it  up  on  a water-plate",
+      "why": "Pasta boiled, drained and finished in a tossing-pan with cream, butter and toasted Parmesan, then sent up on a water-plate to keep it hot: a fashionable Italian import in an English cook's book, in the long-s OCR of an eighteenth-century edition.",
+      "learn": "In the eighteenth century macaroni was a luxury import cooked with cream and Parmesan, not the cheap baked dish of later decades; the word also named the fashionable young men who had eaten it on the Grand Tour.",
+      "tooEarly": "Parmesan and pipe macaroni are bought goods, and the dish is finished with cream in a tossing-pan: that is a kitchen trading with Italy, not one that makes its own pasta from a board of flour.",
+      "tooLate": "The pasta is boiled first and only then dressed with cream and cheese on a water-plate: no tin of tomatoes, no baking dish and no oven gratin.",
+      "acceptedAt": "2026-12-03T22:21:46.153Z"
+    },
+    {
+      "id": "baked-beefsteak-pudding",
+      "dish": "Baked beef-steak pudding",
+      "decade": 1860,
+      "year": 1869,
+      "yearLabel": "1869",
+      "source": "Isabella Beeton, The Book of Household Management (first edition 1861; the 1869 edition is quoted here)",
+      "sourceUrl": "https://archive.org/details/b21527805",
+      "photo": "photos/round-13.jpg",
+      "quote": "Mode. Cut the steaks into nice square pieces, with a small quantity of fat, and the kidney divided into small pieces. Make a batter of flour, eggs, and milk in the above proportion ; lay a little of it at the bottom of a pie-dish ; then put in the steaks and kidney, which should be well seasoned with pepper and salt, and pour over the re- mainder of the batter, and bake for i'/2 hour in a brisk, but not fierce oven",
+      "why": "A batter pudding around steak and kidney, with quantities for a whole household and the oven named only as 'brisk, but not fierce': Victorian middle-class cooking for servants, before the gas range and the thermostat.",
+      "learn": "Beeton's 'batter pudding' is meat baked inside a pour-over batter, a filling family dish of the Victorian middle class; the numbered format and the cost line are her book's signature.",
+      "tooEarly": "A batter poured over steak and kidney and baked in a named oven: the dish belongs to the household book with servants, not to the open-hearth kitchen.",
+      "tooLate": "The pudding is still made from flour, eggs and milk with no raising agent and no tin, before the packaged suet and the gas oven.",
+      "acceptedAt": "2026-12-03T22:21:38.880Z"
+    },
+    {
       "id": "sillibub",
       "dish": "Sillibub",
       "decade": 1670,
