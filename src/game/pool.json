@@ -2,144 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "yorkshire-pudding",
-      "dish": "Yorkshire pudding",
-      "decade": 1800,
-      "year": 1809,
-      "yearLabel": "1809",
-      "source": "Maria Eliza Rundell, A New System of Domestic Cookery (new edition, 1809)",
-      "sourceUrl": "https://archive.org/details/b21530749",
-      "textUrl": "https://archive.org/download/b21530749/b21530749_djvu.txt",
-      "imprint": "1809.",
-      "photo": "photos/round-16.jpg",
-      "quote": "Mix  five  spoonfuls  of  flour,  with  a quart  of  milk,  and \nthree  eggs  well  beaten.  Butter  the  pan.  When  brown \nby  baking  under  the  meat,  turn  the  other  side  upwards, \nand  brown  that.  It  should  be  made  in  a square  pan, \nand  cut  into  pieces  to  come  to  table.  Set  it  over  a \nchafing-dish  at  first,  and  stir  it  some  minutes.",
-      "why": "A batter of flour, milk and eggs baked in the dripping under the roasting meat and then turned to brown the other side: the savoury pudding that took the name of the county where it cooked under a spit.",
-      "learn": "Yorkshire pudding began as a slab of batter baked under the joint, cut into squares and served with the meat; the individual puffed tins and the set order of the Sunday roast came later.",
-      "tooEarly": "The batter bakes under the meat and is turned to brown, and the pan is set over a chafing-dish at first: a coal fire with a spit and a dripping pan, not an oven with a dial.",
-      "tooLate": "Flour, milk and eggs with no raising agent, baked in the fat that falls from the roast: before the tin of baking powder and the measured cup.",
-      "visionNote": "CLEAN: a piece of golden baked batter pudding on a plain white plate on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-12-01T02:22:00.132Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 361921 of 726608 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1809 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a piece of golden baked batter pudding on a plain white plate on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "mince-pies",
-      "dish": "Mince pies",
-      "decade": 1840,
-      "year": 1845,
-      "yearLabel": "1845",
-      "source": "Eliza Acton, Modern Cookery, in All Its Branches (1845)",
-      "sourceUrl": "https://archive.org/details/b21531857",
-      "textUrl": "https://archive.org/download/b21531857/b21531857_djvu.txt",
-      "imprint": "1845,",
-      "photo": "photos/round-17.jpg",
-      "quote": "Butter  some  tin  pattypans  well,  and  line  them  evenly \nwith  fine  puff  paste  rolled  thin ; fill  them  with  mince- \nmeat, moisten  the  edges  of  the  covers,  which  should  be \nnearly  a quarter-inch  thick,  close  the  pies  carefully, \ntrim  off  the  superfluous  paste,  make  a small  aperture  in \nthe  centre  of  the  crust  with  a fork  or  the  point  of  a \nknife,  ice  the  pies  with  cold  water  and  sifted  sugar, \n(see  page  402)  or  not,  at  pleasure,  and  bake  them  half  an \nhour  in  a well-heated  oven",
-      "why": "Small pies lined with fine puff paste in tin patty-pans, filled with mincemeat and iced with cold water and sifted sugar: a professional pastry kitchen that measures its covers to the quarter-inch and cross-refers to page 402 of its own book.",
-      "learn": "To ice a pie in this book is to brush it with cold water and dust it with sugar, not to cover it with fondant: the word moved with the sugar work, from the pastry cook to the confectioner.",
-      "tooEarly": "The paste is a fine puff paste worked in small tin patty-pans and the pies are iced with sifted sugar: refined sugar and a pastry cook's tins belong to a kitchen with a hot oven, not to a hearth with a pot.",
-      "tooLate": "The mincemeat is made beforehand and the pies bake in half an hour in a well-heated oven: no refrigerated pastry and no packet of ready-made mincemeat.",
-      "visionNote": "CLEAN: two small round mince pies with pastry lids on a plain white plate on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-12-01T02:22:00.132Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 850517 of 1490903 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1845 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: two small round mince pies with pastry lids on a plain white plate on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "shepherds-pie",
-      "dish": "Shepherd's pie",
-      "decade": 1900,
-      "year": 1901,
-      "yearLabel": "1901",
-      "source": "Cassell and Company, Cassell's Universal Cookery Book (1901)",
-      "sourceUrl": "https://archive.org/details/b21528524",
-      "textUrl": "https://archive.org/download/b21528524/b21528524_djvu.txt",
-      "imprint": "1901",
-      "photo": "photos/round-18.jpg",
-      "quote": "Required:  two  pounds  of  meat, \nhalf-a-pint  of  canned  tomatoes,  half-a- \npound  of  fried  onions,  salt  and  black \npepper,  and  any  herbs  preferred,  four \npounds  of  potatoes,  and  some  gravy.",
-      "why": "Minced meat and fried onions under mashed potato, made from tinned meat and canned tomatoes and costed at one shilling and sixpence: a dish of the tinned-food economy, with the price printed beside the receipt.",
-      "learn": "The recipe is costed by the pound and built on canned tomatoes and tinned meat: the shepherd's pie had become a cheap way to stretch a tin rather than a way to use up a Sunday joint.",
-      "tooEarly": "The meat comes out of a tin and the tomatoes out of a can, and the cost is counted in shillings: that is a shop-bought kitchen, not one that has just killed a sheep.",
-      "tooLate": "The potato is mashed and forked over minced meat and baked until brown, with no refrigerated mince and no ready-meal tray: the dish is still made from separate ingredients.",
-      "visionNote": "CLEAN: shepherd's pie with a forked mashed potato crust in a plain white shallow dish on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-12-01T02:22:00.132Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 2026002 of 4920413 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1901 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: shepherd's pie with a forked mashed potato crust in a plain white shallow dish on a bare wooden table, no lettering or text, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
       "id": "spinach-fritters",
       "dish": "Spinach fritters",
       "decade": 1580,
@@ -182,144 +44,6 @@
           "name": "photo-clean",
           "ok": true,
           "detail": "CLEAN: the fritters sit on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "tansy",
-      "dish": "Tansy",
-      "decade": 1660,
-      "year": 1669,
-      "yearLabel": "1669",
-      "source": "Sir Kenelm Digby, The Closet of the Eminently Learned Sir Kenelme Digbie Kt. Opened (1669)",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/16441",
-      "textUrl": "https://readingroo.ms/1/6/4/4/16441/16441.txt",
-      "photo": "photos/round-20.jpg",
-      "quote": "Take three pints of Cream, fourteen New-laid-eggs (seven whites put away)\r\none pint of juyce of Spinage, six or seven spoonfuls of juyce of Tansy, a\r\nNutmeg (or two) sliced small, half a pound of Sugar, and a little Salt.\r\nBeat all these well together, then fryit in a pan with no more Butter then\r\nis necessary. When it is enough, serve it up with juyce of Orange or slices\r\nof Limon upon it.",
-      "imprint": "Printed by _E.C._ for _H. Brome_, at\r\nthe Star in _Little Britain_. 1669.",
-      "why": "Cream, fourteen eggs, spinach juice, tansy juice, nutmeg, sugar and a squeeze of orange: a set herb custard fried in butter, the sweet green pancake that closed a seventeenth-century meal.",
-      "learn": "A tansy was a bitter green herb pudding named for the tansy leaf; spinach juice gave the colour and tansy juice the bitter edge, which orange or lemon corrected at the table.",
-      "tooEarly": "Cream, sugar by the half pound, nutmeg and orange juice in a fried custard: a Stuart dessert from a kitchen with a sugar loaf, not a medieval one.",
-      "tooLate": "The pudding is set with eggs alone and fried in butter, before gelatine sheets and the moulded Victorian pudding; the bitter herb is still the point of the dish.",
-      "visionNote": "CLEAN: the green wedge-cut custard sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
-      "proposedAt": "2026-12-02T02:24:43.341Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 344613 of 516405 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1669 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: the green wedge-cut custard sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "seed-cake",
-      "dish": "Seed cake",
-      "decade": 1760,
-      "year": 1769,
-      "yearLabel": "1769",
-      "source": "Elizabeth Raffald, The Experienced English House-keeper (1769)",
-      "sourceUrl": "https://archive.org/details/b30522134",
-      "textUrl": "https://archive.org/download/b30522134/b30522134_djvu.txt",
-      "photo": "photos/round-21.jpg",
-      "quote": "a  Pound  of  Flour  well  dried,  a  Pound \nof  Butter,  a  Pound  of  Loaf  Sugar  beat  and \nlifted,  eight  Eggs,  two  Ounces  of  Carriway \nSeeds,  one  Nutmeg  grated,  and  its  Weight  of \nCinnamon  ;  firft  beat  your  Butter  to  a  Cream, \nthen  put  in  your  Sugar,  beat  the  Whites  of \nyour  Eggs  half  an  Hour,  mix  them  with  your \nSugar  and  Butter,  then  beat  the  Yolks  half  an \nHour,  put  it  to  the  Whites,  beat  in  your  Flour, \nSpiees,  and  Seeds,  a  little  before  it  goes  to  the \nOven,  put  it  in  the  Hoop  and  bake  it  two \nHours  in  a  quick  Oven,  and  let  it  Hand  two \nHours.— It  will  take  two  Hours  beating.",
-      "imprint": "Eliz,  Raffald)  ConfeCtioner,  near  the  Exchange,  Mancbej}er>  1769.",
-      "why": "A pound each of flour, butter and loaf sugar, eight eggs, caraway seeds and nutmeg, beaten for two hours and baked in a hoop: the rich eighteenth-century seed cake of a professional housekeeper's book.",
-      "learn": "Caraway seeds were the standard flavouring of the English seed cake; two hours of beating and a hoop to bake in are the marks of a hand-raised Georgian cake.",
-      "tooEarly": "A pound of loaf sugar and a pound of butter to a pound of flour, with eight eggs: a Georgian cake for a household with a sugar loaf and a good oven, not a Tudor one.",
-      "tooLate": "The cake is raised by beaten eggs alone and baked in a hoop, before baking powder and the Victorian tin; caraway seed is still the only flavouring.",
-      "visionNote": "CLEAN: the sliced seed cake sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
-      "proposedAt": "2026-12-02T02:24:43.341Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 319463 of 474019 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1769 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: the sliced seed cake sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "casserole-of-potatoes",
-      "dish": "Casserole of potatoes",
-      "decade": 1810,
-      "year": 1817,
-      "yearLabel": "1817",
-      "source": "William Kitchiner, Apicius Redivivus; or, The Cook's Oracle (1817)",
-      "sourceUrl": "https://archive.org/details/b21533908",
-      "textUrl": "https://archive.org/download/b21533908/b21533908_djvu.txt",
-      "photo": "photos/round-22.jpg",
-      "quote": "Peel,  wash,  and -boil  your  potatoes  till  they  are \nsoft  enough  to  mash  ; drain  and  dry  them  well, \nthen  mash  them  till  thej^  are  very  fine;  season  with \na little  salt,  some  butter  and  milk  ; make  a wall \nof  about  three  inches  high  and  an  inch  and  a \nhalf  thick  all  rouud  the  dish;  set  it  in  a Dutch \noven  till  it  is  of  a fine  light  brown  colour.",
-      "imprint": "By  J.  Moyes,  Greville  Street. \n\n\n1817",
-      "why": "Mashed potato built into a wall around a stewed filling and browned in a Dutch oven: the potato as an everyday English vegetable, in a book that weighs every ingredient.",
-      "learn": "Kitchiner's casserole of potatoes is a mashed-potato ring filled with stewed meat; the Dutch oven in front of the fire, not a temperature dial, browns it.",
-      "tooEarly": "Potatoes mashed with butter and milk and browned in a Dutch oven: the dish belongs after the potato became an everyday English crop, not to the Tudor table.",
-      "tooLate": "The potato wall is set before a coal-fired Dutch oven and filled with stewed chops, before the gas range and the potato ricer.",
-      "visionNote": "CLEAN: the potato ring and stew sit on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
-      "proposedAt": "2026-12-02T02:24:43.341Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 168415 of 560688 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1817 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: the potato ring and stew sit on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
         }
       ]
     },
@@ -828,9 +552,287 @@
           "detail": "CLEAN: a cream pie with whipped cream and small red jelly pieces in a plain white dish on a plain linen surface, with a plain white plate and modern cutlery behind it, no visible lettering or text, no people, no modern appliance or packaged product, no period prop."
         }
       ]
+    },
+    {
+      "id": "ice-cream",
+      "dish": "Ice cream",
+      "decade": 1730,
+      "year": 1733,
+      "yearLabel": "1733",
+      "source": "Mary Eales, Mrs. Mary Eales's Receipts (1733)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/20735",
+      "textUrl": "https://www.gutenberg.org/ebooks/20735.txt.utf-8",
+      "photo": "photos/round-34.jpg",
+      "quote": "Take Tin Ice-Pots, fill them with any Sort of Cream you like, either\nplain or sweeten'd, or Fruit in it; shut your Pots very close; to\nsix Pots you must allow eighteen or twenty Pound of Ice, breaking\nthe Ice very small; there will be some great Pieces, which lay at\nthe Bottom and Top: You must have a Pail, and lay some Straw at the\nBottom; then lay in your Ice, and put in amongst it a Pound of\nBay-Salt; set in your Pots of Cream, and lay Ice and Salt between\nevery Pot, that they may not touch; but the Ice must lie round them\non every Side; lay a good deal of Ice on the Top, cover the Pail\nwith Straw, set it in a Cellar where no Sun or Light comes, it will\nbe froze in four Hours, but it may stand longer; than take it out\njust as you use it; hold it in your Hand and it will slip out.",
+      "imprint": "MDCCXXXIII.",
+      "why": "Cream frozen in tin pots packed with ice and bay salt: Mary Eales, confectioner to Queen Anne, prints the first English recipe for ice cream, made without a machine and eaten straight from the pot.",
+      "learn": "Ice cream was made by hand: pots of sweetened cream set in a pail of ice and bay salt, packed with straw and left in a dark cellar until the cream froze.",
+      "tooEarly": "Frozen cream in tin pots packed with ice and bay salt: it needs a confectioner's sugar loaf and a supply of ice, not a plain hearth kitchen.",
+      "tooLate": "The cream freezes by hand in a pail of salt and ice, without a churn or a machine, so the pot and the cold cellar are the whole equipment.",
+      "visionNote": "CLEAN: a single scoop of pale ice cream in a plain white bowl on a bare stone surface, with no lettering, no people, no appliance, no packaged product and no period prop.",
+      "proposedAt": "2026-12-05T02:18:18.339Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 79506 of 105700 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1733 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a single scoop of pale ice cream in a plain white bowl on a bare stone surface, with no lettering, no people, no appliance, no packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "gingerbread",
+      "dish": "Gingerbread",
+      "decade": 1760,
+      "year": 1764,
+      "yearLabel": "1764",
+      "source": "Elizabeth Moxon, English Housewifry (1764)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10072",
+      "textUrl": "https://www.gutenberg.org/ebooks/10072.txt.utf-8",
+      "photo": "photos/round-35.jpg",
+      "quote": "Take three pounds of fine flour, and the rind of a lemon dried and\nbeaten to powder, half a pound of sugar, or more if you like it, a\nlittle butter, and an ounce and a half of beaten ginger, mix all these\ntogether and wet it pretty stiff with nothing but treacle; make it into\nrolls or cakes which you please; if you please you may add candid\norange peel and citron; butter your paper to bake it on, and let it be\nbaked hard.",
+      "imprint": "1764.",
+      "why": "Flour, loaf sugar, an ounce and a half of beaten ginger, lemon peel and treacle, wet stiff and baked hard on buttered paper: the dark, chewy gingerbread of an English town kitchen.",
+      "learn": "Treacle, a cheap syrup left over from refining sugar, made gingerbread dark and soft; earlier gingerbread was a dry paste of breadcrumbs, honey and spice.",
+      "tooEarly": "Treacle and loaf sugar by the half pound, with candied peel and ginger by the ounce: a baker's sweet that needs a sugar house, not a kitchen sweetened with honey.",
+      "tooLate": "The dough is stiffened with nothing but treacle and baked hard on paper, before chemical leaven and the cake tin made gingerbread light.",
+      "visionNote": "CLEAN: small dark-brown gingerbread cakes on a plain white plate on a bare stone surface, with no lettering, no people, no appliance, no packaged product and no period prop.",
+      "proposedAt": "2026-12-05T02:18:18.339Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 253697 of 344705 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1764 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: small dark-brown gingerbread cakes on a plain white plate on a bare stone surface, with no lettering, no people, no appliance, no packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "dough-nuts",
+      "dish": "Dough-nuts",
+      "decade": 1830,
+      "year": 1832,
+      "yearLabel": "1832",
+      "source": "Eliza Leslie, Seventy-Five Receipts for Pastry, Cakes, and Sweetmeats (1832)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/6677",
+      "textUrl": "https://www.gutenberg.org/ebooks/6677.txt.utf-8",
+      "photo": "photos/round-36.jpg",
+      "quote": "Cut up the butter in the flour. Add the sugar, spice, and\nrose-water. Beat the eggs very light, and pour them into the\nmixture. Add the yeast, (half a tea-cup or two wine-glasses full,)\nand then stir in the milk by degrees, so as to make it a soft\ndough. Cover it, and set it to rise.\n\nWhen quite light, cut it in diamonds with a jagging-iron or a\nsharp knife, and fry them in lard. Grate loaf sugar over them when\ndone.",
+      "imprint": "1832",
+      "why": "A soft yeast dough with butter, eggs, sugar, nutmeg and rose-water, cut into diamonds with a knife and fried in lard: an American tea-table cake from a Philadelphia confectioner's book.",
+      "learn": "Doughnuts were raised with brewer's yeast before baking powder, and Leslie cuts hers into diamonds rather than rings; the sugar is grated over them hot.",
+      "tooEarly": "A sweet yeast dough with rose-water and a pound of sugar to three pounds of flour, fried in lard: a tea-table cake for a household with cheap sugar, not a plain bread dough.",
+      "tooLate": "The dough is raised with brewer's yeast and cut into diamonds by hand; no baking powder and no doughnut cutter, so every cake comes out a different shape.",
+      "visionNote": "CLEAN: diamond-shaped golden fried doughnuts dusted with sugar on a plain white plate on a bare stone surface, with no lettering, no people, no appliance, no packaged product and no period prop.",
+      "proposedAt": "2026-12-05T02:18:18.339Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 90250 of 150202 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1832 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: diamond-shaped golden fried doughnuts dusted with sugar on a plain white plate on a bare stone surface, with no lettering, no people, no appliance, no packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "toad-in-the-hole",
+      "dish": "Toad in the hole",
+      "decade": 1850,
+      "year": 1852,
+      "yearLabel": "1852",
+      "source": "Charles Elmé Francatelli, A Plain Cookery Book for the Working Classes (1852)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/22114",
+      "textUrl": "https://www.gutenberg.org/ebooks/22114.txt.utf-8",
+      "photo": "photos/round-37.jpg",
+      "quote": "To make this a cheap dinner, you should buy 6_d._ or 1_s._ worth of bits\nor pieces of any kind of meat, which are to be had cheapest at night\nwhen the day's sale is over. The pieces of meat should be first\ncarefully overlooked, to ascertain if there be any necessity to pare\naway some tainted part, or perhaps a fly-blow, as this, if left on any\none piece of meat, would tend to impart a bad taste to the whole, and\nspoil the dish. You then rub a little flour, pepper, and salt all over\nthe meat, and fry it brown with a little butter or fat in the\nfrying-pan; when done, put it with the fat in which it has been fried\ninto a baking-dish containing some Yorkshire or suet pudding batter,\nmade as directed at Nos. 57 and 58, and bake the toad-in-the-hole for\nabout an hour and a half, or else send it to the baker's.",
+      "imprint": "Reprinted from the edition of 1852",
+      "why": "Scraps of cheap meat browned in a pan and baked in a Yorkshire pudding batter: a penny dinner from Francatelli's cookery book for working families.",
+      "learn": "The original toad in the hole was made with odds and ends of meat bought cheap at the end of the day, not with sausages; the batter is a plain Yorkshire pudding batter.",
+      "tooEarly": "Batter baked around scraps of fried meat in a hot oven: a cheap town dinner that needs a coal-fired oven and a tin baking dish, not an open hearth alone.",
+      "tooLate": "No baking powder, no sausages and no timed oven: the batter is plain and the meat is scraps, so the dish belongs before the cheap sausage and the domestic gas stove.",
+      "visionNote": "CLEAN: a wedge of baked batter pudding with browned pieces of meat on a plain white plate on a bare stone surface, with no lettering, no people, no appliance, no packaged product and no period prop.",
+      "proposedAt": "2026-12-05T02:18:18.339Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 45572 of 192278 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1852 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a wedge of baked batter pudding with browned pieces of meat on a plain white plate on a bare stone surface, with no lettering, no people, no appliance, no packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "cocoa-fudge",
+      "dish": "Cocoa fudge",
+      "decade": 1900,
+      "year": 1909,
+      "yearLabel": "1909",
+      "source": "Janet McKenzie Hill and Maria Parloa, Chocolate and Cocoa Recipes and Home Made Candy Recipes (1909)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/13177",
+      "textUrl": "https://www.gutenberg.org/ebooks/13177.txt.utf-8",
+      "photo": "photos/round-38.jpg",
+      "quote": "Mix all ingredients together but vanilla; cook, stirring constantly,\nuntil it begins to boil, then cook slowly, stirring occasionally, eight\nor ten minutes, or until it makes a firm ball when dropped in cold\nwater. When cooked enough, add the vanilla and beat until it seems like\nvery cold molasses in winter. Pour into a buttered pan; when firm, cut\nin squares. Great care must be taken not to beat too much, because it\ncannot be poured into the pan, and will not have a gloss on top.",
+      "imprint": "1909",
+      "why": "Sugar, milk, butter and cocoa boiled to the firm-ball stage, beaten until it thickens and cut in squares: a home-made sweet from a chocolate maker's recipe booklet.",
+      "learn": "Fudge is judged by hand: a spoonful dropped in cold water must form a firm ball, and the mixture is beaten until it loses its gloss before it sets.",
+      "tooEarly": "Cocoa by the tablespoonful, powdered sugar and vanilla, boiled and beaten by hand: a home sweet from a kitchen that buys cocoa and loaf sugar, not one that grinds its own chocolate.",
+      "tooLate": "The fudge is tested with a bowl of cold water and set in a buttered pan, without a thermometer, a sugar-stage chart or a factory-wrapped bar.",
+      "visionNote": "CLEAN: squares of dark-brown cocoa fudge on a plain white plate on a bare stone surface, with no lettering, no people, no appliance, no packaged product and no period prop.",
+      "proposedAt": "2026-12-05T02:18:18.339Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 67335 of 158444 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1909 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: squares of dark-brown cocoa fudge on a plain white plate on a bare stone surface, with no lettering, no people, no appliance, no packaged product and no period prop."
+        }
+      ]
     }
   ],
   "accepted": [
+    {
+      "id": "casserole-of-potatoes",
+      "dish": "Casserole of potatoes",
+      "decade": 1810,
+      "year": 1817,
+      "yearLabel": "1817",
+      "source": "William Kitchiner, Apicius Redivivus; or, The Cook's Oracle (1817)",
+      "sourceUrl": "https://archive.org/details/b21533908",
+      "photo": "photos/round-22.jpg",
+      "quote": "Peel,  wash,  and -boil  your  potatoes  till  they  are \nsoft  enough  to  mash  ; drain  and  dry  them  well, \nthen  mash  them  till  thej^  are  very  fine;  season  with \na little  salt,  some  butter  and  milk  ; make  a wall \nof  about  three  inches  high  and  an  inch  and  a \nhalf  thick  all  rouud  the  dish;  set  it  in  a Dutch \noven  till  it  is  of  a fine  light  brown  colour.",
+      "why": "Mashed potato built into a wall around a stewed filling and browned in a Dutch oven: the potato as an everyday English vegetable, in a book that weighs every ingredient.",
+      "learn": "Kitchiner's casserole of potatoes is a mashed-potato ring filled with stewed meat; the Dutch oven in front of the fire, not a temperature dial, browns it.",
+      "tooEarly": "Potatoes mashed with butter and milk and browned in a Dutch oven: the dish belongs after the potato became an everyday English crop, not to the Tudor table.",
+      "tooLate": "The potato wall is set before a coal-fired Dutch oven and filled with stewed chops, before the gas range and the potato ricer.",
+      "acceptedAt": "2026-12-04T23:29:08.890Z"
+    },
+    {
+      "id": "seed-cake",
+      "dish": "Seed cake",
+      "decade": 1760,
+      "year": 1769,
+      "yearLabel": "1769",
+      "source": "Elizabeth Raffald, The Experienced English House-keeper (1769)",
+      "sourceUrl": "https://archive.org/details/b30522134",
+      "photo": "photos/round-21.jpg",
+      "quote": "a  Pound  of  Flour  well  dried,  a  Pound \nof  Butter,  a  Pound  of  Loaf  Sugar  beat  and \nlifted,  eight  Eggs,  two  Ounces  of  Carriway \nSeeds,  one  Nutmeg  grated,  and  its  Weight  of \nCinnamon  ;  firft  beat  your  Butter  to  a  Cream, \nthen  put  in  your  Sugar,  beat  the  Whites  of \nyour  Eggs  half  an  Hour,  mix  them  with  your \nSugar  and  Butter,  then  beat  the  Yolks  half  an \nHour,  put  it  to  the  Whites,  beat  in  your  Flour, \nSpiees,  and  Seeds,  a  little  before  it  goes  to  the \nOven,  put  it  in  the  Hoop  and  bake  it  two \nHours  in  a  quick  Oven,  and  let  it  Hand  two \nHours.— It  will  take  two  Hours  beating.",
+      "why": "A pound each of flour, butter and loaf sugar, eight eggs, caraway seeds and nutmeg, beaten for two hours and baked in a hoop: the rich eighteenth-century seed cake of a professional housekeeper's book.",
+      "learn": "Caraway seeds were the standard flavouring of the English seed cake; two hours of beating and a hoop to bake in are the marks of a hand-raised Georgian cake.",
+      "tooEarly": "A pound of loaf sugar and a pound of butter to a pound of flour, with eight eggs: a Georgian cake for a household with a sugar loaf and a good oven, not a Tudor one.",
+      "tooLate": "The cake is raised by beaten eggs alone and baked in a hoop, before baking powder and the Victorian tin; caraway seed is still the only flavouring.",
+      "acceptedAt": "2026-12-04T23:26:11.841Z"
+    },
+    {
+      "id": "tansy",
+      "dish": "Tansy",
+      "decade": 1660,
+      "year": 1669,
+      "yearLabel": "1669",
+      "source": "Sir Kenelm Digby, The Closet of the Eminently Learned Sir Kenelme Digbie Kt. Opened (1669)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/16441",
+      "photo": "photos/round-20.jpg",
+      "quote": "Take three pints of Cream, fourteen New-laid-eggs (seven whites put away)\r\none pint of juyce of Spinage, six or seven spoonfuls of juyce of Tansy, a\r\nNutmeg (or two) sliced small, half a pound of Sugar, and a little Salt.\r\nBeat all these well together, then fryit in a pan with no more Butter then\r\nis necessary. When it is enough, serve it up with juyce of Orange or slices\r\nof Limon upon it.",
+      "why": "Cream, fourteen eggs, spinach juice, tansy juice, nutmeg, sugar and a squeeze of orange: a set herb custard fried in butter, the sweet green pancake that closed a seventeenth-century meal.",
+      "learn": "A tansy was a bitter green herb pudding named for the tansy leaf; spinach juice gave the colour and tansy juice the bitter edge, which orange or lemon corrected at the table.",
+      "tooEarly": "Cream, sugar by the half pound, nutmeg and orange juice in a fried custard: a Stuart dessert from a kitchen with a sugar loaf, not a medieval one.",
+      "tooLate": "The pudding is set with eggs alone and fried in butter, before gelatine sheets and the moulded Victorian pudding; the bitter herb is still the point of the dish.",
+      "acceptedAt": "2026-12-04T23:23:27.488Z"
+    },
     {
       "id": "maccaroni",
       "dish": "Maccaroni",
@@ -1072,5 +1074,42 @@
       "acceptedAt": "2026-11-21T12:48:00.000Z"
     }
   ],
-  "rejected": []
+  "rejected": [
+    {
+      "id": "yorkshire-pudding",
+      "dish": "Yorkshire pudding",
+      "decade": 1800,
+      "year": 1809,
+      "source": "Maria Eliza Rundell, A New System of Domestic Cookery (new edition, 1809)",
+      "sourceUrl": "https://archive.org/details/b21530749",
+      "photo": "photos/round-16.jpg",
+      "quote": "Mix  five  spoonfuls  of  flour,  with  a quart  of  milk,  and \nthree  eggs  well  beaten.  Butter  the  pan.  When  brown \nby  baking  under  the  meat,  turn  the  other  side  upwards, \nand  brown  that.  It  should  be  made  in  a square  pan, \nand  cut  into  pieces  to  come  to  table.  Set  it  over  a \nchafing-dish  at  first,  and  stir  it  some  minutes.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-05T02:10:35.711Z"
+    },
+    {
+      "id": "mince-pies",
+      "dish": "Mince pies",
+      "decade": 1840,
+      "year": 1845,
+      "source": "Eliza Acton, Modern Cookery, in All Its Branches (1845)",
+      "sourceUrl": "https://archive.org/details/b21531857",
+      "photo": "photos/round-17.jpg",
+      "quote": "Butter  some  tin  pattypans  well,  and  line  them  evenly \nwith  fine  puff  paste  rolled  thin ; fill  them  with  mince- \nmeat, moisten  the  edges  of  the  covers,  which  should  be \nnearly  a quarter-inch  thick,  close  the  pies  carefully, \ntrim  off  the  superfluous  paste,  make  a small  aperture  in \nthe  centre  of  the  crust  with  a fork  or  the  point  of  a \nknife,  ice  the  pies  with  cold  water  and  sifted  sugar, \n(see  page  402)  or  not,  at  pleasure,  and  bake  them  half  an \nhour  in  a well-heated  oven",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-05T02:10:35.711Z"
+    },
+    {
+      "id": "shepherds-pie",
+      "dish": "Shepherd's pie",
+      "decade": 1900,
+      "year": 1901,
+      "source": "Cassell and Company, Cassell's Universal Cookery Book (1901)",
+      "sourceUrl": "https://archive.org/details/b21528524",
+      "photo": "photos/round-18.jpg",
+      "quote": "Required:  two  pounds  of  meat, \nhalf-a-pint  of  canned  tomatoes,  half-a- \npound  of  fried  onions,  salt  and  black \npepper,  and  any  herbs  preferred,  four \npounds  of  potatoes,  and  some  gravy.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-05T02:10:35.711Z"
+    }
+  ]
 }
