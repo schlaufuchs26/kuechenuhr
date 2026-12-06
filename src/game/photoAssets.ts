@@ -17,9 +17,15 @@ import photo12 from "../../photos/round-12.jpg";
 import photo13 from "../../photos/round-13.jpg";
 import photo14 from "../../photos/round-14.jpg";
 import photo15 from "../../photos/round-15.jpg";
-import photo16 from "../../photos/round-20.jpg";
-import photo17 from "../../photos/round-21.jpg";
-import photo18 from "../../photos/round-22.jpg";
+import photo16 from "../../photos/round-19.jpg";
+import photo17 from "../../photos/round-20.jpg";
+import photo18 from "../../photos/round-21.jpg";
+import photo19 from "../../photos/round-22.jpg";
+import photo20 from "../../photos/round-23.jpg";
+import photo21 from "../../photos/round-25.jpg";
+import photo22 from "../../photos/round-26.jpg";
+import photo23 from "../../photos/round-27.jpg";
+import photo24 from "../../photos/round-28.jpg";
 
 export const PHOTO_URLS: Record<string, string> = {
   "photos/round-1.jpg": photo1,
@@ -37,7 +43,13 @@ export const PHOTO_URLS: Record<string, string> = {
   "photos/round-13.jpg": photo13,
   "photos/round-14.jpg": photo14,
   "photos/round-15.jpg": photo15,
-  "photos/round-20.jpg": photo16,
-  "photos/round-21.jpg": photo17,
-  "photos/round-22.jpg": photo18,
+  "photos/round-19.jpg": photo16,
+  "photos/round-20.jpg": photo17,
+  "photos/round-21.jpg": photo18,
+  "photos/round-22.jpg": photo19,
+  "photos/round-23.jpg": photo20,
+  "photos/round-25.jpg": photo21,
+  "photos/round-26.jpg": photo22,
+  "photos/round-27.jpg": photo23,
+  "photos/round-28.jpg": photo24,
 };

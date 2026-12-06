@@ -2,98 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "spinach-fritters",
-      "dish": "Spinach fritters",
-      "decade": 1580,
-      "year": 1587,
-      "yearLabel": "1587",
-      "source": "Thomas Dawson, The Good Huswifes Jewell (1587 edition; first printed 1585)",
-      "sourceUrl": "https://archive.org/details/bim_early-english-books-1475-1640_the-good-huswifes-jewell_dawson-t_1587",
-      "textUrl": "https://archive.org/download/bim_early-english-books-1475-1640_the-good-huswifes-jewell_dawson-t_1587/bim_early-english-books-1475-1640_the-good-huswifes-jewell_dawson-t_1587_djvu.txt",
-      "photo": "photos/round-19.jpg",
-      "quote": "god deale of Spinnedge, and \n\nwaſh it cleane, then boile it in faire was \nter, and when it is boiled, then take it ſoꝛth \nand let the water runne from it, then chop \nit with the backe of a knife, and then put in \nſome egges and grated bꝛead, and ſeaſon \nit with ſuger, ſinamom, ginger and pepper, \ndates minced fine, and currants, and rowle \nthem like a ball, and dippe them in butter \nmade of Ale and flower.",
-      "imprint": "of the gane. 1587,",
-      "why": "Spinach, eggs, bread, sugar, cinnamon, ginger, pepper, dates and currants in one fritter: the sweet-savoury spice mix and the ale batter belong to the Tudor kitchen, and spinach was a Lenten green before the potato or tomato reached England.",
-      "learn": "Spinach fritters were a Lenten dish sweetened with sugar and dried fruit; the batter was made with ale, and the same spiced mixture of sugar, cinnamon and pepper ran through both meat and vegetable dishes.",
-      "tooEarly": "The fritter is sweetened with sugar and dried dates and currants and bound with bread and egg: a Tudor kitchen with a spice cupboard, not the medieval pottage.",
-      "tooLate": "The batter is made with ale and the spinach is boiled and chopped by hand, before the chemical raising agent and the wire whisk of the Victorian kitchen.",
-      "visionNote": "CLEAN: the fritters sit on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
-      "proposedAt": "2026-12-02T02:24:43.341Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 10662 of 65358 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1587 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: the fritters sit on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "boston-cream-pie",
-      "dish": "Boston cream pie",
-      "decade": 1880,
-      "year": 1887,
-      "yearLabel": "1887",
-      "source": "Mrs. F. L. Gillette and Hugo Ziemann, The White House Cook Book (1887)",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/13923",
-      "textUrl": "https://readingroo.ms/1/3/9/2/13923/13923-0.txt",
-      "photo": "photos/round-23.jpg",
-      "quote": "Put on a pint of milk to boil. Break two eggs into a\r\ndish and add one cup of sugar and half a cup of flour previously mixed\r\nafter beating well, stir it into the milk just as the milk commences\r\nto boil; add an ounce of butter and keep on stirring one way until it\r\nthickens; flavor with vanilla or lemon.\r\n\r\n_Crust Part._--Three eggs beaten separately, one cup of granulated\r\nsugar, one and a half cups of sifted flour, one large teaspoonful of\r\nbaking powder and two tablespoonfuls of milk or water. Divide the\r\nbatter in half and bake on two medium-sized pie-tins. Bake in a rather\r\nquick oven to a straw color. When done and cool, split each one in\r\nhalf with a sharp broad-bladed knife, and spread half the cream\r\nbetween each. Serve cold.",
-      "imprint": "HUGO ZIEMANN, Steward of the White house\r\n\r\n\r\n\r\n1887",
-      "why": "A sponge cake split and filled with a boiled milk custard, leavened with baking powder and baked in two pie tins: the American hotel dessert of the later nineteenth century.",
-      "learn": "Boston cream pie is a cake, not a pie: two sponge layers with a vanilla custard between them, named for the Boston hotel kitchen where the cream pie became a standard.",
-      "tooEarly": "The sponge is raised with baking powder and the cream is a stirred milk custard: an American kitchen after chemical leavening, not a colonial one.",
-      "tooLate": "The cake is still baked in two pie tins and split by hand, before the packaged cake mix and the refrigerated cream.",
-      "visionNote": "CLEAN: the two-layer cream-filled cake sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
-      "proposedAt": "2026-12-02T02:24:43.341Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 657880 of 1233704 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1887 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: the two-layer cream-filled cake sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
-        }
-      ]
-    },
-    {
       "id": "damson-marmalade",
       "dish": "Damson marmalade",
       "decade": 1650,
@@ -136,190 +44,6 @@
           "name": "photo-clean",
           "ok": true,
           "detail": "CLEAN: a thick slice of dark plum paste on a plain white plate on a linen cloth, with a small stoneware jar, a knife and a glass of water out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "portable-soup",
-      "dish": "Portable soup",
-      "decade": 1760,
-      "year": 1769,
-      "yearLabel": "1769",
-      "source": "Elizabeth Raffald, The Experienced English Housekeeper (1769)",
-      "sourceUrl": "https://archive.org/details/experiencedengl01raffgoog",
-      "textUrl": "https://archive.org/download/experiencedengl01raffgoog/experiencedengl01raffgoog_djvu.txt",
-      "imprint": "Eliz. Rafald, Confectioner, near the Exchange, Manchefter, 1769.",
-      "photo": "photos/round-25.jpg",
-      "why": "Veal, beef and ham are boiled down until the liquor is thick like glue, poured into flat dishes, dried in the sun and cut into cakes with round tins: a traveller's provision from a kitchen with no extract factory and no stock cube.",
-      "learn": "Portable soup was the ancestor of the stock cube: a meat glue boiled down, dried hard and packed in a tin box, to be dissolved in boiling water for broth on the road or at sea.",
-      "tooEarly": "The liquor is reduced in an open caldron and dried in the sun on flat earthen dishes, before Liebig's meat extract, the commercial stock cube and the pressure cooker.",
-      "tooLate": "Whole legs of veal and a ham still go into a caldron for hours and the cakes dry in the open air, before factory bouillon, the sealed tin and the refrigerated stock.",
-      "visionNote": "CLEAN: three small dark-brown dried cakes on a plain white plate on a linen cloth, a wooden table edge behind them; no lettering or text, no people, no modern appliance or packaged product, no period prop.",
-      "quote": "put in Chyan Pepper to your Tafte, then pour it on flat Earthen Difhes, a Quarter of an Inch thick, and let it ftand ’till the next. Day, and cut it out with round Tins a little larger than a Crown Piece; lay the Cakes on Difhes, and fet them in the Sun to dry",
-      "proposedAt": "2026-12-03T02:23:09.420Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 14593 of 477594 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1769 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: three small dark-brown dried cakes on a plain white plate on a linen cloth, a wooden table edge behind them; no lettering or text, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "vegetable-pudding",
-      "dish": "Vegetable pudding",
-      "decade": 1850,
-      "year": 1858,
-      "yearLabel": "1858",
-      "source": "Alexis Soyer, A Shilling Cookery for the People (1858 printing)",
-      "sourceUrl": "https://archive.org/details/shillingcookeryf00soye",
-      "textUrl": "https://archive.org/download/shillingcookeryf00soye/shillingcookeryf00soye_djvu.txt",
-      "imprint": "NEW YORK: 18, BEEKMAN STREET. 1858.",
-      "photo": "photos/round-27.jpg",
-      "why": "A pudding of cabbage and roots chopped and turned out whole, printed in a shilling cookery book for working families: the vegetables come from a cottage garden and the kitchen has no tinned food, no gas and no refrigerator.",
-      "learn": "Meatless cookery was sold as economy long before it was a fashion: the vegetarian chapter of a cheap cookery book is addressed to cottagers whose garden grew cabbage and roots.",
-      "tooEarly": "The pudding is built from garden cabbage and roots, boiled and bound and turned out of a cloth, in a kitchen without tinned vegetables, gas or a refrigerator.",
-      "tooLate": "Every vegetable is fresh from the garden and chopped by hand, and the pudding is turned out of a cloth, before tinned and frozen vegetables and the vegetarian restaurant.",
-      "visionNote": "CLEAN: a domed moulded pudding of chopped cabbage and pale root vegetables on a plain white plate on a linen cloth, a bowl and a glass out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop.",
-      "quote": "You must observe, Eloise, that the above receipts are all made with cabbage only. I have made them so, because, while travelling last winter, I found that every cottager grew cabbage, while no other vegetable was to be seen in his garden ; but now that summer is here, I will give you the receipts in the way the monks used to make them ; and, mind, they were all good cooks in those days.",
-      "proposedAt": "2026-12-03T02:23:09.420Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 102255 of 455554 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1858 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a domed moulded pudding of chopped cabbage and pale root vegetables on a plain white plate on a linen cloth, a bowl and a glass out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "cream-timbales",
-      "dish": "Cream timbales of trumese and nutmese",
-      "decade": 1910,
-      "year": 1911,
-      "yearLabel": "1911",
-      "source": "Evora Bucknum Perkins, The Laurel Health Cookery (1911)",
-      "sourceUrl": "https://archive.org/details/laurelhealthcook00perk",
-      "textUrl": "https://archive.org/download/laurelhealthcook00perk/laurelhealthcook00perk_djvu.txt",
-      "imprint": "Copyright, 1911, by EVORA BUCKNUM PERKINS.",
-      "photo": "photos/round-28.jpg",
-      "why": "The recipe is built on trumese and nutmese, branded nut-and-gluten meats sold by the Sanitarium food companies, and bakes the mixture in small moulds set in a pan of hot water: American vegetarian cookery of the early twentieth century.",
-      "learn": "Meat analogues are older than the modern veggie burger: vegetarian restaurants and sanitariums were cooking with tinned gluten and branded nut meats long before the supermarket freezer.",
-      "tooEarly": "The timbales depend on bought, branded nut-and-gluten meats made in a food factory, so the dish belongs after commercial vegetarian food was being sold by the tin.",
-      "tooLate": "The moulds are set in a pan of water in a moderate oven and the mixture is bound with bread crumbs and eggs, not with the textured soy protein of a later wholefood kitchen.",
-      "visionNote": "CLEAN: two pale moulded timbales and a spoonful of green puree on a plain white plate on a linen cloth, a glass out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop.",
-      "quote": "Put the bread crumbs and milk in a sauce pan or double boiler over the fire, stir until smooth. Remove from the fire, cool, add trumese and nutmese which have been rubbed to a cream together. Stir all very smooth. Add salt and cream and rub through a fine colander.",
-      "proposedAt": "2026-12-03T02:23:09.420Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 286629 of 839288 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1911 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: two pale moulded timbales and a spoonful of green puree on a plain white plate on a linen cloth, a glass out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "tomato-catsup",
-      "dish": "Tomato catsup",
-      "decade": 1840,
-      "year": 1846,
-      "yearLabel": "1846",
-      "source": "Catharine Beecher, Miss Beecher's Domestic Receipt-Book (1846)",
-      "sourceUrl": "https://archive.org/details/missbeechersdome00beec",
-      "textUrl": "https://archive.org/download/missbeechersdome00beec/missbeechersdome00beec_djvu.txt",
-      "imprint": "HARPER & BROTHERS, 82 CLIFF STREET. 1846.",
-      "photo": "photos/round-26.jpg",
-      "why": "Tomatoes are scalded, salted for a day, then boiled with cloves, pepper and nutmeg and thinned with wine: an American preserve from the years when the tomato had only just become an ordinary garden crop and catsup was a thin spiced sauce.",
-      "learn": "Ketchup was a spiced, salty preserve rather than the sweet bottled sauce of later shops, and the tomato version is American; the word itself came from a fermented fish sauce of East Asia by way of Malay.",
-      "tooEarly": "Tomatoes are a New World fruit used here by the quart, so the sauce belongs after the plant had spread from Mexico into American kitchen gardens; the formula has no sugar and no bottle.",
-      "tooLate": "The sauce keeps by salt, wine and spice and is bottled by hand, before the sweetened factory ketchup, the printed label and the tin cap.",
-      "visionNote": "CLEAN: a small white bowl of dark red sauce on a white plate with a spoon, on a linen cloth, a glass of water out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop.",
-      "quote": "Pour boiling water on the tomatoes, let them stand un- til you can rub off the skin, then cover them with salt, and let them stand twenty-four hours. Then strain them, and to two quarts put three ounces of cloves, two ounces of pepper, two nutmegs. Boil half an hour, then add a pint of wine.",
-      "proposedAt": "2026-12-03T02:23:44.903Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 148058 of 510407 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1846 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a small white bowl of dark red sauce on a white plate with a spoon, on a linen cloth, a glass of water out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop."
         }
       ]
     },
@@ -782,9 +506,335 @@
           "detail": "CLEAN: squares of dark-brown cocoa fudge on a plain white plate on a bare stone surface, with no lettering, no people, no appliance, no packaged product and no period prop."
         }
       ]
+    },
+    {
+      "id": "lobster-pie",
+      "dish": "Lobster pie",
+      "decade": 1710,
+      "year": 1714,
+      "yearLabel": "1714",
+      "source": "Mary Kettilby, A Collection of above Three Hundred Receipts in Cookery, Physick and Surgery (1714)",
+      "sourceUrl": "https://archive.org/details/bim_eighteenth-century_a-collection-of-above-th_1714",
+      "textUrl": "https://archive.org/download/bim_eighteenth-century_a-collection-of-above-th_1714/bim_eighteenth-century_a-collection-of-above-th_1714_djvu.txt",
+      "photo": "photos/round-39.jpg",
+      "imprint": "M DCCXIV.",
+      "why": "Lobster, oysters, mace and nutmeg pounded into balls and sealed in a buttered crust: the shellfish is treated like forcemeat in a rich pie, the town cooking of the early Georgian table.",
+      "learn": "A lobster pie was built like a meat pie: the boiled shellfish was chopped with oysters, onion, parsley and grated bread, rolled into balls with raw egg, laid in the crust with butter, and baked under a lid.",
+      "tooEarly": "The lobster is pounded with oysters, onion and grated bread and spiced with mace and nutmeg, then sealed in a crust with butter: a kitchen with a spice cupboard and a rolling pin, not the cauldron of the hall.",
+      "tooLate": "Everything is chopped and pounded by hand and the pie is baked in an oven without a thermometer, before the tin pie dish, the icebox and the canned shellfish of the industrial kitchen.",
+      "visionNote": "CLEAN: the lobster pie sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
+      "quote": "with ſome Oyſters -ſhred, mix it up \nwith a little Onion fine ſhred, a little \nParſly fine ſhred, and a little grated \nBread, and ſeaſon it as the reſt; then \ntake the Yolks'of raw Eggs, to roll it \nup in Balls; lay all into the Pye, with \nButter at bottom and top of the Fiſh;",
+      "proposedAt": "2026-12-06T02:19:46.374Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 43842 of 211818 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1714 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: the lobster pie sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "chicken-curry",
+      "dish": "Chicken curry",
+      "decade": 1800,
+      "year": 1807,
+      "yearLabel": "1807",
+      "source": "Maria Eliza Rundell, A New System of Domestic Cookery (Philadelphia edition, 1807)",
+      "sourceUrl": "https://archive.org/details/newsystemofdomes1807rund",
+      "textUrl": "https://archive.org/download/newsystemofdomes1807rund/newsystemofdomes1807rund_djvu.txt",
+      "photo": "photos/round-40.jpg",
+      "imprint": "1807.",
+      "why": "A ready-made curry powder rubbed into the flour that coats each piece: the British kitchen had turned the Indian spice mixture into a grocery product, and the powder itself is what dates the dish.",
+      "learn": "Chicken curry in a British cookbook was made by rubbing the joints in flour mixed with bought curry powder and frying them with onions; the powder was the new convenience, a shop mixture standing in for freshly ground spices.",
+      "tooEarly": "The spice is a ready-made curry powder from the grocer, rubbed smooth with flour: a shopping kitchen, not one that grinds turmeric, ginger and pepper from the spice box for the dish.",
+      "tooLate": "The chicken is jointed by hand and fried in butter in a pan over an open fire, with no stock cube, no canned sauce and no refrigerator to keep the meat fresh.",
+      "visionNote": "CLEAN: the curried chicken and rice sit on a plain white plate on a neutral stone surface, with only a bare spoon and a cloth behind, no lettering, no people, no modern appliance and no period prop.",
+      "quote": "Cut  up  a  chicken  or  young  rabbit ;  if  the  former, \ntake  off  the  skin,  and  rub  each  piece  in  a  large \nspoonful  of  flour,  mixed  with  half  an  ounce  of \ncurry  powder",
+      "proposedAt": "2026-12-06T02:19:46.374Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 142828 of 430828 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1807 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: the curried chicken and rice sit on a plain white plate on a neutral stone surface, with only a bare spoon and a cloth behind, no lettering, no people, no modern appliance and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "pepper-pot",
+      "dish": "Pepper pot",
+      "decade": 1840,
+      "year": 1840,
+      "yearLabel": "1840",
+      "source": "Eliza Leslie, Directions for Cookery, in its Various Branches (1840)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/9624",
+      "textUrl": "https://www.gutenberg.org/ebooks/9624.txt.utf-8",
+      "photo": "photos/round-41.jpg",
+      "imprint": "1840.",
+      "why": "Tripe and ox feet boiled down with whole pepper, then finished with sliced potatoes and little dumplings of flour and butter: the cheap market soup of the American east coast, cooked in one pot all morning.",
+      "learn": "Pepper pot is a tripe soup: tripe and ox feet are simmered with whole pepper until the feet fall apart, then the broth is finished with potatoes, chopped herbs, onions and small flour dumplings.",
+      "tooEarly": "The soup is built on tripe and ox feet, cuts that a market town sold cheap, and it is stretched with potatoes and flour dumplings: a settler's kitchen with an American larder, not a manor house.",
+      "tooLate": "The whole dish cooks in one iron pot over a wood fire and is served in a tureen, before the pressure cooker, the stock cube and the canned soup.",
+      "visionNote": "CLEAN: the bowl of soup stands on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
+      "quote": "Take four pounds of tripe, and four ox feet. Put them into a large\npot with as much water as will cover them, some whole pepper, and\na little salt. Hang them over the fire early in the morning. Let\nthem boil slowly, keeping the pot closely covered. When the tripe\nis quite tender, and the ox feet boiled to pieces, take them out,\nand skim the liquid and strain it. Then cut the tripe into small\npieces; put it back into the pot, and pour the soup or liquor over\nit. Have ready some sweet herbs chopped fine, some sliced onions,\nand some sliced potatoes. Make some small dumplings with flour and\nbatter. Season the vegetables well with pepper and salt, and put\nthem into the pot. Have ready a kettle of boiling water, and pour\non as much as will keep the ingredients covered while boiling, but\ntake care not to weaken the taste by putting too much water. Add a\nlarge piece of butter rolled in flour, and lastly put in the\ndumplings. Let it boil till all the things are thoroughly done,\nand then serve it up in the tureen.",
+      "proposedAt": "2026-12-06T02:19:46.374Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 119035 of 736854 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1840 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: the bowl of soup stands on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "terrapin-stew",
+      "dish": "Terrapin stew",
+      "decade": 1880,
+      "year": 1883,
+      "yearLabel": "1883",
+      "source": "Marion Harland, Common Sense in the Household: A Manual of Practical Housewifery (1883)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/48804",
+      "textUrl": "https://www.gutenberg.org/ebooks/48804.txt.utf-8",
+      "photo": "photos/round-42.jpg",
+      "imprint": "1883.",
+      "why": "A snapping turtle scalded, skinned, boiled and stewed with onion, sweet herbs, walnut or mushroom catsup, browned flour and a glass of brown sherry: the banquet dish of the American hotel table.",
+      "learn": "Terrapin stew was the expensive American banquet dish of the later nineteenth century: the turtle was scalded and boiled, the meat picked from the shell and stewed with sherry and catsup, and the trade nearly wiped the terrapin out.",
+      "tooEarly": "The stew is finished with a glass of brown sherry, walnut or mushroom catsup and browned flour: a town kitchen with a wine merchant and a bottled sauce, not a farmhouse pot over the coals.",
+      "tooLate": "The turtle is scalded and picked out of its shell by hand, and the stew is bound with flour and egg yolk, before the tin can, the commercial stock and the refrigerator.",
+      "visionNote": "CLEAN: the stew and the toast sit in plain white dishes on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
+      "quote": "Plunge the turtle into a pot of boiling water, and let him lie there\nfive minutes. You can then skin the underpart easily, and pull off the\nhorny parts of the feet. Lay him for ten minutes in _cold_ salt and\nwater; then put into more hot water—salted, but not too much. Boil\nuntil tender. The time will depend upon the size and age. Take him\nout, drain, and wipe dry; loosen the shell carefully, not to break\nthe flesh; cut open also with care, lest you touch the gall-bag with\nthe knife. Remove this with the entrails and sand-bag. Cut up all\nthe rest of the animal into small bits, season with pepper, salt, a\nchopped onion, sweet herbs, and a teaspoonful of some spiced sauce, or\na tablespoonful of catsup—walnut or mushroom. Save the juice that runs\nfrom the meat, and put all together into a saucepan with a closely\nfitting top. Stew gently fifteen minutes, stirring occasionally, and\nadd a great spoonful of butter, a tablespoonful of browned flour wet\nin cold water, a glass of brown Sherry, and lastly, the beaten yolk of\nan egg, mixed with a little of the hot liquor, that it may not curdle.\nBoil up once, and turn into a covered dish. Send around green pickles\nand delicate slices of dry toast with it.",
+      "proposedAt": "2026-12-06T02:19:46.374Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 98003 of 831243 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1883 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: the stew and the toast sit in plain white dishes on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "peaches-melba",
+      "dish": "Peaches Melba",
+      "decade": 1900,
+      "year": 1907,
+      "yearLabel": "1907",
+      "source": "A. Escoffier, A Guide to Modern Cookery (first printed 1907; the revised impression of 1920 is the text quoted)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/71395",
+      "textUrl": "https://www.gutenberg.org/ebooks/71395.txt.utf-8",
+      "photo": "photos/round-43.jpg",
+      "imprint": "_First Printed, May 1907",
+      "why": "Peach halves poached in vanilla syrup, set on vanilla ice cream and coated with raspberry purée, plated in a timbale: a restaurant dessert that needs a churn-frozen ice cream and a named dish.",
+      "learn": "Peaches Melba is a named restaurant dessert: peaches poached in vanilla syrup, laid on vanilla ice cream and masked with raspberry purée, created for the singer Nellie Melba and printed in Escoffier's guide.",
+      "tooEarly": "The dessert needs churn-frozen vanilla ice cream and a fruit purée passed through a sieve, served cold in a timbale: a hotel with an ice machine, not a household with a mould and a cellar.",
+      "tooLate": "The ice cream is frozen in the kitchen and the peaches are poached fresh; there is no commercial ice-cream brick, no canned peach and no freezer cabinet.",
+      "visionNote": "CLEAN: the peaches and ice cream sit in a plain white bowl on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
+      "quote": "Poach the peaches in vanilla-flavoured syrup. Dish them in a timbale\nupon a layer of vanilla ice-cream, and coat them with a raspberry purée.",
+      "proposedAt": "2026-12-06T02:19:46.374Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 1648893 of 1941180 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1907 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: the peaches and ice cream sit in a plain white bowl on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
+        }
+      ]
     }
   ],
   "accepted": [
+    {
+      "id": "tomato-catsup",
+      "dish": "Tomato catsup",
+      "decade": 1840,
+      "year": 1846,
+      "yearLabel": "1846",
+      "source": "Catharine Beecher, Miss Beecher's Domestic Receipt-Book (1846)",
+      "sourceUrl": "https://archive.org/details/missbeechersdome00beec",
+      "photo": "photos/round-26.jpg",
+      "why": "Tomatoes are scalded, salted for a day, then boiled with cloves, pepper and nutmeg and thinned with wine: an American preserve from the years when the tomato had only just become an ordinary garden crop and catsup was a thin spiced sauce.",
+      "learn": "Ketchup was a spiced, salty preserve rather than the sweet bottled sauce of later shops, and the tomato version is American; the word itself came from a fermented fish sauce of East Asia by way of Malay.",
+      "tooEarly": "Tomatoes are a New World fruit used here by the quart, so the sauce belongs after the plant had spread from Mexico into American kitchen gardens; the formula has no sugar and no bottle.",
+      "tooLate": "The sauce keeps by salt, wine and spice and is bottled by hand, before the sweetened factory ketchup, the printed label and the tin cap.",
+      "quote": "Pour boiling water on the tomatoes, let them stand un- til you can rub off the skin, then cover them with salt, and let them stand twenty-four hours. Then strain them, and to two quarts put three ounces of cloves, two ounces of pepper, two nutmegs. Boil half an hour, then add a pint of wine.",
+      "acceptedAt": "2026-12-05T22:44:49.617Z"
+    },
+    {
+      "id": "cream-timbales",
+      "dish": "Cream timbales of trumese and nutmese",
+      "decade": 1910,
+      "year": 1911,
+      "yearLabel": "1911",
+      "source": "Evora Bucknum Perkins, The Laurel Health Cookery (1911)",
+      "sourceUrl": "https://archive.org/details/laurelhealthcook00perk",
+      "photo": "photos/round-28.jpg",
+      "why": "The recipe is built on trumese and nutmese, branded nut-and-gluten meats sold by the Sanitarium food companies, and bakes the mixture in small moulds set in a pan of hot water: American vegetarian cookery of the early twentieth century.",
+      "learn": "Meat analogues are older than the modern veggie burger: vegetarian restaurants and sanitariums were cooking with tinned gluten and branded nut meats long before the supermarket freezer.",
+      "tooEarly": "The timbales depend on bought, branded nut-and-gluten meats made in a food factory, so the dish belongs after commercial vegetarian food was being sold by the tin.",
+      "tooLate": "The moulds are set in a pan of water in a moderate oven and the mixture is bound with bread crumbs and eggs, not with the textured soy protein of a later wholefood kitchen.",
+      "quote": "Put the bread crumbs and milk in a sauce pan or double boiler over the fire, stir until smooth. Remove from the fire, cool, add trumese and nutmese which have been rubbed to a cream together. Stir all very smooth. Add salt and cream and rub through a fine colander.",
+      "acceptedAt": "2026-12-05T22:42:02.093Z"
+    },
+    {
+      "id": "vegetable-pudding",
+      "dish": "Vegetable pudding",
+      "decade": 1850,
+      "year": 1858,
+      "yearLabel": "1858",
+      "source": "Alexis Soyer, A Shilling Cookery for the People (1858 printing)",
+      "sourceUrl": "https://archive.org/details/shillingcookeryf00soye",
+      "photo": "photos/round-27.jpg",
+      "why": "A pudding of cabbage and roots chopped and turned out whole, printed in a shilling cookery book for working families: the vegetables come from a cottage garden and the kitchen has no tinned food, no gas and no refrigerator.",
+      "learn": "Meatless cookery was sold as economy long before it was a fashion: the vegetarian chapter of a cheap cookery book is addressed to cottagers whose garden grew cabbage and roots.",
+      "tooEarly": "The pudding is built from garden cabbage and roots, boiled and bound and turned out of a cloth, in a kitchen without tinned vegetables, gas or a refrigerator.",
+      "tooLate": "Every vegetable is fresh from the garden and chopped by hand, and the pudding is turned out of a cloth, before tinned and frozen vegetables and the vegetarian restaurant.",
+      "quote": "You must observe, Eloise, that the above receipts are all made with cabbage only. I have made them so, because, while travelling last winter, I found that every cottager grew cabbage, while no other vegetable was to be seen in his garden ; but now that summer is here, I will give you the receipts in the way the monks used to make them ; and, mind, they were all good cooks in those days.",
+      "acceptedAt": "2026-12-05T22:37:48.769Z"
+    },
+    {
+      "id": "portable-soup",
+      "dish": "Portable soup",
+      "decade": 1760,
+      "year": 1769,
+      "yearLabel": "1769",
+      "source": "Elizabeth Raffald, The Experienced English Housekeeper (1769)",
+      "sourceUrl": "https://archive.org/details/experiencedengl01raffgoog",
+      "photo": "photos/round-25.jpg",
+      "why": "Veal, beef and ham are boiled down until the liquor is thick like glue, poured into flat dishes, dried in the sun and cut into cakes with round tins: a traveller's provision from a kitchen with no extract factory and no stock cube.",
+      "learn": "Portable soup was the ancestor of the stock cube: a meat glue boiled down, dried hard and packed in a tin box, to be dissolved in boiling water for broth on the road or at sea.",
+      "tooEarly": "The liquor is reduced in an open caldron and dried in the sun on flat earthen dishes, before Liebig's meat extract, the commercial stock cube and the pressure cooker.",
+      "tooLate": "Whole legs of veal and a ham still go into a caldron for hours and the cakes dry in the open air, before factory bouillon, the sealed tin and the refrigerated stock.",
+      "quote": "put in Chyan Pepper to your Tafte, then pour it on flat Earthen Difhes, a Quarter of an Inch thick, and let it ftand ’till the next. Day, and cut it out with round Tins a little larger than a Crown Piece; lay the Cakes on Difhes, and fet them in the Sun to dry",
+      "acceptedAt": "2026-12-05T22:29:15.622Z"
+    },
+    {
+      "id": "boston-cream-pie",
+      "dish": "Boston cream pie",
+      "decade": 1880,
+      "year": 1887,
+      "yearLabel": "1887",
+      "source": "Mrs. F. L. Gillette and Hugo Ziemann, The White House Cook Book (1887)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/13923",
+      "photo": "photos/round-23.jpg",
+      "quote": "Put on a pint of milk to boil. Break two eggs into a\r\ndish and add one cup of sugar and half a cup of flour previously mixed\r\nafter beating well, stir it into the milk just as the milk commences\r\nto boil; add an ounce of butter and keep on stirring one way until it\r\nthickens; flavor with vanilla or lemon.\r\n\r\n_Crust Part._--Three eggs beaten separately, one cup of granulated\r\nsugar, one and a half cups of sifted flour, one large teaspoonful of\r\nbaking powder and two tablespoonfuls of milk or water. Divide the\r\nbatter in half and bake on two medium-sized pie-tins. Bake in a rather\r\nquick oven to a straw color. When done and cool, split each one in\r\nhalf with a sharp broad-bladed knife, and spread half the cream\r\nbetween each. Serve cold.",
+      "why": "A sponge cake split and filled with a boiled milk custard, leavened with baking powder and baked in two pie tins: the American hotel dessert of the later nineteenth century.",
+      "learn": "Boston cream pie is a cake, not a pie: two sponge layers with a vanilla custard between them, named for the Boston hotel kitchen where the cream pie became a standard.",
+      "tooEarly": "The sponge is raised with baking powder and the cream is a stirred milk custard: an American kitchen after chemical leavening, not a colonial one.",
+      "tooLate": "The cake is still baked in two pie tins and split by hand, before the packaged cake mix and the refrigerated cream.",
+      "acceptedAt": "2026-12-05T21:53:54.203Z"
+    },
+    {
+      "id": "spinach-fritters",
+      "dish": "Spinach fritters",
+      "decade": 1580,
+      "year": 1587,
+      "yearLabel": "1587",
+      "source": "Thomas Dawson, The Good Huswifes Jewell (1587 edition; first printed 1585)",
+      "sourceUrl": "https://archive.org/details/bim_early-english-books-1475-1640_the-good-huswifes-jewell_dawson-t_1587",
+      "photo": "photos/round-19.jpg",
+      "quote": "god deale of Spinnedge, and \n\nwaſh it cleane, then boile it in faire was \nter, and when it is boiled, then take it ſoꝛth \nand let the water runne from it, then chop \nit with the backe of a knife, and then put in \nſome egges and grated bꝛead, and ſeaſon \nit with ſuger, ſinamom, ginger and pepper, \ndates minced fine, and currants, and rowle \nthem like a ball, and dippe them in butter \nmade of Ale and flower.",
+      "why": "Spinach, eggs, bread, sugar, cinnamon, ginger, pepper, dates and currants in one fritter: the sweet-savoury spice mix and the ale batter belong to the Tudor kitchen, and spinach was a Lenten green before the potato or tomato reached England.",
+      "learn": "Spinach fritters were a Lenten dish sweetened with sugar and dried fruit; the batter was made with ale, and the same spiced mixture of sugar, cinnamon and pepper ran through both meat and vegetable dishes.",
+      "tooEarly": "The fritter is sweetened with sugar and dried dates and currants and bound with bread and egg: a Tudor kitchen with a spice cupboard, not the medieval pottage.",
+      "tooLate": "The batter is made with ale and the spinach is boiled and chopped by hand, before the chemical raising agent and the wire whisk of the Victorian kitchen.",
+      "acceptedAt": "2026-12-05T21:53:51.531Z"
+    },
     {
       "id": "casserole-of-potatoes",
       "dish": "Casserole of potatoes",
