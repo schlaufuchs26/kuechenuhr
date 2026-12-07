@@ -2,52 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "damson-marmalade",
-      "dish": "Damson marmalade",
-      "decade": 1650,
-      "year": 1656,
-      "yearLabel": "1656",
-      "source": "W. M., The Queens Closet Opened (1656)",
-      "sourceUrl": "https://archive.org/details/bim_early-english-books-1641-1700_the-queens-closet-opened_m-w_1656",
-      "textUrl": "https://archive.org/download/bim_early-english-books-1641-1700_the-queens-closet-opened_m-w_1656/bim_early-english-books-1641-1700_the-queens-closet-opened_m-w_1656_djvu.txt",
-      "imprint": "Printed for Nathaniel Brock, at the Angel 1a Cornhill, 1656,",
-      "photo": "photos/round-24.jpg",
-      "why": "A conserve of damsons and their own weight of hard loaf sugar, boiled in an earthen pipkin set inside a pan of water: sugar alone sets it, and the recipe is written for a still-room with no pectin, no thermometer and no sealed jar.",
-      "learn": "Marmalade began as a stiff fruit paste, not a breakfast spread: the word came from quince paste, and any orchard fruit could be boiled down with its own weight of sugar and cut in slices like cheese.",
-      "tooEarly": "The fruit is set only by an equal weight of hard loaf sugar, broken from a cone and boiled in an earthen pipkin in a water bath, so the conserve belongs to a kitchen without pectin bottles or sugar thermometers.",
-      "tooLate": "The paste is dried and stored without a sealed glass jar or a waxed paper lid, and the sugar comes in hard loaves rather than as preserving sugar in paper bags.",
-      "visionNote": "CLEAN: a thick slice of dark plum paste on a plain white plate on a linen cloth, with a small stoneware jar, a knife and a glass of water out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop.",
-      "quote": "and when they are tender put them out into an earthen pan, and take out all the ſtones and skins, then weigh them, and take the weight with hard Sugar",
-      "proposedAt": "2026-12-03T02:23:09.420Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 237813 of 438387 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1656 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a thick slice of dark plum paste on a plain white plate on a linen cloth, with a small stoneware jar, a knife and a glass of water out of focus behind it; no lettering or text, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
       "id": "olio-podrida",
       "dish": "Olio podrida",
       "decade": 1680,
@@ -736,6 +690,236 @@
           "detail": "CLEAN: the peaches and ice cream sit in a plain white bowl on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
         }
       ]
+    },
+    {
+      "id": "black-puddings",
+      "dish": "Black puddings",
+      "decade": 1670,
+      "year": 1672,
+      "yearLabel": "1672",
+      "source": "Hannah Woolley, The Queen-like Closet (second edition, 1672)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/14377",
+      "textUrl": "https://www.gutenberg.org/cache/epub/14377/pg14377.txt",
+      "imprint": "_West-Smithfield_, 1672.",
+      "photo": "photos/round-44.jpg",
+      "quote": "Take the Blood of a Hog, and strain it, and let it stand to settle,\nputting in a little Salt while it is warm, then pour off the water on\nthe top of the Blood, and put so much Oatmeal as you think fit, let it\nstand all night, then put in eight Eggs beaten very well, as much Cream\nas you think fit, one Nutmeg or more grated, some Pennyroyal and other\nHerbs shred small, good store of Beef Sewet shred very small, and a\nlittle more Salt, mix these very well together, and then have your Guts\nvery well scoured, and scraped with the back of a Knife, fill them but\nnot too full, then when you have tyed them fast, wash them in fair\nwater, and let your water boil when they go in; then boil them half an\nhour, then stir them with the handle of a Ladle and take them up and lay\nthem upon clean straw, and prick them with a Needle, and when they are a\nlittle cool put them into the boiling water again, and boil them till\nthey are enough.",
+      "why": "Hog's blood strained and settled, oatmeal, cream, eight eggs, beef suet and grated nutmeg stuffed into scraped guts: a sausage made at the pig-killing, with spice as the only shop good in it.",
+      "learn": "Black pudding used the blood of a freshly killed pig before it spoiled; oatmeal and suet stretched it, and pennyroyal, a minty herb, went in to cut the richness.",
+      "tooEarly": "The sausage is made at home from a pig's own blood and guts, with oatmeal and suet for bulk, and the only bought thing in it is a grated nutmeg.",
+      "tooLate": "No potato and no tomato go into the filling, and there is no manufactured casing: the guts are scoured and scraped by hand and the pudding is boiled, not baked in a tin.",
+      "visionNote": "CLEAN: thick slices of dark sausage on a plain white plate on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop.",
+      "proposedAt": "2026-12-07T02:16:43.877Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 151600 of 360188 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1672 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: thick slices of dark sausage on a plain white plate on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "candied-angelica",
+      "dish": "Candied angelica",
+      "decade": 1730,
+      "year": 1733,
+      "yearLabel": "1733",
+      "source": "Mary Eales, Mrs. Mary Eales's Receipts (1733)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/20735",
+      "textUrl": "https://www.gutenberg.org/cache/epub/20735/pg20735.txt",
+      "imprint": "MDCCXXXIII.",
+      "photo": "photos/round-45.jpg",
+      "quote": "Take the Stalks of Angelica, and boil them tender; then put them to\ndrain, and scrape off all the thin Skin, and put them into scalding\nWater; keep them close cover'd, and over a slow Fire, not to boil,\n'till they are green; then draining them well, put them in a very\nthick Syrup of the Weight and half of Sugar: Let the Syrup be cold\nwhen you put them in, and warm it every Day 'till it is clear, when\nyou may lay them out to dry, sifting Sugar upon them. Lay out but as\nmuch as you use at a Time, and scald the rest.",
+      "why": "Angelica stalks boiled tender, skinned, greened under a close cover over a slow fire, then steeped for days in a syrup of their own weight and a half of sugar and laid out to dry.",
+      "learn": "Candied angelica is made from the hollow stems of the garden herb; boiling and a slow syrup keep them green, and the sweetmeat was eaten as a confection, not as a vegetable.",
+      "tooEarly": "The work is a confectioner's: sugar weighed against the stems, a syrup warmed and skimmed every day for a week, and the sweetmeat dried in the air instead of sealed in a jar.",
+      "tooLate": "The sugar is weighed against the fruit and the syrup is warmed day after day; there is no thermometer, no glucose and no airtight jar, and the stems are eaten within the season.",
+      "visionNote": "CLEAN: pale green sugar-coated stems on a plain white plate on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop.",
+      "proposedAt": "2026-12-07T02:16:43.877Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 5495 of 105700 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1733 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: pale green sugar-coated stems on a plain white plate on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "oyster-loaves",
+      "dish": "Oyster loaves",
+      "decade": 1760,
+      "year": 1764,
+      "yearLabel": "1764",
+      "source": "Elizabeth Moxon, English Housewifry (1764)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10072",
+      "textUrl": "https://www.gutenberg.org/cache/epub/10072/pg10072.txt",
+      "imprint": "1764.",
+      "photo": "photos/round-46.jpg",
+      "quote": "Take half a dozen French loaves, rasp them and make a hole at the top,\ntake out all the crumbs and fry them in butter till they be crisp; when\nyour oysters are stewed, put them into your loaves, cover them up\nbefore the fire to keep hot whilst you want them; so serve them up.",
+      "why": "Small French rolls rasped and hollowed, the crumbs fried crisp in butter, the cases filled with stewed oysters and kept hot before the fire: a side dish for a table that set several dishes at once.",
+      "learn": "Oyster loaves were rolls used as edible cases for stewed oysters; the same hollowed roll took cockles or mushrooms, so the bread served as a vessel as much as a food.",
+      "tooEarly": "The rolls are kept hot before an open fire and the crumbs are fried in butter, because the kitchen has no oven to reheat them and no plate warmer.",
+      "tooLate": "Everything is done on a fire with a frying pan: the oysters are stewed and poured into the bread, which is a case and not a slice, and no range or oven is involved.",
+      "visionNote": "CLEAN: two small filled bread rolls on a plain white plate on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop.",
+      "proposedAt": "2026-12-07T02:16:43.877Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 108695 of 344705 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1764 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: two small filled bread rolls on a plain white plate on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "chowder",
+      "dish": "Chowder",
+      "decade": 1840,
+      "year": 1840,
+      "yearLabel": "1840",
+      "source": "Eliza Leslie, Directions for Cookery (tenth edition, 1840)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/9624",
+      "textUrl": "https://www.gutenberg.org/cache/epub/9624/pg9624.txt",
+      "imprint": "1840.",
+      "photo": "photos/round-47.jpg",
+      "quote": "Take a pound or more of salt pork, and having half boiled it, cut\nit into slips, and with some of them cover the bottom of a pot.\nThen strew on some sliced onion. Have ready a large fresh cod, or\nan equal quantity of haddock, tutaug, or any other firm fish. Cut\nthe fish into large pieces, and lay part of it on the pork and\nonions. Season it with pepper. Then cover it with a layer of\nbiscuit, or crackers that have been previously soaked in milk or\nwater. You may add also a layer of sliced potatoes.",
+      "why": "Salt pork half boiled and cut into slips, layered in a pot with onion, pieces of fresh cod or haddock, soaked crackers and sliced potato, simmered over coals and finished with butter and parsley.",
+      "learn": "Chowder is a layered pot of salt pork, fish, onion, cracker and potato, thickened at the end with butter rolled in flour; it grew up in the fishing towns of the American coast.",
+      "tooEarly": "The fish is a whole fresh cod cut up on the spot, the pork is salted at home and the crackers are soaked by hand; no canned milk, no bottled sauce and no tin of fish.",
+      "tooLate": "The pot is set on coals and the gravy is thickened with butter and flour at the end; nothing comes from a tin, and the crackers are plain ship's biscuit soaked in water.",
+      "visionNote": "CLEAN: a bowl of pale fish stew with potato and cracker pieces on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop.",
+      "proposedAt": "2026-12-07T02:16:43.877Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 71299 of 736854 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1840 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a bowl of pale fish stew with potato and cracker pieces on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "cocoanut-cream",
+      "dish": "Cocoanut cream",
+      "decade": 1880,
+      "year": 1889,
+      "yearLabel": "1889",
+      "source": "Catherine Owen, Choice Cookery (1889)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/26311",
+      "textUrl": "https://www.gutenberg.org/cache/epub/26311/pg26311.txt",
+      "imprint": "1889",
+      "photo": "photos/round-48.jpg",
+      "quote": "Grate a fresh, sweet cocoanut (having first peeled,\nwashed, and wiped it _dry_); mix with it an ounce of sugar; melt in as\nlittle water as possible three quarters of an ounce of gelatine; whip\nthe whites of three eggs, mix them with half a pint of milk, and stir\nover the fire until the custard thickens; sweeten with four\ntablespoonfuls of sugar. Stir the gelatine and a full half-pint of\ngrated cocoanut with the cocoanut milk into the custard. Whip half a\npint of thick cream solid, and stir it very carefully into the custard;\nwhen the latter is quite cold, but before it sets, flavor with a little\nvanilla or lemon extract. Mould and set on ice.",
+      "why": "Grated coconut, gelatine melted in water, a custard of egg yolks and milk and half a pint of cream whipped solid, poured into a mould and set on ice: a moulded cream that needs a tin mould and a supply of ice.",
+      "learn": "Moulded creams set with gelatine instead of eggs alone; the gelatine, the grated coconut and the ice to set it were all shop goods by the time this book was printed.",
+      "tooEarly": "The cream is set with sheet gelatine and turned out of a tin mould, and the coconut comes already grated and sweetened; none of these was a kitchen staple before the sugar and tin trades grew.",
+      "tooLate": "The sweet sets in a mould on ice and is turned out whole; there is no freezer, no electric whisk and no carton of cream, and the custard is stirred over an open fire.",
+      "visionNote": "CLEAN: a white moulded cream with one slice cut away on a plain white plate on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop.",
+      "proposedAt": "2026-12-07T02:16:43.877Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 216838 of 320872 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1889 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a white moulded cream with one slice cut away on a plain white plate on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop."
+        }
+      ]
     }
   ],
   "accepted": [
@@ -1125,6 +1309,18 @@
     }
   ],
   "rejected": [
+    {
+      "id": "damson-marmalade",
+      "dish": "Damson marmalade",
+      "decade": 1650,
+      "year": 1656,
+      "source": "W. M., The Queens Closet Opened (1656)",
+      "sourceUrl": "https://archive.org/details/bim_early-english-books-1641-1700_the-queens-closet-opened_m-w_1656",
+      "photo": "photos/round-24.jpg",
+      "quote": "and when they are tender put them out into an earthen pan, and take out all the ſtones and skins, then weigh them, and take the weight with hard Sugar",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-07T02:10:08.681Z"
+    },
     {
       "id": "yorkshire-pudding",
       "dish": "Yorkshire pudding",
