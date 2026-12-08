@@ -26,6 +26,12 @@ import photo21 from "../../photos/round-25.jpg";
 import photo22 from "../../photos/round-26.jpg";
 import photo23 from "../../photos/round-27.jpg";
 import photo24 from "../../photos/round-28.jpg";
+import photo25 from "../../photos/round-29.jpg";
+import photo26 from "../../photos/round-30.jpg";
+import photo27 from "../../photos/round-32.jpg";
+import photo28 from "../../photos/round-33.jpg";
+import photo29 from "../../photos/round-34.jpg";
+import photo30 from "../../photos/round-35.jpg";
 
 export const PHOTO_URLS: Record<string, string> = {
   "photos/round-1.jpg": photo1,
@@ -52,4 +58,10 @@ export const PHOTO_URLS: Record<string, string> = {
   "photos/round-26.jpg": photo22,
   "photos/round-27.jpg": photo23,
   "photos/round-28.jpg": photo24,
+  "photos/round-29.jpg": photo25,
+  "photos/round-30.jpg": photo26,
+  "photos/round-32.jpg": photo27,
+  "photos/round-33.jpg": photo28,
+  "photos/round-34.jpg": photo29,
+  "photos/round-35.jpg": photo30,
 };
