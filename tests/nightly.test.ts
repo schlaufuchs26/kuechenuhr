@@ -4,8 +4,11 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import {
   expireQueue,
+  gateLine,
   parseProposeInput,
   proposeCandidates,
+  QUEUE_FULL_MARKER,
+  QUEUE_SKIP_THRESHOLD,
   queueStatus,
 } from "../src/game/nightly";
 import { readPool, writePool } from "../src/game/pool";
@@ -242,6 +245,39 @@ describe("parseProposeInput", () => {
   test("refuses a shape the nightly run cannot use", () => {
     expect(() => parseProposeInput({})).toThrow("not an array");
     expect(() => parseProposeInput([])).toThrow("not an object");
+  });
+});
+
+describe("gateLine", () => {
+  const fresh = "2026-11-30T10:00:00.000Z";
+  const poolWith = (count: number): PoolFile => ({
+    ...emptyPool(),
+    candidates: Array.from({ length: count }, (_, i) =>
+      queued(`candidate-${i}`, fresh),
+    ),
+  });
+
+  test("ten waiting candidates skip the night", () => {
+    const line = gateLine(poolWith(QUEUE_SKIP_THRESHOLD), now);
+    expect(line).toContain(QUEUE_FULL_MARKER);
+    expect(line).toContain(`${QUEUE_SKIP_THRESHOLD} unjudged candidates`);
+  });
+
+  test("one fewer still starts the session", () => {
+    const line = gateLine(poolWith(QUEUE_SKIP_THRESHOLD - 1), now);
+    expect(line).not.toContain(QUEUE_FULL_MARKER);
+    expect(line).toContain("proceeds");
+  });
+
+  test("a stale candidate the night would expire does not hold the gate", () => {
+    const pool: PoolFile = {
+      ...emptyPool(),
+      candidates: [
+        ...poolWith(QUEUE_SKIP_THRESHOLD - 1).candidates,
+        queued("stale", "2026-11-20T10:00:00.000Z"),
+      ],
+    };
+    expect(gateLine(pool, now)).not.toContain(QUEUE_FULL_MARKER);
   });
 });
 

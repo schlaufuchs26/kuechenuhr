@@ -232,6 +232,38 @@ export interface QueueStatus {
   oldestCandidateDays: number | null;
 }
 
+/**
+ * The unjudged candidates that make the nightly run skip (ticket #6566): with
+ * ten or more waiting, a night of five more only deepens the queue.
+ */
+export const QUEUE_SKIP_THRESHOLD = 10;
+
+/** The marker the cron job's `skip_if` matches; only a skip prints it. */
+export const QUEUE_FULL_MARKER = "SKIP: QUEUE FULL";
+
+/**
+ * The nightly gate's one line (ticket #6566), printed by
+ * `scripts/nightly.ts gate` as the cron job's command. The run's own expiry
+ * is applied in memory first, so a stale candidate the night would drop does
+ * not hold the gate shut; nothing is written, the session still expires the
+ * pool itself. Ten or more waiting prints the skip marker, which the job's
+ * `skip_if` turns into no session at all; a shorter queue prints its count and
+ * the session starts.
+ */
+export function gateLine(pool: PoolFile, now: Date = new Date()): string {
+  const waiting = expireCandidates(pool, now).pool.candidates.length;
+  if (waiting >= QUEUE_SKIP_THRESHOLD) {
+    return (
+      `${QUEUE_FULL_MARKER}: ${waiting} unjudged candidates wait ` +
+      `(threshold ${QUEUE_SKIP_THRESHOLD}); tonight's run is skipped.`
+    );
+  }
+  return (
+    `queue: ${waiting} unjudged candidate(s) wait ` +
+    `(threshold ${QUEUE_SKIP_THRESHOLD}); tonight's run proceeds.`
+  );
+}
+
 export function queueStatus(
   pool: PoolFile,
   now: Date = new Date(),

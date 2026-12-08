@@ -6,8 +6,11 @@
  *   bun scripts/nightly.ts expire
  *   bun scripts/nightly.ts assets
  *   bun scripts/nightly.ts status
+ *   bun scripts/nightly.ts gate
  *
- * `propose` runs every gate before a candidate reaches the moderation queue:
+ * `gate` is the cron job's own command (ticket #6566): it prints the skip
+ * marker once ten or more candidates wait unjudged, so a full backlog costs no
+ * session. `propose` runs every gate before a candidate reaches the moderation queue:
  * the quote must occur in the fetched text of the cited edition, the imprint
  * line must be in the same text and name the year, the quote must not name its
  * own date, and the photo's vision note must start with CLEAN. A refusal is
@@ -19,6 +22,7 @@ import { readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import {
   expireQueue,
+  gateLine,
   parseProposeInput,
   proposeCandidates,
   queueStatus,
@@ -55,6 +59,11 @@ async function main(): Promise<void> {
     console.log(
       `candidates ${status.candidates}, accepted ${status.accepted}, rejected ${status.rejected}, oldest candidate ${age}`,
     );
+    return;
+  }
+
+  if (command === "gate") {
+    console.log(gateLine(readPool(poolPath)));
     return;
   }
 
@@ -95,7 +104,7 @@ async function main(): Promise<void> {
   }
 
   throw new Error(
-    `unknown command ${command ?? "(none)"}; use propose, expire, assets or status`,
+    `unknown command ${command ?? "(none)"}; use propose, expire, assets, status or gate`,
   );
 }
 
