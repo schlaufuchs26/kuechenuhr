@@ -2,466 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "lobster-pie",
-      "dish": "Lobster pie",
-      "decade": 1710,
-      "year": 1714,
-      "yearLabel": "1714",
-      "source": "Mary Kettilby, A Collection of above Three Hundred Receipts in Cookery, Physick and Surgery (1714)",
-      "sourceUrl": "https://archive.org/details/bim_eighteenth-century_a-collection-of-above-th_1714",
-      "textUrl": "https://archive.org/download/bim_eighteenth-century_a-collection-of-above-th_1714/bim_eighteenth-century_a-collection-of-above-th_1714_djvu.txt",
-      "photo": "photos/round-39.jpg",
-      "imprint": "M DCCXIV.",
-      "why": "Lobster, oysters, mace and nutmeg pounded into balls and sealed in a buttered crust: the shellfish is treated like forcemeat in a rich pie, the town cooking of the early Georgian table.",
-      "learn": "A lobster pie was built like a meat pie: the boiled shellfish was chopped with oysters, onion, parsley and grated bread, rolled into balls with raw egg, laid in the crust with butter, and baked under a lid.",
-      "tooEarly": "The lobster is pounded with oysters, onion and grated bread and spiced with mace and nutmeg, then sealed in a crust with butter: a kitchen with a spice cupboard and a rolling pin, not the cauldron of the hall.",
-      "tooLate": "Everything is chopped and pounded by hand and the pie is baked in an oven without a thermometer, before the tin pie dish, the icebox and the canned shellfish of the industrial kitchen.",
-      "visionNote": "CLEAN: the lobster pie sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
-      "quote": "with ſome Oyſters -ſhred, mix it up \nwith a little Onion fine ſhred, a little \nParſly fine ſhred, and a little grated \nBread, and ſeaſon it as the reſt; then \ntake the Yolks'of raw Eggs, to roll it \nup in Balls; lay all into the Pye, with \nButter at bottom and top of the Fiſh;",
-      "proposedAt": "2026-12-06T02:19:46.374Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 43842 of 211818 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1714 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: the lobster pie sits on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "chicken-curry",
-      "dish": "Chicken curry",
-      "decade": 1800,
-      "year": 1807,
-      "yearLabel": "1807",
-      "source": "Maria Eliza Rundell, A New System of Domestic Cookery (Philadelphia edition, 1807)",
-      "sourceUrl": "https://archive.org/details/newsystemofdomes1807rund",
-      "textUrl": "https://archive.org/download/newsystemofdomes1807rund/newsystemofdomes1807rund_djvu.txt",
-      "photo": "photos/round-40.jpg",
-      "imprint": "1807.",
-      "why": "A ready-made curry powder rubbed into the flour that coats each piece: the British kitchen had turned the Indian spice mixture into a grocery product, and the powder itself is what dates the dish.",
-      "learn": "Chicken curry in a British cookbook was made by rubbing the joints in flour mixed with bought curry powder and frying them with onions; the powder was the new convenience, a shop mixture standing in for freshly ground spices.",
-      "tooEarly": "The spice is a ready-made curry powder from the grocer, rubbed smooth with flour: a shopping kitchen, not one that grinds turmeric, ginger and pepper from the spice box for the dish.",
-      "tooLate": "The chicken is jointed by hand and fried in butter in a pan over an open fire, with no stock cube, no canned sauce and no refrigerator to keep the meat fresh.",
-      "visionNote": "CLEAN: the curried chicken and rice sit on a plain white plate on a neutral stone surface, with only a bare spoon and a cloth behind, no lettering, no people, no modern appliance and no period prop.",
-      "quote": "Cut  up  a  chicken  or  young  rabbit ;  if  the  former, \ntake  off  the  skin,  and  rub  each  piece  in  a  large \nspoonful  of  flour,  mixed  with  half  an  ounce  of \ncurry  powder",
-      "proposedAt": "2026-12-06T02:19:46.374Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 142828 of 430828 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1807 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: the curried chicken and rice sit on a plain white plate on a neutral stone surface, with only a bare spoon and a cloth behind, no lettering, no people, no modern appliance and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "pepper-pot",
-      "dish": "Pepper pot",
-      "decade": 1840,
-      "year": 1840,
-      "yearLabel": "1840",
-      "source": "Eliza Leslie, Directions for Cookery, in its Various Branches (1840)",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/9624",
-      "textUrl": "https://www.gutenberg.org/ebooks/9624.txt.utf-8",
-      "photo": "photos/round-41.jpg",
-      "imprint": "1840.",
-      "why": "Tripe and ox feet boiled down with whole pepper, then finished with sliced potatoes and little dumplings of flour and butter: the cheap market soup of the American east coast, cooked in one pot all morning.",
-      "learn": "Pepper pot is a tripe soup: tripe and ox feet are simmered with whole pepper until the feet fall apart, then the broth is finished with potatoes, chopped herbs, onions and small flour dumplings.",
-      "tooEarly": "The soup is built on tripe and ox feet, cuts that a market town sold cheap, and it is stretched with potatoes and flour dumplings: a settler's kitchen with an American larder, not a manor house.",
-      "tooLate": "The whole dish cooks in one iron pot over a wood fire and is served in a tureen, before the pressure cooker, the stock cube and the canned soup.",
-      "visionNote": "CLEAN: the bowl of soup stands on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
-      "quote": "Take four pounds of tripe, and four ox feet. Put them into a large\npot with as much water as will cover them, some whole pepper, and\na little salt. Hang them over the fire early in the morning. Let\nthem boil slowly, keeping the pot closely covered. When the tripe\nis quite tender, and the ox feet boiled to pieces, take them out,\nand skim the liquid and strain it. Then cut the tripe into small\npieces; put it back into the pot, and pour the soup or liquor over\nit. Have ready some sweet herbs chopped fine, some sliced onions,\nand some sliced potatoes. Make some small dumplings with flour and\nbatter. Season the vegetables well with pepper and salt, and put\nthem into the pot. Have ready a kettle of boiling water, and pour\non as much as will keep the ingredients covered while boiling, but\ntake care not to weaken the taste by putting too much water. Add a\nlarge piece of butter rolled in flour, and lastly put in the\ndumplings. Let it boil till all the things are thoroughly done,\nand then serve it up in the tureen.",
-      "proposedAt": "2026-12-06T02:19:46.374Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 119035 of 736854 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1840 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: the bowl of soup stands on a plain white plate on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "terrapin-stew",
-      "dish": "Terrapin stew",
-      "decade": 1880,
-      "year": 1883,
-      "yearLabel": "1883",
-      "source": "Marion Harland, Common Sense in the Household: A Manual of Practical Housewifery (1883)",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/48804",
-      "textUrl": "https://www.gutenberg.org/ebooks/48804.txt.utf-8",
-      "photo": "photos/round-42.jpg",
-      "imprint": "1883.",
-      "why": "A snapping turtle scalded, skinned, boiled and stewed with onion, sweet herbs, walnut or mushroom catsup, browned flour and a glass of brown sherry: the banquet dish of the American hotel table.",
-      "learn": "Terrapin stew was the expensive American banquet dish of the later nineteenth century: the turtle was scalded and boiled, the meat picked from the shell and stewed with sherry and catsup, and the trade nearly wiped the terrapin out.",
-      "tooEarly": "The stew is finished with a glass of brown sherry, walnut or mushroom catsup and browned flour: a town kitchen with a wine merchant and a bottled sauce, not a farmhouse pot over the coals.",
-      "tooLate": "The turtle is scalded and picked out of its shell by hand, and the stew is bound with flour and egg yolk, before the tin can, the commercial stock and the refrigerator.",
-      "visionNote": "CLEAN: the stew and the toast sit in plain white dishes on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
-      "quote": "Plunge the turtle into a pot of boiling water, and let him lie there\nfive minutes. You can then skin the underpart easily, and pull off the\nhorny parts of the feet. Lay him for ten minutes in _cold_ salt and\nwater; then put into more hot water—salted, but not too much. Boil\nuntil tender. The time will depend upon the size and age. Take him\nout, drain, and wipe dry; loosen the shell carefully, not to break\nthe flesh; cut open also with care, lest you touch the gall-bag with\nthe knife. Remove this with the entrails and sand-bag. Cut up all\nthe rest of the animal into small bits, season with pepper, salt, a\nchopped onion, sweet herbs, and a teaspoonful of some spiced sauce, or\na tablespoonful of catsup—walnut or mushroom. Save the juice that runs\nfrom the meat, and put all together into a saucepan with a closely\nfitting top. Stew gently fifteen minutes, stirring occasionally, and\nadd a great spoonful of butter, a tablespoonful of browned flour wet\nin cold water, a glass of brown Sherry, and lastly, the beaten yolk of\nan egg, mixed with a little of the hot liquor, that it may not curdle.\nBoil up once, and turn into a covered dish. Send around green pickles\nand delicate slices of dry toast with it.",
-      "proposedAt": "2026-12-06T02:19:46.374Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 98003 of 831243 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1883 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: the stew and the toast sit in plain white dishes on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "peaches-melba",
-      "dish": "Peaches Melba",
-      "decade": 1900,
-      "year": 1907,
-      "yearLabel": "1907",
-      "source": "A. Escoffier, A Guide to Modern Cookery (first printed 1907; the revised impression of 1920 is the text quoted)",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/71395",
-      "textUrl": "https://www.gutenberg.org/ebooks/71395.txt.utf-8",
-      "photo": "photos/round-43.jpg",
-      "imprint": "_First Printed, May 1907",
-      "why": "Peach halves poached in vanilla syrup, set on vanilla ice cream and coated with raspberry purée, plated in a timbale: a restaurant dessert that needs a churn-frozen ice cream and a named dish.",
-      "learn": "Peaches Melba is a named restaurant dessert: peaches poached in vanilla syrup, laid on vanilla ice cream and masked with raspberry purée, created for the singer Nellie Melba and printed in Escoffier's guide.",
-      "tooEarly": "The dessert needs churn-frozen vanilla ice cream and a fruit purée passed through a sieve, served cold in a timbale: a hotel with an ice machine, not a household with a mould and a cellar.",
-      "tooLate": "The ice cream is frozen in the kitchen and the peaches are poached fresh; there is no commercial ice-cream brick, no canned peach and no freezer cabinet.",
-      "visionNote": "CLEAN: the peaches and ice cream sit in a plain white bowl on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop.",
-      "quote": "Poach the peaches in vanilla-flavoured syrup. Dish them in a timbale\nupon a layer of vanilla ice-cream, and coat them with a raspberry purée.",
-      "proposedAt": "2026-12-06T02:19:46.374Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 1648893 of 1941180 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1907 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: the peaches and ice cream sit in a plain white bowl on a neutral stone surface, with no lettering, no people, no modern appliance, no packaged product and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "black-puddings",
-      "dish": "Black puddings",
-      "decade": 1670,
-      "year": 1672,
-      "yearLabel": "1672",
-      "source": "Hannah Woolley, The Queen-like Closet (second edition, 1672)",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/14377",
-      "textUrl": "https://www.gutenberg.org/cache/epub/14377/pg14377.txt",
-      "imprint": "_West-Smithfield_, 1672.",
-      "photo": "photos/round-44.jpg",
-      "quote": "Take the Blood of a Hog, and strain it, and let it stand to settle,\nputting in a little Salt while it is warm, then pour off the water on\nthe top of the Blood, and put so much Oatmeal as you think fit, let it\nstand all night, then put in eight Eggs beaten very well, as much Cream\nas you think fit, one Nutmeg or more grated, some Pennyroyal and other\nHerbs shred small, good store of Beef Sewet shred very small, and a\nlittle more Salt, mix these very well together, and then have your Guts\nvery well scoured, and scraped with the back of a Knife, fill them but\nnot too full, then when you have tyed them fast, wash them in fair\nwater, and let your water boil when they go in; then boil them half an\nhour, then stir them with the handle of a Ladle and take them up and lay\nthem upon clean straw, and prick them with a Needle, and when they are a\nlittle cool put them into the boiling water again, and boil them till\nthey are enough.",
-      "why": "Hog's blood strained and settled, oatmeal, cream, eight eggs, beef suet and grated nutmeg stuffed into scraped guts: a sausage made at the pig-killing, with spice as the only shop good in it.",
-      "learn": "Black pudding used the blood of a freshly killed pig before it spoiled; oatmeal and suet stretched it, and pennyroyal, a minty herb, went in to cut the richness.",
-      "tooEarly": "The sausage is made at home from a pig's own blood and guts, with oatmeal and suet for bulk, and the only bought thing in it is a grated nutmeg.",
-      "tooLate": "No potato and no tomato go into the filling, and there is no manufactured casing: the guts are scoured and scraped by hand and the pudding is boiled, not baked in a tin.",
-      "visionNote": "CLEAN: thick slices of dark sausage on a plain white plate on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop.",
-      "proposedAt": "2026-12-07T02:16:43.877Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 151600 of 360188 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1672 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: thick slices of dark sausage on a plain white plate on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "candied-angelica",
-      "dish": "Candied angelica",
-      "decade": 1730,
-      "year": 1733,
-      "yearLabel": "1733",
-      "source": "Mary Eales, Mrs. Mary Eales's Receipts (1733)",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/20735",
-      "textUrl": "https://www.gutenberg.org/cache/epub/20735/pg20735.txt",
-      "imprint": "MDCCXXXIII.",
-      "photo": "photos/round-45.jpg",
-      "quote": "Take the Stalks of Angelica, and boil them tender; then put them to\ndrain, and scrape off all the thin Skin, and put them into scalding\nWater; keep them close cover'd, and over a slow Fire, not to boil,\n'till they are green; then draining them well, put them in a very\nthick Syrup of the Weight and half of Sugar: Let the Syrup be cold\nwhen you put them in, and warm it every Day 'till it is clear, when\nyou may lay them out to dry, sifting Sugar upon them. Lay out but as\nmuch as you use at a Time, and scald the rest.",
-      "why": "Angelica stalks boiled tender, skinned, greened under a close cover over a slow fire, then steeped for days in a syrup of their own weight and a half of sugar and laid out to dry.",
-      "learn": "Candied angelica is made from the hollow stems of the garden herb; boiling and a slow syrup keep them green, and the sweetmeat was eaten as a confection, not as a vegetable.",
-      "tooEarly": "The work is a confectioner's: sugar weighed against the stems, a syrup warmed and skimmed every day for a week, and the sweetmeat dried in the air instead of sealed in a jar.",
-      "tooLate": "The sugar is weighed against the fruit and the syrup is warmed day after day; there is no thermometer, no glucose and no airtight jar, and the stems are eaten within the season.",
-      "visionNote": "CLEAN: pale green sugar-coated stems on a plain white plate on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop.",
-      "proposedAt": "2026-12-07T02:16:43.877Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 5495 of 105700 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1733 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: pale green sugar-coated stems on a plain white plate on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "oyster-loaves",
-      "dish": "Oyster loaves",
-      "decade": 1760,
-      "year": 1764,
-      "yearLabel": "1764",
-      "source": "Elizabeth Moxon, English Housewifry (1764)",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/10072",
-      "textUrl": "https://www.gutenberg.org/cache/epub/10072/pg10072.txt",
-      "imprint": "1764.",
-      "photo": "photos/round-46.jpg",
-      "quote": "Take half a dozen French loaves, rasp them and make a hole at the top,\ntake out all the crumbs and fry them in butter till they be crisp; when\nyour oysters are stewed, put them into your loaves, cover them up\nbefore the fire to keep hot whilst you want them; so serve them up.",
-      "why": "Small French rolls rasped and hollowed, the crumbs fried crisp in butter, the cases filled with stewed oysters and kept hot before the fire: a side dish for a table that set several dishes at once.",
-      "learn": "Oyster loaves were rolls used as edible cases for stewed oysters; the same hollowed roll took cockles or mushrooms, so the bread served as a vessel as much as a food.",
-      "tooEarly": "The rolls are kept hot before an open fire and the crumbs are fried in butter, because the kitchen has no oven to reheat them and no plate warmer.",
-      "tooLate": "Everything is done on a fire with a frying pan: the oysters are stewed and poured into the bread, which is a case and not a slice, and no range or oven is involved.",
-      "visionNote": "CLEAN: two small filled bread rolls on a plain white plate on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop.",
-      "proposedAt": "2026-12-07T02:16:43.877Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 108695 of 344705 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1764 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: two small filled bread rolls on a plain white plate on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "chowder",
-      "dish": "Chowder",
-      "decade": 1840,
-      "year": 1840,
-      "yearLabel": "1840",
-      "source": "Eliza Leslie, Directions for Cookery (tenth edition, 1840)",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/9624",
-      "textUrl": "https://www.gutenberg.org/cache/epub/9624/pg9624.txt",
-      "imprint": "1840.",
-      "photo": "photos/round-47.jpg",
-      "quote": "Take a pound or more of salt pork, and having half boiled it, cut\nit into slips, and with some of them cover the bottom of a pot.\nThen strew on some sliced onion. Have ready a large fresh cod, or\nan equal quantity of haddock, tutaug, or any other firm fish. Cut\nthe fish into large pieces, and lay part of it on the pork and\nonions. Season it with pepper. Then cover it with a layer of\nbiscuit, or crackers that have been previously soaked in milk or\nwater. You may add also a layer of sliced potatoes.",
-      "why": "Salt pork half boiled and cut into slips, layered in a pot with onion, pieces of fresh cod or haddock, soaked crackers and sliced potato, simmered over coals and finished with butter and parsley.",
-      "learn": "Chowder is a layered pot of salt pork, fish, onion, cracker and potato, thickened at the end with butter rolled in flour; it grew up in the fishing towns of the American coast.",
-      "tooEarly": "The fish is a whole fresh cod cut up on the spot, the pork is salted at home and the crackers are soaked by hand; no canned milk, no bottled sauce and no tin of fish.",
-      "tooLate": "The pot is set on coals and the gravy is thickened with butter and flour at the end; nothing comes from a tin, and the crackers are plain ship's biscuit soaked in water.",
-      "visionNote": "CLEAN: a bowl of pale fish stew with potato and cracker pieces on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop.",
-      "proposedAt": "2026-12-07T02:16:43.877Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 71299 of 736854 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1840 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a bowl of pale fish stew with potato and cracker pieces on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "cocoanut-cream",
-      "dish": "Cocoanut cream",
-      "decade": 1880,
-      "year": 1889,
-      "yearLabel": "1889",
-      "source": "Catherine Owen, Choice Cookery (1889)",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/26311",
-      "textUrl": "https://www.gutenberg.org/cache/epub/26311/pg26311.txt",
-      "imprint": "1889",
-      "photo": "photos/round-48.jpg",
-      "quote": "Grate a fresh, sweet cocoanut (having first peeled,\nwashed, and wiped it _dry_); mix with it an ounce of sugar; melt in as\nlittle water as possible three quarters of an ounce of gelatine; whip\nthe whites of three eggs, mix them with half a pint of milk, and stir\nover the fire until the custard thickens; sweeten with four\ntablespoonfuls of sugar. Stir the gelatine and a full half-pint of\ngrated cocoanut with the cocoanut milk into the custard. Whip half a\npint of thick cream solid, and stir it very carefully into the custard;\nwhen the latter is quite cold, but before it sets, flavor with a little\nvanilla or lemon extract. Mould and set on ice.",
-      "why": "Grated coconut, gelatine melted in water, a custard of egg yolks and milk and half a pint of cream whipped solid, poured into a mould and set on ice: a moulded cream that needs a tin mould and a supply of ice.",
-      "learn": "Moulded creams set with gelatine instead of eggs alone; the gelatine, the grated coconut and the ice to set it were all shop goods by the time this book was printed.",
-      "tooEarly": "The cream is set with sheet gelatine and turned out of a tin mould, and the coconut comes already grated and sweetened; none of these was a kitchen staple before the sugar and tin trades grew.",
-      "tooLate": "The sweet sets in a mould on ice and is turned out whole; there is no freezer, no electric whisk and no carton of cream, and the custard is stirred over an open fire.",
-      "visionNote": "CLEAN: a white moulded cream with one slice cut away on a plain white plate on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop.",
-      "proposedAt": "2026-12-07T02:16:43.877Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 216838 of 320872 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1889 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a white moulded cream with one slice cut away on a plain white plate on a bare stone ledge, with no lettering or text, no people, no appliance, no packaged product and no period prop."
-        }
-      ]
-    },
-    {
       "id": "water-pancakes",
       "dish": "Water pancakes",
       "decade": 1620,
@@ -688,6 +228,236 @@
           "name": "photo-clean",
           "ok": true,
           "detail": "CLEAN: halved eggs with crossed anchovy fillets on fried bread rounds on a plain white plate on a plain wooden surface, no visible lettering or text, no people, no modern appliance or packaged product, no period prop."
+        }
+      ]
+    },
+    {
+      "id": "devonshire-white-pot",
+      "dish": "Devonshire white-pot",
+      "decade": 1670,
+      "year": 1672,
+      "yearLabel": "1672",
+      "source": "Hannah Woolley, The Queen-like Closet or Rich Cabinet (1672)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/14377",
+      "textUrl": "https://www.gutenberg.org/cache/epub/14377/pg14377.txt",
+      "imprint": "Printed for _Richard Lowndes_ at the _White Lion_ in _Duck-Lane_, near _West-Smithfield_, 1672.",
+      "photo": "photos/round-54.jpg",
+      "quote": "Take two quarts of new Milk, a peny white Loaf sliced very thin, then\nmake the Milk scalding hot, then put to it the Bread, and break it, and\nstrain it through a Cullender, then put in four Eggs, a little Spice,\nSugar, Raisins, and Currans, and a little Salt, and so bake it, but not\ntoo much, for then it will whey.",
+      "why": "Milk, bread, eggs, spice, sugar, raisins and currants baked together in a dish: a West Country white-pot, the soft baked pudding that filled the second course before chemical raising agents or temperature-controlled ovens existed.",
+      "learn": "A white-pot is a baked pudding of bread, milk and eggs, named for the pale colour the bread gives it; the dish survived in Devon long after the name faded elsewhere.",
+      "tooEarly": "The pudding is set with eggs and baked in a dish, not raised with yeast or a chemical powder, and it is sweetened with sugar and dried fruit rather than honey.",
+      "tooLate": "Nothing here is baked in a tin or timed by a thermometer; the cook pours a soft batter into a dish and takes it out when it is set, the way a spoon pudding is made.",
+      "visionNote": "CLEAN: a baked milk-and-bread pudding with raisins in a plain white ceramic dish on a neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
+      "proposedAt": "2026-12-10T03:12:40.503Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 34831 of 360188 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1672 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a baked milk-and-bread pudding with raisins in a plain white ceramic dish on a neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "herring-pie",
+      "dish": "Herring pie",
+      "decade": 1760,
+      "year": 1764,
+      "yearLabel": "1764",
+      "source": "Elizabeth Moxon, English Housewifry (1764)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10072",
+      "textUrl": "https://www.gutenberg.org/cache/epub/10072/pg10072.txt",
+      "imprint": "1764.",
+      "photo": "photos/round-55.jpg",
+      "quote": "Take five or six salt herrings, wash them very well, lay them in a\npretty quantity of water all night to take out the saltness, season\nthem with a little black pepper, three or four middling onions pill'd\nand shred very fine lay one part of them at the bottom of the pie, and\nthe other at the top; to five or six herrings put in half a pound of\nbutter, then lay in your herrings whole, only take off the heads; make\nthem into a standing pie with a thin crust.",
+      "why": "Salt herrings are soaked overnight, stripped of their heads, layered with shredded onion and half a pound of butter, and sealed in a hand-raised standing crust: a fish-day pie built from salted winter fish and a larder without refrigeration.",
+      "learn": "A standing pie is raised by hand from a stiff crust and sealed with butter, so salted fish keeps inside it; the herrings are soaked overnight first to draw the salt out.",
+      "tooEarly": "The fish is salt herring, not fresh, and the crust is raised by hand around the filling; the onions are the only vegetable named.",
+      "tooLate": "The pie is seasoned with black pepper alone and baked without a tin; no potato, tomato or packaged seasoning appears in it.",
+      "visionNote": "CLEAN: a savoury pie with a golden crust on a plain white plate on a neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
+      "proposedAt": "2026-12-10T03:12:40.503Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 78810 of 344705 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1764 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a savoury pie with a golden crust on a plain white plate on a neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "johny-cake",
+      "dish": "Johny cake",
+      "decade": 1790,
+      "year": 1796,
+      "yearLabel": "1796",
+      "source": "Amelia Simmons, American Cookery (1796)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/12815",
+      "textUrl": "https://www.gutenberg.org/cache/epub/12815/pg12815.txt",
+      "imprint": "PRINTED BY HUDSON & GOODWIN, FOR THE AUTHOR. 1796",
+      "photo": "photos/round-56.jpg",
+      "quote": "Scald 1 pint of milk and put to 3 pints of Indian meal, and half pint\nof flower--bake before the fire. Or scald with milk two thirds of the\nIndian meal, or wet two thirds with boiling water, add salt, molasses\nand shortening, work up with cold water pretty stiff, and bake as\nabove.",
+      "why": "The batter is Indian meal scalded with milk or boiling water and baked before the fire: corn, a New World grain, handled in the American way, with molasses and shortening but no wheat flour and no chemical leaven.",
+      "learn": "Indian meal is cornmeal; a johnny cake, also called a hoe cake, was baked on a board or hoe blade before the fire, and molasses was its usual sweetening.",
+      "tooEarly": "The cake is made from Indian meal and baked before an open fire, with no wheat flour and no chemical raising agent in the batter.",
+      "tooLate": "The recipe is a fire-side corn cake, not a tin loaf: no oven heat is given, and the only sweetening is molasses.",
+      "visionNote": "CLEAN: a stack of golden cornmeal griddle cakes on a plain white plate on a neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
+      "proposedAt": "2026-12-10T03:12:40.503Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 54351 of 99167 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1796 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a stack of golden cornmeal griddle cakes on a plain white plate on a neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "fried-egg-plant",
+      "dish": "Fried egg plant",
+      "decade": 1840,
+      "year": 1840,
+      "yearLabel": "1840",
+      "source": "Eliza Leslie, Directions for Cookery (1840)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/9624",
+      "textUrl": "https://www.gutenberg.org/cache/epub/9624/pg9624.txt",
+      "imprint": "1840.",
+      "photo": "photos/round-57.jpg",
+      "quote": "Do not pare your egg plants if they are to be fried, but slice\nthem about half an inch thick, and lay them an hour or two in salt\nand water to remove their strong taste, which to most persons is\nvery unpleasant. Then take them out, wipe them, and season them,\nwith pepper only. Beat some yolk of egg; and in another dish grate\na sufficiency of bread-crumbs. Have ready in a frying-pan some\nlard and batter mixed, and make it boil. Then dip each slice of\negg plant first in the egg, and then in the crumbs, till both\nsides are well covered; and fry them brown, taking care to have\nthem done all through, as the least rawness renders them very\nunpalatable.",
+      "why": "Slices of aubergine are salted to draw out bitterness, dipped in egg and bread-crumbs, and fried in lard: a vegetable still treated as a slightly suspect garden fruit, cooked in the American kitchen of the early republic.",
+      "learn": "The aubergine's English name comes from the egg-shaped white fruit; nineteenth-century cooks salted the slices first because the vegetable was thought bitter.",
+      "tooEarly": "The slices are coated in egg and grated bread-crumbs and fried in lard in an open pan, a treatment for a soft garden fruit rather than a root.",
+      "tooLate": "The seasoning is pepper only and the crumbs are grated at home; no packaged crumbs and no gas or electric range is named.",
+      "visionNote": "CLEAN: golden breaded fried aubergine slices on a plain white plate on a neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
+      "proposedAt": "2026-12-10T03:12:40.503Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 272240 of 736854 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1840 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: golden breaded fried aubergine slices on a plain white plate on a neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "parker-house-rolls",
+      "dish": "Parker House rolls",
+      "decade": 1910,
+      "year": 1910,
+      "yearLabel": "1910",
+      "source": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1910)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/65061",
+      "textUrl": "https://www.gutenberg.org/cache/epub/65061/pg65061.txt",
+      "imprint": "BOSTON LITTLE, BROWN, AND COMPANY 1910",
+      "photo": "photos/round-58.jpg",
+      "quote": "Add butter, sugar, and salt to milk; when lukewarm, add dissolved yeast\ncake and three cups of flour. Beat thoroughly, cover, and let rise until\nlight; cut down, and add enough flour to knead (it will take about two\nand one-half cups). Let rise again, toss on slightly floured board,\nknead, pat, and roll out to one-third inch thickness. Shape with\nbiscuit-cutter, first dipped in flour. Dip the handle of a case knife in\nflour, and with it make a crease through the middle of each piece; brush\nover one-half of each piece with melted butter, fold, and press edges\ntogether. Place in greased pan, one inch apart, cover, let rise, and\nbake in hot oven twelve to fifteen minutes. As rolls rise they will part\nslightly, and if hastened in rising are apt to lose their shape.",
+      "why": "A soft yeast dough enriched with butter, sugar and milk is rolled, creased with a knife handle, brushed with butter and folded before baking: a hotel bread from Boston that spread through cooking schools and their measured recipes.",
+      "learn": "Parker House rolls take their name from Boston's Parker House hotel, where the folded, buttered shape was popularised; the crease lets the roll open at table.",
+      "tooEarly": "The dough is raised with a compressed yeast cake and worked by measured cups and teaspoons, the equipment of a teaching kitchen.",
+      "tooLate": "The roll is baked in a hot oven for twelve to fifteen minutes and shaped with a biscuit-cutter, not by hand into a round loaf.",
+      "visionNote": "CLEAN: a pile of soft white bread rolls on a plain white plate on a neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
+      "proposedAt": "2026-12-10T03:12:40.503Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 109559 of 1100528 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1910 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a pile of soft white bread rolls on a plain white plate on a neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
         }
       ]
     }
@@ -1187,6 +957,126 @@
     }
   ],
   "rejected": [
+    {
+      "id": "lobster-pie",
+      "dish": "Lobster pie",
+      "decade": 1710,
+      "year": 1714,
+      "source": "Mary Kettilby, A Collection of above Three Hundred Receipts in Cookery, Physick and Surgery (1714)",
+      "sourceUrl": "https://archive.org/details/bim_eighteenth-century_a-collection-of-above-th_1714",
+      "photo": "photos/round-39.jpg",
+      "quote": "with ſome Oyſters -ſhred, mix it up \nwith a little Onion fine ſhred, a little \nParſly fine ſhred, and a little grated \nBread, and ſeaſon it as the reſt; then \ntake the Yolks'of raw Eggs, to roll it \nup in Balls; lay all into the Pye, with \nButter at bottom and top of the Fiſh;",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-10T03:04:00.378Z"
+    },
+    {
+      "id": "chicken-curry",
+      "dish": "Chicken curry",
+      "decade": 1800,
+      "year": 1807,
+      "source": "Maria Eliza Rundell, A New System of Domestic Cookery (Philadelphia edition, 1807)",
+      "sourceUrl": "https://archive.org/details/newsystemofdomes1807rund",
+      "photo": "photos/round-40.jpg",
+      "quote": "Cut  up  a  chicken  or  young  rabbit ;  if  the  former, \ntake  off  the  skin,  and  rub  each  piece  in  a  large \nspoonful  of  flour,  mixed  with  half  an  ounce  of \ncurry  powder",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-10T03:04:00.378Z"
+    },
+    {
+      "id": "pepper-pot",
+      "dish": "Pepper pot",
+      "decade": 1840,
+      "year": 1840,
+      "source": "Eliza Leslie, Directions for Cookery, in its Various Branches (1840)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/9624",
+      "photo": "photos/round-41.jpg",
+      "quote": "Take four pounds of tripe, and four ox feet. Put them into a large\npot with as much water as will cover them, some whole pepper, and\na little salt. Hang them over the fire early in the morning. Let\nthem boil slowly, keeping the pot closely covered. When the tripe\nis quite tender, and the ox feet boiled to pieces, take them out,\nand skim the liquid and strain it. Then cut the tripe into small\npieces; put it back into the pot, and pour the soup or liquor over\nit. Have ready some sweet herbs chopped fine, some sliced onions,\nand some sliced potatoes. Make some small dumplings with flour and\nbatter. Season the vegetables well with pepper and salt, and put\nthem into the pot. Have ready a kettle of boiling water, and pour\non as much as will keep the ingredients covered while boiling, but\ntake care not to weaken the taste by putting too much water. Add a\nlarge piece of butter rolled in flour, and lastly put in the\ndumplings. Let it boil till all the things are thoroughly done,\nand then serve it up in the tureen.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-10T03:04:00.378Z"
+    },
+    {
+      "id": "terrapin-stew",
+      "dish": "Terrapin stew",
+      "decade": 1880,
+      "year": 1883,
+      "source": "Marion Harland, Common Sense in the Household: A Manual of Practical Housewifery (1883)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/48804",
+      "photo": "photos/round-42.jpg",
+      "quote": "Plunge the turtle into a pot of boiling water, and let him lie there\nfive minutes. You can then skin the underpart easily, and pull off the\nhorny parts of the feet. Lay him for ten minutes in _cold_ salt and\nwater; then put into more hot water—salted, but not too much. Boil\nuntil tender. The time will depend upon the size and age. Take him\nout, drain, and wipe dry; loosen the shell carefully, not to break\nthe flesh; cut open also with care, lest you touch the gall-bag with\nthe knife. Remove this with the entrails and sand-bag. Cut up all\nthe rest of the animal into small bits, season with pepper, salt, a\nchopped onion, sweet herbs, and a teaspoonful of some spiced sauce, or\na tablespoonful of catsup—walnut or mushroom. Save the juice that runs\nfrom the meat, and put all together into a saucepan with a closely\nfitting top. Stew gently fifteen minutes, stirring occasionally, and\nadd a great spoonful of butter, a tablespoonful of browned flour wet\nin cold water, a glass of brown Sherry, and lastly, the beaten yolk of\nan egg, mixed with a little of the hot liquor, that it may not curdle.\nBoil up once, and turn into a covered dish. Send around green pickles\nand delicate slices of dry toast with it.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-10T03:04:00.378Z"
+    },
+    {
+      "id": "peaches-melba",
+      "dish": "Peaches Melba",
+      "decade": 1900,
+      "year": 1907,
+      "source": "A. Escoffier, A Guide to Modern Cookery (first printed 1907; the revised impression of 1920 is the text quoted)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/71395",
+      "photo": "photos/round-43.jpg",
+      "quote": "Poach the peaches in vanilla-flavoured syrup. Dish them in a timbale\nupon a layer of vanilla ice-cream, and coat them with a raspberry purée.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-10T03:04:00.378Z"
+    },
+    {
+      "id": "black-puddings",
+      "dish": "Black puddings",
+      "decade": 1670,
+      "year": 1672,
+      "source": "Hannah Woolley, The Queen-like Closet (second edition, 1672)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/14377",
+      "photo": "photos/round-44.jpg",
+      "quote": "Take the Blood of a Hog, and strain it, and let it stand to settle,\nputting in a little Salt while it is warm, then pour off the water on\nthe top of the Blood, and put so much Oatmeal as you think fit, let it\nstand all night, then put in eight Eggs beaten very well, as much Cream\nas you think fit, one Nutmeg or more grated, some Pennyroyal and other\nHerbs shred small, good store of Beef Sewet shred very small, and a\nlittle more Salt, mix these very well together, and then have your Guts\nvery well scoured, and scraped with the back of a Knife, fill them but\nnot too full, then when you have tyed them fast, wash them in fair\nwater, and let your water boil when they go in; then boil them half an\nhour, then stir them with the handle of a Ladle and take them up and lay\nthem upon clean straw, and prick them with a Needle, and when they are a\nlittle cool put them into the boiling water again, and boil them till\nthey are enough.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-10T03:04:00.378Z"
+    },
+    {
+      "id": "candied-angelica",
+      "dish": "Candied angelica",
+      "decade": 1730,
+      "year": 1733,
+      "source": "Mary Eales, Mrs. Mary Eales's Receipts (1733)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/20735",
+      "photo": "photos/round-45.jpg",
+      "quote": "Take the Stalks of Angelica, and boil them tender; then put them to\ndrain, and scrape off all the thin Skin, and put them into scalding\nWater; keep them close cover'd, and over a slow Fire, not to boil,\n'till they are green; then draining them well, put them in a very\nthick Syrup of the Weight and half of Sugar: Let the Syrup be cold\nwhen you put them in, and warm it every Day 'till it is clear, when\nyou may lay them out to dry, sifting Sugar upon them. Lay out but as\nmuch as you use at a Time, and scald the rest.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-10T03:04:00.378Z"
+    },
+    {
+      "id": "oyster-loaves",
+      "dish": "Oyster loaves",
+      "decade": 1760,
+      "year": 1764,
+      "source": "Elizabeth Moxon, English Housewifry (1764)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10072",
+      "photo": "photos/round-46.jpg",
+      "quote": "Take half a dozen French loaves, rasp them and make a hole at the top,\ntake out all the crumbs and fry them in butter till they be crisp; when\nyour oysters are stewed, put them into your loaves, cover them up\nbefore the fire to keep hot whilst you want them; so serve them up.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-10T03:04:00.378Z"
+    },
+    {
+      "id": "chowder",
+      "dish": "Chowder",
+      "decade": 1840,
+      "year": 1840,
+      "source": "Eliza Leslie, Directions for Cookery (tenth edition, 1840)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/9624",
+      "photo": "photos/round-47.jpg",
+      "quote": "Take a pound or more of salt pork, and having half boiled it, cut\nit into slips, and with some of them cover the bottom of a pot.\nThen strew on some sliced onion. Have ready a large fresh cod, or\nan equal quantity of haddock, tutaug, or any other firm fish. Cut\nthe fish into large pieces, and lay part of it on the pork and\nonions. Season it with pepper. Then cover it with a layer of\nbiscuit, or crackers that have been previously soaked in milk or\nwater. You may add also a layer of sliced potatoes.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-10T03:04:00.378Z"
+    },
+    {
+      "id": "cocoanut-cream",
+      "dish": "Cocoanut cream",
+      "decade": 1880,
+      "year": 1889,
+      "source": "Catherine Owen, Choice Cookery (1889)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/26311",
+      "photo": "photos/round-48.jpg",
+      "quote": "Grate a fresh, sweet cocoanut (having first peeled,\nwashed, and wiped it _dry_); mix with it an ounce of sugar; melt in as\nlittle water as possible three quarters of an ounce of gelatine; whip\nthe whites of three eggs, mix them with half a pint of milk, and stir\nover the fire until the custard thickens; sweeten with four\ntablespoonfuls of sugar. Stir the gelatine and a full half-pint of\ngrated cocoanut with the cocoanut milk into the custard. Whip half a\npint of thick cream solid, and stir it very carefully into the custard;\nwhen the latter is quite cold, but before it sets, flavor with a little\nvanilla or lemon extract. Mould and set on ice.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-10T03:04:00.378Z"
+    },
     {
       "id": "dough-nuts",
       "dish": "Dough-nuts",
