@@ -2,236 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "water-pancakes",
-      "dish": "Water pancakes",
-      "decade": 1620,
-      "year": 1623,
-      "yearLabel": "1623",
-      "source": "Gervase Markham, Country Contentments, or The English Huswife (1623)",
-      "sourceUrl": "https://archive.org/details/bim_early-english-books-1475-1640_country-contentments-or_markham-gervase_1623",
-      "textUrl": "https://archive.org/download/bim_early-english-books-1475-1640_country-contentments-or_markham-gervase_1623/bim_early-english-books-1475-1640_country-contentments-or_markham-gervase_1623_djvu.txt",
-      "imprint": "4 | neers Fleet-ſtreere Conduir. 1623",
-      "photo": "photos/round-49.jpg",
-      "quote": "To makethe beft Pancake,take two orthree Egges, and ' \nbreake them intoa diſh, and beare them well : then adde \nvntothem a pretty quantitie of faire running water, and \nbeate all well together : then pur in Cloucs, Mace, Cina- \nmon,and a Nutmeg,and ſeaſon it with Salt : which done, \nmake it thick as you thinke good with fine Wheat flower; \nthen frie the cakes asthin as may be with ſweete Butrer,or \nſweere Scame,and make them browne, and ſo ſerve them \nvp with Sugar ſtrowee vpon them. There be ſome which \nmixe Pancakes with new Milke or Creame, but that makes - \nthem tough, cloying,and not ſo criſpe,pleaſant and fauoric \nas running water,",
-      "why": "Eggs, running water, wheat flour, cloves, mace, cinnamon and nutmeg, fried thin in sweet butter or beef suet and strewn with sugar: a batter with no milk and no raising agent, in a kitchen that spiced and sweetened its pancakes and judged the pan by eye.",
-      "learn": "Markham makes his pancake with running water rather than milk, because milk was said to make the cakes tough; the batter is spiced with cloves, mace, cinnamon and nutmeg, and the finished pancake is served under a strewing of sugar.",
-      "tooEarly": "The batter is only eggs, flour and water, spiced with cloves, mace and nutmeg, and it is fried in butter or beef suet in a pan held over an open fire, then served under sugar.",
-      "tooLate": "Nothing raises the batter but eggs, the fat is butter or beef suet and the spice is grated by hand; the cook is warned off milk and cream because they make the cakes tough and cloying.",
-      "visionNote": "CLEAN: a stack of thin golden pancakes on a plain white plate on a plain linen surface, no visible lettering or text, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-12-08T02:22:19.840Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 124164 of 384807 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1623 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a stack of thin golden pancakes on a plain white plate on a plain linen surface, no visible lettering or text, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "bisque-of-pigeons",
-      "dish": "Bisque of pigeons",
-      "decade": 1700,
-      "year": 1702,
-      "yearLabel": "1702",
-      "source": "François Massialot, The Court and Country Cook (English translation, 1702)",
-      "sourceUrl": "https://archive.org/details/bim_eighteenth-century_the-court-and-country-co_massialott-francois_1702",
-      "textUrl": "https://archive.org/download/bim_eighteenth-century_the-court-and-country-co_massialott-francois_1702/bim_eighteenth-century_the-court-and-country-co_massialott-francois_1702_djvu.txt",
-      "imprint": "in We Nminſter- hal, 1702,",
-      "photo": "photos/round-50.jpg",
-      "quote": "Take Pigeons newly kill'd ; ſcald, pick and parboil them, and \nlet them 85 ſtew id, in clear Broth, — ſeveral Bards or thin \nSlices of Bacon, an Onion ſtuck with Cloves , - and two Slices \nof Lemmon, all well ſcumm d. Set them on the Fire, only one \nHour before they are us d, according to their bigneſs, and when \nthey are dreſs d, lay them aſide for a while. In order to make \na proper Ragoo for them, tis requiſite to take ſome Veal-Sweer- \nbreads cut into two parts, Muſhrooms cut into ſmall pieces, \nTruffles in Slices, Artichoke- bottoms cut into four quarters, and \none whole, to be put into the middle of the Porage.",
-      "why": "Pigeons parboiled with bacon, lemon and an onion stuck with cloves, then laid in a ragout of veal sweetbreads, mushrooms, truffles, artichoke bottoms and cockscombs: the French court potage as an English translation printed it, with truffles and cockscombs as the costly markers.",
-      "learn": "In this kitchen a bisque is not a shellfish soup but a potage of pigeons or quails garnished with a ragout of sweetbreads, mushrooms, truffles and artichoke bottoms; the word came into English from the French court cook.",
-      "tooEarly": "The potage is built on cockscombs, veal sweetbreads, truffles and artichoke bottoms and bound with bread crumbs soaked in broth, a noble household's larder rather than a potato-thickened soup.",
-      "tooLate": "The ragout is fried in lard and thickened with bread crumbs and broth, and the pigeons stew with bacon and lemon over a wood fire; there is no cream sauce, no flour roux and no range to hold the heat steady.",
-      "visionNote": "CLEAN: a dark pigeon stew with artichoke hearts, mushrooms and truffle slices in a plain white bowl on a plain grey surface, no visible lettering or text, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-12-08T02:22:19.840Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 186613 of 903146 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1702 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a dark pigeon stew with artichoke hearts, mushrooms and truffle slices in a plain white bowl on a plain grey surface, no visible lettering or text, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "election-cake",
-      "dish": "Election cake",
-      "decade": 1830,
-      "year": 1833,
-      "yearLabel": "1833",
-      "source": "Lydia Maria Child, The American Frugal Housewife (twelfth edition, 1833)",
-      "sourceUrl": "https://archive.org/details/bwb_S0-DHV-435",
-      "textUrl": "https://archive.org/download/bwb_S0-DHV-435/bwb_S0-DHV-435_djvu.txt",
-      "imprint": "1833.",
-      "photo": "photos/round-51.jpg",
-      "quote": "Old-fashioned election cake is made of four pounds of \nflour ; three quarters of a pound of butter; four eggs ; \none pound of sugar; one pound of currants, or raisins if \nyou choose ; half a pint of good yeast; wet it with milk as \nsoft as it can be and be moulded on a board. Set to rise \nover night in winter ; in warm weather, three hours is usu- \nally enough for it to rise. A loaf, the size of common \nflour bread, should bake three quarters of an hour.",
-      "why": "Four pounds of flour with butter, eggs, sugar, currants and half a pint of yeast, set to rise overnight in winter and baked as one big loaf: a raised fruit cake for a crowd, with no pearlash or baking powder in it, although the same book uses pearlash for its cheap cakes.",
-      "learn": "Election cake was a large yeast-raised fruit cake baked for the crowds that came to town on election day in New England; it rises overnight and keeps for days, which is why it was made by the loaf and not by the plate.",
-      "tooEarly": "The cake is raised with a half pint of yeast and set to rise overnight, sweetened with currants and sugar; the butter and eggs are beaten by hand and the single loaf bakes three quarters of an hour in a brick oven.",
-      "tooLate": "The recipe weighs in pounds and measures in pints and trusts yeast to lift four pounds of flour, where a cheaper cake in the same book already calls for dissolved pearlash and a tea-cup of this and that.",
-      "visionNote": "CLEAN: a round currant cake with one cut slice on a plain white plate on a plain linen surface, no visible lettering or text, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-12-08T02:22:19.840Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 137484 of 275144 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1833 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a round currant cake with one cut slice on a plain white plate on a plain linen surface, no visible lettering or text, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "scalloped-oysters",
-      "dish": "Scalloped oysters",
-      "decade": 1870,
-      "year": 1877,
-      "yearLabel": "1877",
-      "source": "The Home Cook Book, compiled by ladies of Chicago (1877)",
-      "sourceUrl": "https://archive.org/details/cu31924001699234",
-      "textUrl": "https://archive.org/download/cu31924001699234/cu31924001699234_djvu.txt",
-      "imprint": "1877.",
-      "photo": "photos/round-52.jpg",
-      "quote": "Butter the dish, (common earthern pie-plates are the \nbest,) cover the bottom of the dish with very fine bread \ncrumbs ; add a layer of oysters ; season with pepper and \nsalt; alternate the crumbs and oysters until you have \nthree layers ; finish with crumbs ; cover the top with small \npieces of butter; finish around the edge with bread cut \ninto small oblong pieces dipped in butter; bake half an \nhour; unless shell oysters, wash them thoroughly and \nstrain.",
-      "why": "Oysters in three layers with fine bread crumbs, pepper, salt and bits of butter, baked half an hour in a buttered earthen pie-plate and finished with a border of bread: a cheap American supper dish from a charity cook book, in the years when oysters reached inland kitchens by the measure.",
-      "learn": "Scalloped oysters are baked in layers of crumbs and oysters in an earthenware plate, not in a scallop shell, and the recipe tells the cook to wash and strain oysters that arrive in the shell, because they came cheap and gritty.",
-      "tooEarly": "The dish is nothing but oysters, bread crumbs, pepper, salt and butter baked in a buttered earthen plate, with the shellfish bought by the measure and washed and strained at home before it goes in.",
-      "tooLate": "The seasoning is only pepper, salt and butter, the crumbs are rubbed by hand and the baking is timed at half an hour, with no cream sauce, no canned shellfish and no measured cup anywhere in it.",
-      "visionNote": "CLEAN: a baked oyster gratin under breadcrumbs in a plain white dish on a plain stone surface with a folded linen cloth behind, no visible lettering or text, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-12-08T02:22:19.840Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 113504 of 498846 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1877 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a baked oyster gratin under breadcrumbs in a plain white dish on a plain stone surface with a folded linen cloth behind, no visible lettering or text, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "anchovy-eggs",
-      "dish": "Anchovy eggs",
-      "decade": 1900,
-      "year": 1902,
-      "yearLabel": "1902",
-      "source": "Mary Ronald, Luncheons: A Cook's Picture Book (1902)",
-      "sourceUrl": "https://archive.org/details/luncheonscookspi00arnoiala",
-      "textUrl": "https://archive.org/download/luncheonscookspi00arnoiala/luncheonscookspi00arnoiala_djvu.txt",
-      "imprint": "1902",
-      "photo": "photos/round-53.jpg",
-      "quote": "Cut  hard-boiled  eggs  in  two  lengthwise,  using  a  thin- \nbladed,  sharp  knife.  Have  the  eggs  boiled  twenty-five  min- \nutes so  the  yolks  will  be  crumby. \n\nRemove  the  yolks,  mash  them,  and  mix  them  with  mayon- \nnaise and  the  trimmings  of  the  anchovies.  Just  before  serv- \ning, fill  the  white  halves  with  the  yolk  mixture,  covering  the \nwhole  top,  heaping  it  in  the  middle  and  leaving  a  rough \nsurface.  Trim  anchovies  to  the  right  length  and  lay  two \nof  them  crossed  over  the  top  of  each  egg.  Set  each  piece \non  a  round  of  bread  sauted  in  butter.  Slice  a  little  piece  off \nthe  bottom  of  the  egg  to  make  it  stand  firm.",
-      "why": "Hard-boiled eggs halved, the yolks mashed with mayonnaise and the trimmings of anchovies, the halves heaped full and two filleted anchovies crossed on top, each egg set on a round of bread sauteed in butter: a cold first course from a book of luncheon dishes photographed for the table.",
-      "learn": "Anchovy eggs are a cold luncheon course: the yolk is bound with mayonnaise, two anchovy fillets are crossed over the top, and each egg stands on a fried round of bread so it can be picked up.",
-      "tooEarly": "The eggs are served cold on individual plates with a mayonnaise, and the anchovies come preserved in oil in small bottles bought from a grocer, so the dish depends on a shop larder and not on a household salting its own fish.",
-      "tooLate": "Everything is made ahead and served cold, the sauce is a ready-made mayonnaise and the anchovies are a bought condiment, which belongs to a kitchen with a refrigerator and a grocer's stock rather than a fire and a pickle barrel.",
-      "visionNote": "CLEAN: halved eggs with crossed anchovy fillets on fried bread rounds on a plain white plate on a plain wooden surface, no visible lettering or text, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-12-08T02:22:19.840Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 62193 of 297178 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1902 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: halved eggs with crossed anchovy fillets on fried bread rounds on a plain white plate on a plain wooden surface, no visible lettering or text, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
       "id": "devonshire-white-pot",
       "dish": "Devonshire white-pot",
       "decade": 1670,
@@ -458,6 +228,236 @@
           "name": "photo-clean",
           "ok": true,
           "detail": "CLEAN: a pile of soft white bread rolls on a plain white plate on a neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "quaking-pudding",
+      "dish": "Quaking pudding",
+      "decade": 1670,
+      "year": 1672,
+      "yearLabel": "1672",
+      "source": "Hannah Woolley, The Queen-like Closet or Rich Cabinet (1672)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/14377",
+      "textUrl": "https://www.gutenberg.org/cache/epub/14377/pg14377.txt",
+      "imprint": "_West-Smithfield_, 1672.",
+      "photo": "photos/round-59.jpg",
+      "quote": "Take Grated Bread, a little Flower, Sugar, Salt, beaten Spice, and store\nof Eggs well beaten, mix these well, and beat them together, then dip a\nclean Cloth in hot water, and flower it over, and let one hold it at\nthe four corners till you put it in, so tie it up hard, and let your\nWater boil when you put it in, then boil it for one hour, and serve it\nin with Sack, Sugar and Butter.",
+      "why": "Bread, flour, eggs, spice and sack bound with sugar and boiled in a cloth: a soft pudding of the sort an English kitchen made before chemical raising agents or a temperature-controlled oven, with sack still doing the work of a sweet wine.",
+      "learn": "A quaking pudding is boiled in a floured cloth, not baked, and it is meant to tremble when it reaches the table; the name describes the texture the eggs and bread give it.",
+      "tooEarly": "The pudding is already sweetened with refined sugar by the spoonful and wetted with sack, a sweet Spanish wine, which a medieval English kitchen did not put into plain bread puddings.",
+      "tooLate": "Nothing is baked and no tin mould or hoop appears; the only raising is eggs, and the cook has no oven to time, only a pot of boiling water and a cloth.",
+      "visionNote": "CLEAN: a pale boiled pudding turned out on a plain white plate with a little butter sauce, on a neutral linen surface, with no lettering, no people, no modern appliance or packaged product and no period prop.",
+      "proposedAt": "2026-12-11T03:03:34.041Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 155293 of 360188 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1672 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a pale boiled pudding turned out on a plain white plate with a little butter sauce, on a neutral linen surface, with no lettering, no people, no modern appliance or packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "marlborough-pie",
+      "dish": "Marlborough pie",
+      "decade": 1830,
+      "year": 1836,
+      "yearLabel": "1836",
+      "source": "The New England Cook Book, or Young Housekeeper’s Guide (1836)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/36689",
+      "textUrl": "https://www.gutenberg.org/cache/epub/36689/pg36689.txt",
+      "imprint": "  1836.",
+      "photo": "photos/round-60.jpg",
+      "quote": "Pare tart mellow apples, quarter them, take out the seeds, and stew them\nin a little water till soft enough to rub through a sieve. To twelve\ntable spoonsful of it when strained, put twelve table spoonsful of\nsugar, the same quantity of wine, five eggs, six table spoonsful of\nmelted butter, half a pint of milk, the juice and grated peel of half a\nlemon, and half a nutmeg. Bake it in deep pie plates, without an upper\ncrust.",
+      "why": "Stewed apple under a set custard of eggs, butter, milk, wine and nutmeg, baked in a deep plate with no upper crust: a New England pie that spends the autumn apple crop and the wine and spice of a merchant household.",
+      "learn": "A Marlborough pie is an apple custard pie without a top crust: the apples are cooked to a purée first and the custard poured over them, so the filling sets like a baked custard.",
+      "tooEarly": "The filling leans on wine, lemon peel and grated nutmeg in quantity, and it goes into a deep pie plate with no upper crust, the shape of a kitchen with cheap imported spice and a steady supply of eggs.",
+      "tooLate": "No raising agent and no timed oven appear; the custard is set by eggs alone and the pie is judged by eye in a wood-fired oven.",
+      "visionNote": "CLEAN: an open apple custard pie in a plain white dish with one slice on a second plain plate and a metal server, on a neutral linen surface, with no lettering, no people, no modern appliance or packaged product and no period prop.",
+      "proposedAt": "2026-12-11T03:03:34.041Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 118151 of 214669 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1836 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: an open apple custard pie in a plain white dish with one slice on a second plain plate and a metal server, on a neutral linen surface, with no lettering, no people, no modern appliance or packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "charlotte-russe",
+      "dish": "Charlotte russe",
+      "decade": 1850,
+      "year": 1850,
+      "yearLabel": "1850",
+      "source": "Miss Leslie, Miss Leslie’s Lady’s New Receipt-Book (third edition, 1850)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/42154",
+      "textUrl": "https://www.gutenberg.org/cache/epub/42154/pg42154.txt",
+      "imprint": "  1850.",
+      "photo": "photos/round-61.jpg",
+      "quote": "A VERY FINE CHARLOTTE RUSSE.--Boil a vanilla bean and a few blades of\nmace in half a pint of rich milk till it is highly flavoured. Then take\nout the bean; wipe it; and put it away for another time, and remove the\nmace also. Mix the flavoured milk with a large half-pint of cream. Beat\nfour or five eggs till very light and thick; strain them, and add them\ngradually to the cream, (when it is entirely cold,) to make a rich\ncustard. Set this custard over the fire, (stirring it all the time,) and",
+      "why": "A cream set with isinglass and lined with sponge cake: a restaurant dessert that reached American tables through French-trained cooks, using Russia isinglass, vanilla and mace instead of the eggs-and-bread puddings of an older kitchen.",
+      "learn": "A charlotte russe is never baked: the cream is cooked on the fire, set with isinglass, and the dish is lined with sponge fingers or cake and chilled on ice.",
+      "tooEarly": "The dessert depends on isinglass from Russian sturgeon, on vanilla and mace, and on ice to set it, all of them shop goods of a city kitchen rather than a farm larder.",
+      "tooLate": "There is no gelatine powder, no refrigerator and no manufactured cream; the cook boils isinglass and sets the cream on blocks of ice.",
+      "visionNote": "CLEAN: a cream dessert lined with sponge fingers in a plain glass bowl with a spoon, on a neutral linen surface, with no lettering, no people, no modern appliance or packaged product and no period prop.",
+      "proposedAt": "2026-12-11T03:03:34.041Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 236236 of 903835 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1850 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a cream dessert lined with sponge fingers in a plain glass bowl with a spoon, on a neutral linen surface, with no lettering, no people, no modern appliance or packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "mulligatawny-soup",
+      "dish": "Mulligatawny soup",
+      "decade": 1860,
+      "year": 1861,
+      "yearLabel": "1861",
+      "source": "Mrs. Isabella Beeton, The Book of Household Management (1861)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10136",
+      "textUrl": "https://www.gutenberg.org/cache/epub/10136/pg10136.txt",
+      "imprint": "First Published in a Bound Edition 1861.",
+      "photo": "photos/round-62.jpg",
+      "quote": "174. INGREDIENTS.--2 tablespoonfuls of curry powder, 6 onions, 1 clove\nof garlic, 1 oz. of pounded almonds, a little lemon-pickle, or\nmango-juice, to taste; 1 fowl or rabbit, 4 slices of lean bacon; 2\nquarts of medium stock, or, if wanted very good, best stock.",
+      "why": "Curry powder, garlic, almonds, mango-juice and lemon-pickle in a fowl-and-bacon broth served with rice: an Anglo-Indian soup that could only be written once commercial curry powder and Indian condiments were sold in British shops.",
+      "learn": "Mulligatawny is a British-Indian soup, not an Indian one: the name comes from Tamil milagu-tannir, pepper-water, and the Victorian recipe thickens it with curry powder and serves the rice separately.",
+      "tooEarly": "The soup is built on spoonfuls of ready-mixed curry powder and on bottled mango-juice or lemon-pickle, trade goods that no household before the Indian trade reached the shops could put in a pot.",
+      "tooLate": "There is no tin, no concentrate and no stock cube: the cook fries onions, browns a fowl and pounds almonds, and stirs the seasoning in by hand at the end.",
+      "visionNote": "CLEAN: a bowl of yellow curried soup topped with white rice on a plain white bowl and saucer, on a neutral linen surface, with no lettering, no people, no modern appliance or packaged product and no period prop.",
+      "proposedAt": "2026-12-11T03:03:34.041Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 331336 of 2970100 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1861 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a bowl of yellow curried soup topped with white rice on a plain white bowl and saucer, on a neutral linen surface, with no lettering, no people, no modern appliance or packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "peanut-brittle",
+      "dish": "Peanut brittle",
+      "decade": 1900,
+      "year": 1906,
+      "yearLabel": "1906",
+      "source": "Marion Harland, Marion Harland’s Complete Cook Book (new edition, 1906)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/64459",
+      "textUrl": "https://www.gutenberg.org/cache/epub/64459/pg64459.txt",
+      "imprint": "Copyright 1906",
+      "photo": "photos/round-63.jpg",
+      "quote": "Boil together a cupful, each, of molasses and brown sugar, a\ntablespoonful of vinegar and two tablespoonfuls of butter. When a\nlittle dropped into cold water is brittle, add a cupful of blanched\npeanuts; remove at once from the fire, add a teaspoonful of\nbaking-soda, beat hard, and pour into buttered pans.",
+      "why": "Molasses and brown sugar boiled to the brittle stage with peanuts, then lifted with baking soda: an American confection that depends on cheap peanuts and on baking soda, both of them shop goods of the later nineteenth-century kitchen.",
+      "learn": "The baking soda is not there to raise the candy: it fizzes in the hot sugar, lightens the brittle and makes it easier to bite, which is why the mixture foams as it goes in.",
+      "tooEarly": "The candy is built on cheap roasted peanuts and on baking soda sold by the tin, and it is tested by dropping a thread into cold water, a sugar test of a kitchen with a reliable stove.",
+      "tooLate": "The recipe measures in cups and spoons and pours the candy into buttered pans to break, with no thermometer, no glucose and no factory wrapping.",
+      "visionNote": "CLEAN: broken shards of peanut brittle on a plain white plate on a neutral linen surface, with no lettering, no people, no modern appliance or packaged product and no period prop.",
+      "proposedAt": "2026-12-11T03:03:34.041Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 1027499 of 1365482 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1906 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: broken shards of peanut brittle on a plain white plate on a neutral linen surface, with no lettering, no people, no modern appliance or packaged product and no period prop."
         }
       ]
     }
@@ -957,6 +957,66 @@
     }
   ],
   "rejected": [
+    {
+      "id": "water-pancakes",
+      "dish": "Water pancakes",
+      "decade": 1620,
+      "year": 1623,
+      "source": "Gervase Markham, Country Contentments, or The English Huswife (1623)",
+      "sourceUrl": "https://archive.org/details/bim_early-english-books-1475-1640_country-contentments-or_markham-gervase_1623",
+      "photo": "photos/round-49.jpg",
+      "quote": "To makethe beft Pancake,take two orthree Egges, and ' \nbreake them intoa diſh, and beare them well : then adde \nvntothem a pretty quantitie of faire running water, and \nbeate all well together : then pur in Cloucs, Mace, Cina- \nmon,and a Nutmeg,and ſeaſon it with Salt : which done, \nmake it thick as you thinke good with fine Wheat flower; \nthen frie the cakes asthin as may be with ſweete Butrer,or \nſweere Scame,and make them browne, and ſo ſerve them \nvp with Sugar ſtrowee vpon them. There be ſome which \nmixe Pancakes with new Milke or Creame, but that makes - \nthem tough, cloying,and not ſo criſpe,pleaſant and fauoric \nas running water,",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-11T02:51:39.932Z"
+    },
+    {
+      "id": "bisque-of-pigeons",
+      "dish": "Bisque of pigeons",
+      "decade": 1700,
+      "year": 1702,
+      "source": "François Massialot, The Court and Country Cook (English translation, 1702)",
+      "sourceUrl": "https://archive.org/details/bim_eighteenth-century_the-court-and-country-co_massialott-francois_1702",
+      "photo": "photos/round-50.jpg",
+      "quote": "Take Pigeons newly kill'd ; ſcald, pick and parboil them, and \nlet them 85 ſtew id, in clear Broth, — ſeveral Bards or thin \nSlices of Bacon, an Onion ſtuck with Cloves , - and two Slices \nof Lemmon, all well ſcumm d. Set them on the Fire, only one \nHour before they are us d, according to their bigneſs, and when \nthey are dreſs d, lay them aſide for a while. In order to make \na proper Ragoo for them, tis requiſite to take ſome Veal-Sweer- \nbreads cut into two parts, Muſhrooms cut into ſmall pieces, \nTruffles in Slices, Artichoke- bottoms cut into four quarters, and \none whole, to be put into the middle of the Porage.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-11T02:51:39.932Z"
+    },
+    {
+      "id": "election-cake",
+      "dish": "Election cake",
+      "decade": 1830,
+      "year": 1833,
+      "source": "Lydia Maria Child, The American Frugal Housewife (twelfth edition, 1833)",
+      "sourceUrl": "https://archive.org/details/bwb_S0-DHV-435",
+      "photo": "photos/round-51.jpg",
+      "quote": "Old-fashioned election cake is made of four pounds of \nflour ; three quarters of a pound of butter; four eggs ; \none pound of sugar; one pound of currants, or raisins if \nyou choose ; half a pint of good yeast; wet it with milk as \nsoft as it can be and be moulded on a board. Set to rise \nover night in winter ; in warm weather, three hours is usu- \nally enough for it to rise. A loaf, the size of common \nflour bread, should bake three quarters of an hour.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-11T02:51:39.932Z"
+    },
+    {
+      "id": "scalloped-oysters",
+      "dish": "Scalloped oysters",
+      "decade": 1870,
+      "year": 1877,
+      "source": "The Home Cook Book, compiled by ladies of Chicago (1877)",
+      "sourceUrl": "https://archive.org/details/cu31924001699234",
+      "photo": "photos/round-52.jpg",
+      "quote": "Butter the dish, (common earthern pie-plates are the \nbest,) cover the bottom of the dish with very fine bread \ncrumbs ; add a layer of oysters ; season with pepper and \nsalt; alternate the crumbs and oysters until you have \nthree layers ; finish with crumbs ; cover the top with small \npieces of butter; finish around the edge with bread cut \ninto small oblong pieces dipped in butter; bake half an \nhour; unless shell oysters, wash them thoroughly and \nstrain.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-11T02:51:39.932Z"
+    },
+    {
+      "id": "anchovy-eggs",
+      "dish": "Anchovy eggs",
+      "decade": 1900,
+      "year": 1902,
+      "source": "Mary Ronald, Luncheons: A Cook's Picture Book (1902)",
+      "sourceUrl": "https://archive.org/details/luncheonscookspi00arnoiala",
+      "photo": "photos/round-53.jpg",
+      "quote": "Cut  hard-boiled  eggs  in  two  lengthwise,  using  a  thin- \nbladed,  sharp  knife.  Have  the  eggs  boiled  twenty-five  min- \nutes so  the  yolks  will  be  crumby. \n\nRemove  the  yolks,  mash  them,  and  mix  them  with  mayon- \nnaise and  the  trimmings  of  the  anchovies.  Just  before  serv- \ning, fill  the  white  halves  with  the  yolk  mixture,  covering  the \nwhole  top,  heaping  it  in  the  middle  and  leaving  a  rough \nsurface.  Trim  anchovies  to  the  right  length  and  lay  two \nof  them  crossed  over  the  top  of  each  egg.  Set  each  piece \non  a  round  of  bread  sauted  in  butter.  Slice  a  little  piece  off \nthe  bottom  of  the  egg  to  make  it  stand  firm.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-11T02:51:39.932Z"
+    },
     {
       "id": "lobster-pie",
       "dish": "Lobster pie",
