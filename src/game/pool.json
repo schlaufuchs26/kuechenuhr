@@ -230,6 +230,236 @@
           "detail": "CLEAN: a portion of golden saffron risotto with grated cheese on a plain white plate, one modern fork beside it on a plain neutral surface; no lettering, no people, no appliance, no period prop."
         }
       ]
+    },
+    {
+      "id": "quince-pye",
+      "dish": "Quince pye",
+      "decade": 1680,
+      "year": 1685,
+      "yearLabel": "1685",
+      "source": "Robert May, The Accomplisht Cook, fifth edition (1685)",
+      "sourceUrl": "https://archive.org/details/theaccomplishtco22790gut",
+      "textUrl": "https://archive.org/download/theaccomplishtco22790gut/22790-8.txt",
+      "photo": "photos/round-69.jpg",
+      "quote": "Take fair Quinces, core and pare them very thin, and put them in a\nPye, then put it in two races of ginger slic't, as much cinamon\nbroken into bits, and some eight or ten whole cloves, lay them in\nthe bottom of the Pye, and lay on the Quinces close packed, with as\nmuch fine refined sugar as the Quinces weigh, close it up and bake\nit, and being well soaked the space of four or five hours, ice it.",
+      "imprint": "in St. _Pauls Church-Yard_, 1685.",
+      "why": "Quinces, cinnamon, ginger, cloves and rose-water, with refined sugar weighed pound for pound against the fruit: a sweet pie from a professional cook's kitchen before cheap Caribbean sugar flooded the market.",
+      "learn": "Quinces were the autumn fruit of the English sweet kitchen long before cheap sugar; 'ice it' meant glazing the baked pie with a sugar wash.",
+      "tooEarly": "Refined loaf sugar, rose-water and a printed receipt by a professional cook place this in a kitchen of shops and sugar-bakers, not in a medieval household.",
+      "tooLate": "The pie is spiced with cinnamon, ginger and cloves and sweetened only with sugar weighed against the fruit; no chemical leavening, no oven dial, and the fruit is the old quince, not the cheap orchard apple of later puddings.",
+      "visionNote": "CLEAN: only a golden double-crust fruit pie, one slice cut, on a plain white plate with a plain table knife beside it, on a plain neutral surface; no lettering, no people, no appliance, no period prop.",
+      "proposedAt": "2026-12-15T02:55:54.055Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 411411 of 795945 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1685 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only a golden double-crust fruit pie, one slice cut, on a plain white plate with a plain table knife beside it, on a plain neutral surface; no lettering, no people, no appliance, no period prop."
+        }
+      ]
+    },
+    {
+      "id": "cherry-paste",
+      "dish": "Cherry paste",
+      "decade": 1700,
+      "year": 1702,
+      "yearLabel": "1702",
+      "source": "Francois Massialot, The Court and Country Cook, translated by J. K. (1702)",
+      "sourceUrl": "https://archive.org/details/bim_eighteenth-century_the-court-and-country-co_massialott-francois_1702",
+      "textUrl": "https://archive.org/download/bim_eighteenth-century_the-court-and-country-co_massialott-francois_1702/bim_eighteenth-century_the-court-and-country-co_massialott-francois_1702_djvu.txt",
+      "photo": "photos/round-70.jpg",
+      "quote": "After having ſton d your Cherries, ler them boil in a Pan, till\nyou perceive, that they have caſt their Juice: Then ſer them in\norder in a Sieve, and let them be well drain'd : Afrerwards, you\nmuſt pound them in a Mortar, and ſer them on the Fire again,\nro be thoroughly dried",
+      "imprint": "in We Nminſter- hal, 1702,",
+      "why": "Cherries boiled, sieved, pounded and dried, then set with sugar boiled to the crack and finished in a stove: a French court confectioner's fruit paste, translated for English kitchens.",
+      "learn": "Before jam jars, fruit was preserved as a stiff paste (paste) dried in loaves or cakes; boiling sugar to the 'crack' was the confectioner's test.",
+      "tooEarly": "Sugar boiled to the crack, a mortar, a sieve and a drying stove belong to the professional confectioner's trade, not to a kitchen sweetened only with honey.",
+      "tooLate": "The sweetmeat is still a dried fruit paste set with sugar alone; there is no pectin bottle, no thermometer and no factory jam, and the fruit is pounded by hand in a mortar.",
+      "visionNote": "CLEAN: only small dark-red fruit-paste squares on a plain white plate on a plain neutral linen surface; no lettering, no people, no appliance, no packaging, no period prop.",
+      "proposedAt": "2026-12-15T02:55:54.055Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 662036 of 903146 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1702 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only small dark-red fruit-paste squares on a plain white plate on a plain neutral linen surface; no lettering, no people, no appliance, no packaging, no period prop."
+        }
+      ]
+    },
+    {
+      "id": "orange-marmalade",
+      "dish": "Orange marmalade",
+      "decade": 1800,
+      "year": 1809,
+      "yearLabel": "1809",
+      "source": "Maria Rundell, A New System of Domestic Cookery, new edition (1809)",
+      "sourceUrl": "https://archive.org/details/b21530749",
+      "textUrl": "https://archive.org/download/b21530749/b21530749_djvu.txt",
+      "photo": "photos/round-71.jpg",
+      "quote": "Hasp  the  oranges,  cut  out  the  pulp,  then  boil  the  rinds\nvery  tender,  and  beat  fine  in  a marble  mortar.  Boil\nthree  pounds  of  loaf-sugar  in  a pint  of  water,  skim  it,  and\nadd  a pound  of  the  rind ;  boil  fast  till  the  syrup  is  very\nthick,  but  stir  it  carefully;  then  put  a pint  of  the  pulp\nand  juice,  the  seeds  having  been  removed,  and  a pint  of\napple-liquor ;  boil  all  gently  until  well  jellied,  which  it\nwill  be  in  about  half  an  hour.  Put  it  into  small  pots.",
+      "imprint": "AND  WOGAN  AND  CUMMING,  DUBLIN.  Sold  alio  by  every  Other  Bookseller  and  Newsman  in  Town  and  Country, 1809.",
+      "why": "Seville oranges boiled, the rind beaten in a mortar and set with three pounds of loaf sugar to the pound of peel and a pint of apple-liquor: a preserve from a best-selling domestic manual, still boiled down into small pots.",
+      "learn": "Marmalade began as a stiff quince or citrus paste; the orange-and-peel breakfast preserve spread through British households in the early nineteenth century.",
+      "tooEarly": "Three pounds of loaf sugar to a pound of peel and a pint of apple-liquor is a luxury preserve measured in sugar-loaves, not the cheap seeded jam of a later industrial kitchen.",
+      "tooLate": "The marmalade is boiled by hand in small pots and jellied without added pectin or a thermometer; the oranges are bitter Seville fruit, not a branded tin.",
+      "visionNote": "CLEAN: only a plain white bowl of orange marmalade with peel and a plain metal spoon on a plain neutral surface; no lettering, no labels, no people, no appliance, no packaging.",
+      "proposedAt": "2026-12-15T02:55:54.055Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 474798 of 726608 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1809 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only a plain white bowl of orange marmalade with peel and a plain metal spoon on a plain neutral surface; no lettering, no labels, no people, no appliance, no packaging."
+        }
+      ]
+    },
+    {
+      "id": "whortleberry-pudding",
+      "dish": "Whortleberry pudding",
+      "decade": 1830,
+      "year": 1832,
+      "yearLabel": "1832",
+      "source": "Lydia Maria Child, The Frugal Housewife, London edition (1832)",
+      "sourceUrl": "https://archive.org/details/b21530725",
+      "textUrl": "https://archive.org/download/b21530725/b21530725_djvu.txt",
+      "photo": "photos/round-72.jpg",
+      "quote": "Whortleberries  are  good  in  flour  puddings.\nMake  your  pudding  just  like  batter  puddings;\nbut  considerably  thicker,  or  the  berries  will  sink.\nTwo  hours  is  plenty  long  enough  to  boil.  No\npudding  should  be  put  in  till  the  water  boils.\nLeave  room  to  swell.",
+      "imprint": "1832.",
+      "why": "A batter pudding with a quart of whortleberries (blueberries) stirred in and boiled in a bag for two hours: plain household economy, written for families who could not afford rich cakes.",
+      "learn": "Whortleberry is an old name for the blueberry or bilberry; boiling a berry pudding in a cloth bag was the ordinary way to make a cheap fruit dessert.",
+      "tooEarly": "A cheap batter pudding boiled in a bag and sweetened with berries needs no sugar-loaf and no oven; it belongs to a plain household economy, not to a court or a confectioner's kitchen.",
+      "tooLate": "The pudding is still boiled in a cloth bag rather than baked, and the berries are foraged whortleberries, not tinned or frozen fruit.",
+      "visionNote": "CLEAN: only a dark berry pudding turned out onto a plain white plate on a plain neutral surface; no lettering, no people, no appliance, no packaging, no period prop.",
+      "proposedAt": "2026-12-15T02:55:54.055Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 111461 of 238789 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1832 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only a dark berry pudding turned out onto a plain white plate on a plain neutral surface; no lettering, no people, no appliance, no packaging, no period prop."
+        }
+      ]
+    },
+    {
+      "id": "cheese-croquettes",
+      "dish": "Cheese croquettes",
+      "decade": 1900,
+      "year": 1903,
+      "yearLabel": "1903",
+      "source": "365 Dinner Dishes, selected from Table Talk and Good Housekeeping (1903)",
+      "sourceUrl": "https://archive.org/details/365dinnerdishesd00unse",
+      "textUrl": "https://archive.org/download/365dinnerdishesd00unse/365dinnerdishesd00unse_djvu.txt",
+      "photo": "photos/round-73.jpg",
+      "quote": "One  pound  of  grated  cheese,  four  eggs,\npinch  of  cayenne,  salt.  Beat  the  whites  of\nthe  eggs  to  a  stiff  froth;  stir  it  into  the\ncheese  with  salt  and  cayenne;  mold  into\nballs  the  size  of  a  walnut,  dip  into  beaten\nyolk  of  egg  and  then  roll  in  finely  browned\nbread-crumbs.  Fry  quickly  in  a  deep  kettle\nof  boiling  lard.  Serve  warm  on  a  platter\ngarnished  with  lettuce.",
+      "imprint": "Copyright,  1903,  by",
+      "why": "Grated cheese bound with egg, crumbed and fried in deep lard, served on lettuce: a magazine-tested dinner dish of the American domestic-science era, when croquettes and measured recipes filled the women's pages.",
+      "learn": "Croquettes, deep-frying and magazine recipe columns mark the modern American kitchen around 1900; the dish is a savoury made from cheese and egg, not from leftover meat.",
+      "tooEarly": "Deep-frying in lard, breadcrumb coatings and a recipe credited to a women's magazine belong to the industrial American kitchen, not to an age of open hearths and pounds of spice.",
+      "tooLate": "The croquettes are shaped and crumbed by hand and fried in a kettle of lard; there is no freezer, no boxed mix and no electric fryer.",
+      "visionNote": "CLEAN: only golden fried croquettes with a few lettuce leaves on a plain white plate on a plain neutral surface; no lettering, no people, no appliance, no packaging, no period prop.",
+      "proposedAt": "2026-12-15T02:55:54.055Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 91407 of 164180 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1903 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only golden fried croquettes with a few lettuce leaves on a plain white plate on a plain neutral surface; no lettering, no people, no appliance, no packaging, no period prop."
+        }
+      ]
     }
   ],
   "accepted": [
