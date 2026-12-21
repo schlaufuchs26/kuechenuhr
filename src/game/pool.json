@@ -2,236 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "lemon-sallet",
-      "dish": "Lemon sallet",
-      "decade": 1650,
-      "year": 1653,
-      "yearLabel": "1653",
-      "source": "Anonymous, A Book of Fruits and Flowers (1653)",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/13265",
-      "textUrl": "https://www.gutenberg.org/cache/epub/13265/pg13265.txt",
-      "photo": "photos/round-74.jpg",
-      "quote": "Take Lemmons, rub them upon a Grate, to make their rinds smooth, cut\nthem in halves, take out the meat of them, and boyle them in faire\nwater a good while, changing the water once or twice in the boyling,\nto take away the bitternesse of them, when they are tender take them\nout and scrape away all the meat (if any be left) very cleane, then\ncut them as thin as you can (to make them hold) in a long string, or\nin reasonable short pieces, and lay them in your glasse, and boyling\nsome of the best _White_-wine vineger with shugar, to a reasonable\nthin Syrupe, powre it upon them into your glasse, and keep them for\nyour use.",
-      "imprint": "the _Royall Exchange_, London, 1653.",
-      "why": "Lemon peel boiled in repeated changes of water, then cut thin and preserved in a syrup of white-wine vinegar and sugar: a sweet-sour salad from a printed household book of the mid-seventeenth century.",
-      "learn": "Before lemons were cheap, cooks tamed their bitterness by boiling the peel in several waters and kept the strips in sugar syrup as a salad for the winter table.",
-      "tooEarly": "The recipe uses white-wine vinegar and sugar syrup to preserve lemon peel, a sweet-sour practice of the early modern stillroom rather than a medieval kitchen without lemons.",
-      "tooLate": "It is still called a sallet and set in a glass with vinegar and sugar rather than served fresh with oil, salt and pepper as later salad dressing would have it.",
-      "visionNote": "CLEAN: a glass bowl of thin strips of lemon peel in light syrup on a plain white plate, on a plain grey cloth; no lettering, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-12-18T02:24:01.008Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 2004 of 98945 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1653 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a glass bowl of thin strips of lemon peel in light syrup on a plain white plate, on a plain grey cloth; no lettering, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "umble-pasty",
-      "dish": "Umble pasty",
-      "decade": 1690,
-      "year": 1695,
-      "yearLabel": "1695",
-      "source": "F. H., The Family Dictionary (1695)",
-      "sourceUrl": "https://archive.org/details/bim_early-english-books-1641-1700_the-family-dictionary-_h-j_1695",
-      "textUrl": "https://archive.org/download/bim_early-english-books-1641-1700_the-family-dictionary-_h-j_1695/bim_early-english-books-1641-1700_the-family-dictionary-_h-j_1695_djvu.txt",
-      "photo": "photos/round-75.jpg",
-      "quote": "Cut theUmbles in \n{mall pieces, and. do the like \nby far Bacon + mix them to- \ngether, and ſeaſon them with \n\n\nPepper,:.''Salt, and - Nutmeg, \n\n\nfill your Paſty, or Pye, with \nthe Materials, having a little \nſtript Thyme, and ſhred \npieces of Lemon fcatter'd a- \n\n\nmong them; then cover them, \n\n\nwith ſlices of Butter and Ba- \ncon very thin, and cloſe it : \nler -it ſoak well in the Oven, \nand when it is drawn, beat up \nButter with. Claret, Lemon, \nand ſtript Thyme, and ſerve \nit up hot.",
-      "imprint": "Py in Fleetſtreet, 1695; +",
-      "why": "Chopped deer umbles with fat bacon, pepper, salt, nutmeg, thyme and shreds of lemon, covered with butter and bacon and baked in a pasty: a savoury pie from a late-seventeenth-century household dictionary.",
-      "learn": "'Umbles' were the edible innards of a deer; the humble pie made from them gave the phrase 'to eat humble pie', and the dictionary's recipe flavours them with lemon, thyme and claret.",
-      "tooEarly": "The pasty is seasoned with nutmeg, lemon peel and claret and covered with thin slices of butter and bacon, a rich spiced pie of the early modern English kitchen, not a medieval pottage.",
-      "tooLate": "It is still baked as a standing pasty with a lid and served with butter, claret and thyme beaten together, before the later commercial meat pie and factory pastry.",
-      "visionNote": "CLEAN: a golden savoury pie with one slice cut, on a plain white plate on a plain grey cloth; no lettering, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-12-18T02:24:01.008Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 798378 of 877727 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1695 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a golden savoury pie with one slice cut, on a plain white plate on a plain grey cloth; no lettering, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "potatoe-pudding",
-      "dish": "Potatoe pudding",
-      "decade": 1750,
-      "year": 1755,
-      "yearLabel": "1755",
-      "source": "Cookery Reformed; or, The Lady's Assistant (1755)",
-      "sourceUrl": "https://archive.org/details/cookeryreformedo00londiala",
-      "textUrl": "https://archive.org/download/cookeryreformedo00londiala/cookeryreformedo00londiala_djvu.txt",
-      "photo": "photos/round-76.jpg",
-      "quote": "Boil  two  pound  of  potatoes  till  they  are  enough, \npeel  them,  and  mam  them  well  with  the  back  oJ \na  fpoon  till  they  are  fine.  Then  take  fix  eggs, \nhalf  a  pound  of  firem  butter  melted,  and  half  a \npound  of  fine  fugar.  Beat  thefe  well  together,  and \nmix  them  with  the  potatoes,  adding  a  glafs  of  fack \nor  brandy.  Lay  fome  puff  pafte  in  the  bottom, \nand  round  the  fides  of  the  dim  ;  pour  in  the  pud- \nding and  bake  it.",
-      "imprint": "Ball  in  Avemary  Lane*      MDCCLV.",
-      "why": "Boiled potatoes mashed with six eggs, fresh butter, sugar and a glass of sack or brandy, set in puff paste and baked: a sweet pudding showing the potato newly settled in English kitchens.",
-      "learn": "The potato reached Europe as a garden curiosity and was long treated as a sweet pudding ingredient with sugar, sack and eggs before it became the savoury staple of later meals.",
-      "tooEarly": "Potatoes, sugar and a glass of sack or brandy make a sweet baked pudding, which belongs to the era of potato growing and cheap sugar, not to a medieval or Tudor kitchen.",
-      "tooLate": "It is still mashed by hand with the back of a spoon, sweetened with sugar and baked in puff paste, before potato pudding became a plain savoury side dish.",
-      "visionNote": "CLEAN: a golden baked pudding in a plain white baking dish with a spoonful lifted, on a plain white plate on a plain grey cloth; no lettering, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-12-18T02:24:01.008Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 194459 of 698708 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1755 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a golden baked pudding in a plain white baking dish with a spoonful lifted, on a plain white plate on a plain grey cloth; no lettering, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "german-puffs",
-      "dish": "German puffs",
-      "decade": 1770,
-      "year": 1771,
-      "yearLabel": "1771",
-      "source": "Elizabeth Raffald, The Experienced English Housekeeper, second edition (1771)",
-      "sourceUrl": "https://archive.org/details/bim_eighteenth-century_the-experienced-english-_raffald-elizabeth_1771",
-      "textUrl": "https://archive.org/download/bim_eighteenth-century_the-experienced-english-_raffald-elizabeth_1771/bim_eighteenth-century_the-experienced-english-_raffald-elizabeth_1771_djvu.txt",
-      "photo": "photos/round-77.jpg",
-      "quote": "PUT half a pint of good milk into a tofling \npan, and dredge in flour till it is thick as haſty- \npudding, keep ſtirring it over a flow fire till it is \nall of a lump, then put it in a marble mortar, \nwhen it is cold put to it the yolks of eight eggs, \nfour ounces of ſugar, a ſpoonful of roſe water, \ngrate a little nutmeg, and the rind of half a le- \nmon, beat them together an hour or more, when \nit looks light and bright, drop them into a pan \nof boiling lard, with a tea ſpoon, the ſize of a \nlarge nutmeg,",
-      "imprint": "1771.",
-      "why": "A thick flour-and-milk paste worked with eight egg yolks, sugar, rose water, nutmeg and lemon peel, dropped by spoonful into boiling lard and served with sack: a sweet fritter from a professional housekeeper's kitchen.",
-      "learn": "The puffs are choux-like: flour is cooked in milk first, then enriched with egg yolks and fried in lard, the ancestor of the cream puff without a pastry bag or oven.",
-      "tooEarly": "Cooking flour in milk to a paste, then beating in egg yolks, sugar, rose water and nutmeg, is a refined sweet fritter technique of the Georgian kitchen, not a medieval one.",
-      "tooLate": "The puffs are dropped from a spoon into boiling lard and served with sack, before the later piping bag, baking powder and cream-filled pastry.",
-      "visionNote": "CLEAN: a pile of golden fried puffs dusted with sugar on a plain white plate on a plain grey cloth; no lettering, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-12-18T02:24:01.008Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 188314 of 544347 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1771 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a pile of golden fried puffs dusted with sugar on a plain white plate on a plain grey cloth; no lettering, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
-      "id": "bread-and-butter-pudding",
-      "dish": "Bread and butter pudding",
-      "decade": 1800,
-      "year": 1807,
-      "yearLabel": "1807",
-      "source": "A Lady [Maria Rundell], A New System of Domestic Cookery (Philadelphia, 1807)",
-      "sourceUrl": "https://archive.org/details/newsystemofdomes1807rund",
-      "textUrl": "https://archive.org/download/newsystemofdomes1807rund/newsystemofdomes1807rund_djvu.txt",
-      "photo": "photos/round-78.jpg",
-      "quote": "Slice  bread,  spread  with  butter,  and  lay  it  in  a \ndish  with  currants  between  each  layer,  and  sliced \ncitron,  orange  or  lemon,  if  to  be  very  nice.  Pour \nover  an  unboiled  custard  of  milk,  two  or  three \neggs,  a  few  pimentos,  and  a  very  little  ratafia,  two \nhours  at  least  before  it  is  to  be  baked ;  and  lade  it \nover  and  over  to  soak  the  bread.",
-      "imprint": "1807.",
-      "why": "Slices of buttered bread layered with currants and sliced citron, soaked in an unboiled custard of milk and eggs with ratafia, and baked: the plain family pudding of an economical American edition.",
-      "learn": "The pudding is assembled from stale bread, butter and a thin custard and left to soak for two hours before baking, a way of turning leftovers into a sweet dish.",
-      "tooEarly": "It uses cheap bread, currants, citron and a simple milk-and-egg custard baked in a dish, a frugal family pudding of the early nineteenth-century household rather than a court dish.",
-      "tooLate": "The custard is poured over sliced bread and left to soak for hours, before modern custard powder and the packaged pudding mix.",
-      "visionNote": "CLEAN: a baked bread and butter pudding with currants in a plain white baking dish, a portion on a plain plate, on a plain grey cloth; no lettering, no people, no modern appliance or packaged product, no period prop.",
-      "proposedAt": "2026-12-18T02:24:01.008Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 225362 of 430828 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1807 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a baked bread and butter pudding with currants in a plain white baking dish, a portion on a plain plate, on a plain grey cloth; no lettering, no people, no modern appliance or packaged product, no period prop."
-        }
-      ]
-    },
-    {
       "id": "banbury-cake",
       "dish": "Banbury cake",
       "decade": 1650,
@@ -458,6 +228,236 @@
           "name": "photo-clean",
           "ok": true,
           "detail": "CLEAN: lobster pieces in a creamy pink sauce beside a slice of toast on a plain white plate on a plain grey stone surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "shrewsbury-cakes",
+      "dish": "Shrewsbury cakes",
+      "decade": 1670,
+      "year": 1672,
+      "yearLabel": "1672",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/14377",
+      "textUrl": "https://www.gutenberg.org/cache/epub/14377/pg14377.txt",
+      "quote": "Take four pounds of Flower, two pounds of Butter, one pound and an half\nof fine Sugar, four Eggs, a little beaten Cinamon, a little Rosewater,\nmake a hole in the Flower, and put the Eggs into it when they are\nbeaten, then mix the Butter, Sugar, Cinamon, and Rosewater together, and\nthen mix them with the Eggs and Flower, then make them into thin round\nCakes, and put them into an Oven after the Houshold Bread is drawn; this\nquantity will make three dozen of Cakes.",
+      "imprint": "_West-Smithfield_, 1672.",
+      "source": "Hannah Woolley, The Queen-like Closet or Rich Cabinet, second edition (London, 1672)",
+      "why": "Flour, butter, fine sugar, eggs, cinnamon and rosewater are mixed into thin rounds and baked after the household bread has been drawn: an enriched spiced biscuit dependent on a bread oven and its falling heat.",
+      "learn": "Shrewsbury cakes were thin, sweet, cinnamon-and-rosewater biscuits; the recipe uses the residual heat left after household bread baking and yields three dozen cakes.",
+      "tooEarly": "Refined sugar, cinnamon, rosewater and a butter-rich dough baked in a household bread oven require traded spices and stored fuel, not a simple hearth oatcake.",
+      "tooLate": "The cakes are still mixed by hand and baked in the falling heat after bread, before thermostatic ovens and factory-made biscuits.",
+      "photo": "photos/round-84.jpg",
+      "visionNote": "CLEAN: only thin round biscuits on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props.",
+      "proposedAt": "2026-12-21T05:06:57.625Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 56487 of 360188 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1672 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only thin round biscuits on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props."
+        }
+      ]
+    },
+    {
+      "id": "goosberry-clear-cakes",
+      "dish": "Goosberry clear-cakes",
+      "decade": 1730,
+      "year": 1733,
+      "yearLabel": "1733",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/20735",
+      "textUrl": "https://www.gutenberg.org/cache/epub/20735/pg20735.txt",
+      "quote": "Take a Gallon of white Goosberries, nose and wash them; put to them\nas much Water as will cover them almost all over, set them on an hot\nFire, let them boil a Quarter of an Hour, or more, then run it thro'\na Flannel Jelly-Bag; to a Pint of Jelly have ready a Pound and half\nof fine Sugar, sifted thro' an Hair Sieve; set the Jelly over the\nFire, let it just boil up, then shake in the Sugar, stirring it all\nthe while the Sugar is putting in; then set it on the Fire again,\nlet it scald 'till all the Sugar is well melted; then lay a thin\nStrainer in a flat earthen Pan, pour in your Clear-Cake Jelly, and\nturn back the Strainer to take off the Scum; fill it into Pots, and\nset it in the Stove to dry; when it is candy'd on the Top, turn it\nout on Glass; and if your Pots are too big, cut it; and when it is\nvery dry, turn it again, and let it dry on the other Side; twice\nturning is enough.",
+      "imprint": "      MDCCXXXIII.",
+      "source": "Mary Eales, Mrs. Mary Eales's Receipts (London, 1733)",
+      "why": "White gooseberries are boiled, strained through flannel, sweetened with a large weight of fine sugar, skimmed in an earthen pan and dried in a stove before being turned out on glass: a hand-controlled fruit confection.",
+      "learn": "Goosberry clear-cakes were firm jellied fruit sweets, not baked cakes: the jelly was dried until candied, turned onto glass and dried on the other side.",
+      "tooEarly": "A clear fruit jelly set with refined sugar and dried slowly in a stove needs sieves, sugar refining and controlled warming, not a plain boiled fruit preserve.",
+      "tooLate": "The jelly is still strained through flannel, skimmed by hand and dried in pots before factory pectin and refrigerated jelly moulds.",
+      "photo": "photos/round-85.jpg",
+      "visionNote": "CLEAN: only pale green jelly cakes on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props.",
+      "proposedAt": "2026-12-21T05:06:57.625Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 6885 of 105700 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1733 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only pale green jelly cakes on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props."
+        }
+      ]
+    },
+    {
+      "id": "nice-indian-pudding",
+      "dish": "Nice Indian pudding",
+      "decade": 1790,
+      "year": 1796,
+      "yearLabel": "1796",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/12815",
+      "textUrl": "https://www.gutenberg.org/cache/epub/12815/pg12815.txt",
+      "quote": "No. 1. 3 pints scalded milk, 7 spoons fine Indian meal, stir well\ntogether while hot, let stand till cooled; add 7 eggs, half pound\nraisins, 4 ounces butter, spice and sugar, bake one and half hour.\n\nNo. 2. 3 pints scalded milk to one pint meal salted; cool, add 2 eggs,\n4 ounces butter, sugar or molasses and spice q. f. it will require two\nand half hours baking.\n\nNo. 3. Salt a pint meal, wet with one quart milk, sweeten and put into\na strong cloth, brass or bell metal vessel, stone or earthern pot,\nsecure from wet and boil 12 hours.",
+      "imprint": "1796",
+      "source": "Amelia Simmons, American Cookery (1796)",
+      "why": "Scalded milk and fine Indian meal are stirred with eggs, raisins, butter, sugar or molasses, then baked for hours or boiled in a strong cloth: a maize pudding shaped by American ingredients and long hearth cooking.",
+      "learn": "Indian pudding could be baked or boiled for twelve hours; Indian meal means maize, and molasses could supply the sweetness alongside sugar.",
+      "tooEarly": "Maize meal and molasses in a milk pudding depend on American corn and the Atlantic sugar trade, not on an Old World kitchen before those ingredients arrived.",
+      "tooLate": "The meal is still stirred into scalded milk and cooked for hours in a cloth or oven, before packaged cornmeal mixes and quick modern appliances.",
+      "photo": "photos/round-86.jpg",
+      "visionNote": "CLEAN: only a slice of raisin pudding on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props.",
+      "proposedAt": "2026-12-21T05:06:57.625Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 41164 of 99167 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1796 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only a slice of raisin pudding on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props."
+        }
+      ]
+    },
+    {
+      "id": "beef-olives",
+      "dish": "Beef olives",
+      "decade": 1860,
+      "year": 1861,
+      "yearLabel": "1861",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10136",
+      "textUrl": "https://www.gutenberg.org/cache/epub/10136/pg10136.txt",
+      "quote": "650. INGREDIENTS.--2 lbs. of rump-steak, 1 egg, 1 tablespoonful of\nminced savoury herbs, pepper and salt to taste, 1 pint of stock, No.\n105, 2 or 3 slices of bacon, 2 tablespoonfuls of any store sauce, a\nslight thickening of butter and flour.\n\n_Mode_.--Have the steaks cut rather thin, slightly beat them to make\nthem level, cut them into 6 or 7 pieces, brush over with egg, and\nsprinkle with herbs, which should be very finely minced; season with\npepper and salt, and roll up the pieces tightly, and fasten with a small\nskewer. Put the stock in a stewpan that will exactly hold them, for by\nbeing pressed together, they will keep their shape better; lay in the\nrolls of meat, cover them with the bacon, cut in thin slices, and over\nthat put a piece of paper. Stew them very _gently_ for full 2 hours; for\nthe slower they are done the better. Take them out, remove the skewers,\nthicken the gravy with butter and flour, and flavour with any store\nsauce that may be preferred. Give one boil, pour over the meat, and\nserve.",
+      "imprint": "First Published in a Bound Edition 1861.",
+      "source": "Mrs. Beeton, The Book of Household Management, first bound edition (1861)",
+      "why": "Thin rump steak is brushed with egg, rolled around minced herbs, skewered, covered with bacon and stewed gently in stock before the gravy is thickened with butter and flour: a measured, slow braise rather than a roast.",
+      "learn": "Beef olives are rolled and skewered slices of beef, not olives; slow stewing keeps the rolls together and butter, flour and store sauce finish the gravy.",
+      "tooEarly": "Butcher-cut rump steak, bought stock and store sauce, measured spoonfuls and a covered stewpan point to an organised urban kitchen, not meat turned on an open spit.",
+      "tooLate": "The beef is still beaten, rolled, skewered and stewed for two hours by hand, before electric cookers and ready-prepared sauces.",
+      "photo": "photos/round-87.jpg",
+      "visionNote": "CLEAN: only beef rolls in gravy on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props.",
+      "proposedAt": "2026-12-21T05:06:57.625Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 863628 of 2970100 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1861 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only beef rolls in gravy on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props."
+        }
+      ]
+    },
+    {
+      "id": "polenta-pie",
+      "dish": "Polenta pie",
+      "decade": 1910,
+      "year": 1919,
+      "yearLabel": "1919",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/24407",
+      "textUrl": "https://www.gutenberg.org/cache/epub/24407/pg24407.txt",
+      "quote": "Make a very stiff mush of cornmeal cooked in milk. Salt it well and\nspread out on the bread board in a sheet about one inch thick. When\ncold, cut in little diamonds or squares and place these in a buttered\nbaking dish. Prepare the =Bolognese sauce= according to the following\nrecipe: Chop 1/4 lb. round steak, a slice of pork or bacon, one small\ncarrot 1/4 onion, one large piece celery. Put the meat and vegetables\nover the fire with a piece of butter. When the meat has browned add half\na tablespoon of flour and wet the mixture with hot water or broth,\nallowing it to simmer from half an hour to an hour. It is done when it\nis the consistency of a thick gravy.\n\nMake a smooth white sauce with milk cornstarch and butter. Over a layer\nof the polenta, cut as above and placed in the baking dish sprinkle\nsome grated cheese and a few tablespoons each of the white sauce and the\nmeat sauce. Repeat until the dish is full. Bake until the top is nicely\nbrowned. This dish seems very elaborate, but it is very delicious and a\nmeal in itself.",
+      "imprint": "  COPYRIGHT 1919",
+      "source": "Maria Gentile, The Italian Cook Book (New York, 1919)",
+      "why": "Stiff cornmeal mush is cut into diamonds and layered with grated cheese, a milk-and-cornstarch white sauce and a chopped meat Bolognese sauce, then baked until browned: an assembled casserole built from manufactured ingredients.",
+      "learn": "Polenta pie turns cold cornmeal mush into a layered bake; the cook makes both a meat sauce and a cornstarch-thickened white sauce before browning the top.",
+      "tooEarly": "Cornstarch, grated cheese and a separately prepared Bolognese sauce layered over cut cornmeal mush belong to a kitchen with packaged starches and arranged casseroles, not a simple boiled polenta pot.",
+      "tooLate": "The mush is still spread, cut and layered by hand with two sauces made from scratch, before frozen polenta and prepared sauce shortened the assembly.",
+      "photo": "photos/round-88.jpg",
+      "visionNote": "CLEAN: only a square of layered polenta bake on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props.",
+      "proposedAt": "2026-12-21T05:06:57.625Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 31919 of 190161 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1919 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only a square of layered polenta bake on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props."
         }
       ]
     }
@@ -957,6 +957,66 @@
     }
   ],
   "rejected": [
+    {
+      "id": "lemon-sallet",
+      "dish": "Lemon sallet",
+      "decade": 1650,
+      "year": 1653,
+      "source": "Anonymous, A Book of Fruits and Flowers (1653)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/13265",
+      "photo": "photos/round-74.jpg",
+      "quote": "Take Lemmons, rub them upon a Grate, to make their rinds smooth, cut\nthem in halves, take out the meat of them, and boyle them in faire\nwater a good while, changing the water once or twice in the boyling,\nto take away the bitternesse of them, when they are tender take them\nout and scrape away all the meat (if any be left) very cleane, then\ncut them as thin as you can (to make them hold) in a long string, or\nin reasonable short pieces, and lay them in your glasse, and boyling\nsome of the best _White_-wine vineger with shugar, to a reasonable\nthin Syrupe, powre it upon them into your glasse, and keep them for\nyour use.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-21T05:03:35.374Z"
+    },
+    {
+      "id": "umble-pasty",
+      "dish": "Umble pasty",
+      "decade": 1690,
+      "year": 1695,
+      "source": "F. H., The Family Dictionary (1695)",
+      "sourceUrl": "https://archive.org/details/bim_early-english-books-1641-1700_the-family-dictionary-_h-j_1695",
+      "photo": "photos/round-75.jpg",
+      "quote": "Cut theUmbles in \n{mall pieces, and. do the like \nby far Bacon + mix them to- \ngether, and ſeaſon them with \n\n\nPepper,:.''Salt, and - Nutmeg, \n\n\nfill your Paſty, or Pye, with \nthe Materials, having a little \nſtript Thyme, and ſhred \npieces of Lemon fcatter'd a- \n\n\nmong them; then cover them, \n\n\nwith ſlices of Butter and Ba- \ncon very thin, and cloſe it : \nler -it ſoak well in the Oven, \nand when it is drawn, beat up \nButter with. Claret, Lemon, \nand ſtript Thyme, and ſerve \nit up hot.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-21T05:03:35.374Z"
+    },
+    {
+      "id": "potatoe-pudding",
+      "dish": "Potatoe pudding",
+      "decade": 1750,
+      "year": 1755,
+      "source": "Cookery Reformed; or, The Lady's Assistant (1755)",
+      "sourceUrl": "https://archive.org/details/cookeryreformedo00londiala",
+      "photo": "photos/round-76.jpg",
+      "quote": "Boil  two  pound  of  potatoes  till  they  are  enough, \npeel  them,  and  mam  them  well  with  the  back  oJ \na  fpoon  till  they  are  fine.  Then  take  fix  eggs, \nhalf  a  pound  of  firem  butter  melted,  and  half  a \npound  of  fine  fugar.  Beat  thefe  well  together,  and \nmix  them  with  the  potatoes,  adding  a  glafs  of  fack \nor  brandy.  Lay  fome  puff  pafte  in  the  bottom, \nand  round  the  fides  of  the  dim  ;  pour  in  the  pud- \nding and  bake  it.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-21T05:03:35.374Z"
+    },
+    {
+      "id": "german-puffs",
+      "dish": "German puffs",
+      "decade": 1770,
+      "year": 1771,
+      "source": "Elizabeth Raffald, The Experienced English Housekeeper, second edition (1771)",
+      "sourceUrl": "https://archive.org/details/bim_eighteenth-century_the-experienced-english-_raffald-elizabeth_1771",
+      "photo": "photos/round-77.jpg",
+      "quote": "PUT half a pint of good milk into a tofling \npan, and dredge in flour till it is thick as haſty- \npudding, keep ſtirring it over a flow fire till it is \nall of a lump, then put it in a marble mortar, \nwhen it is cold put to it the yolks of eight eggs, \nfour ounces of ſugar, a ſpoonful of roſe water, \ngrate a little nutmeg, and the rind of half a le- \nmon, beat them together an hour or more, when \nit looks light and bright, drop them into a pan \nof boiling lard, with a tea ſpoon, the ſize of a \nlarge nutmeg,",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-21T05:03:35.374Z"
+    },
+    {
+      "id": "bread-and-butter-pudding",
+      "dish": "Bread and butter pudding",
+      "decade": 1800,
+      "year": 1807,
+      "source": "A Lady [Maria Rundell], A New System of Domestic Cookery (Philadelphia, 1807)",
+      "sourceUrl": "https://archive.org/details/newsystemofdomes1807rund",
+      "photo": "photos/round-78.jpg",
+      "quote": "Slice  bread,  spread  with  butter,  and  lay  it  in  a \ndish  with  currants  between  each  layer,  and  sliced \ncitron,  orange  or  lemon,  if  to  be  very  nice.  Pour \nover  an  unboiled  custard  of  milk,  two  or  three \neggs,  a  few  pimentos,  and  a  very  little  ratafia,  two \nhours  at  least  before  it  is  to  be  baked ;  and  lade  it \nover  and  over  to  soak  the  bread.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-21T05:03:35.374Z"
+    },
     {
       "id": "quince-pye",
       "dish": "Quince pye",
