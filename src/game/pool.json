@@ -2,236 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "banbury-cake",
-      "dish": "Banbury cake",
-      "decade": 1650,
-      "year": 1658,
-      "yearLabel": "1658",
-      "source": "W. M., The Compleat Cook (London, 1658)",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/10520",
-      "textUrl": "https://www.gutenberg.org/cache/epub/10520/pg10520.txt",
-      "photo": "photos/round-79.jpg",
-      "quote": "Take a peck of pure Wheat-flower, six pound of Currans, half a pound of\nSugar, two pound of Butter, halfe an ounce of Cloves and Mace, a pint\nand a halfe of Ale-yeast, and a little Rose-water; then boyle as much\nnew-milk as will serve to knead it, and when it is almost cold, put into\nit as much Sack as will thicken it, and so work it all together before a\nfire, pulling it two or three times in pieces, after make it up.",
-      "imprint": "Printed by _E.B._ for _Nath. Brook_, at the Angel in _Cornhill_, 1658.",
-      "why": "A peck of wheat flour worked with currants, butter, sugar, cloves, mace, ale yeast, new milk, sack and rose-water, then pulled before the fire: a spiced yeast cake from a seventeenth-century English household book.",
-      "learn": "Banbury cakes were a spiced currant yeast cake from Oxfordshire; the dough was worked before the fire and pulled into pieces, and rose-water and sack gave the seventeenth-century cake its perfume.",
-      "tooEarly": "A yeast-raised currant cake sweetened with sugar and perfumed with rose-water and sack needs ale yeast, a spice cupboard and a sack butt, not a plain hearth bread.",
-      "tooLate": "It is still a hand-worked yeast cake pulled before the fire and sweetened with sugar and rose-water, before baking powder and the factory-made currant bun.",
-      "visionNote": "CLEAN: a sliced golden currant cake on a plain white plate on a plain grey stone surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
-      "proposedAt": "2026-12-19T02:39:37.558Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 9884 of 165980 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1658 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a sliced golden currant cake on a plain white plate on a plain grey stone surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "sea-pie",
-      "dish": "Sea pie",
-      "decade": 1800,
-      "year": 1802,
-      "yearLabel": "1802",
-      "source": "John Mollard, The Art of Cookery Made Easy and Refined, second edition (London, 1802)",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/41352",
-      "textUrl": "https://www.gutenberg.org/cache/epub/41352/pg41352.txt",
-      "photo": "photos/round-80.jpg",
-      "quote": "TAKE small pieces of salt beef and pickle pork, veal and mutton chops, a\ngoose or a duck cut into pieces, onions and potatoes cut into thick\nslices, and season with a little salt and plenty of pepper. Make a paste\nwith beef suet chopped fine, some flour and water; knead them well\ntogether, then roll out the paste, sheet a large bowl with it, put into\nit the above ingredients alternately; cover it with the paste, put a\ncloth over, and boil four hours. When it is to be served up take off the\ncloth, make a little hole in the top, and add a good consumé.",
-      "imprint": "1802.",
-      "why": "Layers of salt beef, pickled pork, veal, mutton and goose with onions and potatoes under a suet crust, boiled four hours in a cloth and finished with consommé: a boiled one-pot pie from a London cook's 1802 edition.",
-      "learn": "Sea pie is a boiled, layered meat-and-potato pie under a suet crust; despite the name it was a farmhouse and ship's one-pot dinner, and the crust is a boiled paste, not a baked one.",
-      "tooEarly": "Salt beef, pickled pork and sliced potatoes layered under a suet crust need a brining crock and a potato crop, not an open-hearth pottage of grain and roots.",
-      "tooLate": "It is still a bowl-lined boiled pudding-pie layered by hand and simmered for four hours, before the pressure cooker and the tin of ready-made stew.",
-      "visionNote": "CLEAN: a boiled crusted meat pie in a plain white bowl on a plain white plate on a plain grey stone surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
-      "proposedAt": "2026-12-19T02:39:37.558Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 103597 of 295571 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1802 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: a boiled crusted meat pie in a plain white bowl on a plain white plate on a plain grey stone surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "bubble-and-squeak",
-      "dish": "Bubble and squeak",
-      "decade": 1830,
-      "year": 1830,
-      "yearLabel": "1830",
-      "source": "William Kitchiner, The Cook's Oracle; and Housekeeper's Manual, Harper's Stereotype Edition (New York, 1830)",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/28681",
-      "textUrl": "https://www.gutenberg.org/cache/epub/28681/pg28681.txt",
-      "photo": "photos/round-81.jpg",
-      "quote": "For this, as for a hash, select those parts of the joint that have been\nleast done; it is generally made with slices of cold boiled salted-beef,\nsprinkled with a little pepper, and just lightly browned with a bit of\nbutter in a frying-pan: if it is fried too much it will be hard.\n\nBoil a cabbage, squeeze it quite dry, and chop it small; take the beef\nout of the frying-pan, and lay the cabbage in it; sprinkle a little\npepper and salt over it; keep the pan moving over the fire for a few\nminutes; lay the cabbage in the middle of a dish, and the meat round it.",
-      "imprint": "1830.",
-      "why": "Cold boiled salted beef sliced and lightly browned in butter, with a boiled cabbage chopped and fried in the same pan, the cabbage mounded in the middle and the meat ringed round it: a frugal English leftover dish in Kitchiner's 1830 edition.",
-      "learn": "Bubble and squeak is a way to use up a boiled dinner: the beef and cabbage are fried separately in butter, then arranged on one dish rather than cooked together.",
-      "tooEarly": "Cold boiled salted beef and a cabbage fried in butter need a frying pan and a boiled joint to use up, not an open-hearth pot of grain and roots.",
-      "tooLate": "The meat and cabbage are still fried separately in a pan and served as a hash of leftovers, before the electric hob and the frozen vegetable packet.",
-      "visionNote": "CLEAN: sliced beef arranged around a mound of fried cabbage on a plain white plate on a plain grey stone surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
-      "proposedAt": "2026-12-19T02:39:37.558Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 738390 of 1032138 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1830 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: sliced beef arranged around a mound of fried cabbage on a plain white plate on a plain grey stone surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "welsh-rarebit",
-      "dish": "Welsh rarebit",
-      "decade": 1880,
-      "year": 1884,
-      "yearLabel": "1884",
-      "source": "Pierre Blot, Hand-Book of Practical Cookery, for Ladies and Professional Cooks (New York, 1884)",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/35646",
-      "textUrl": "https://www.gutenberg.org/cache/epub/35646/pg35646.txt",
-      "photo": "photos/round-82.jpg",
-      "quote": "This dish is not generally understood. It is thought by many to be Welsh\nrabbit, that is, a rabbit prepared _Welsh fashion_.\n\nIt is not a rabbit, but Welsh cheese (a certain kind only, and prepared\nfor that purpose), melted to a certain degree, and then spread on toast\nof Welsh bread.\n\nGrate some Gloucester or Gruyere cheese and pepper it with Cayenne\npepper. Fry some slices of bread with a little butter, but on one side\nonly, until perfectly yellow, then spread a thick coat of grated cheese\non the fried side of the bread, place the slices in a baking-pan, put\nthem in a pretty warm oven, take off when it begins to melt, and serve\nwarm.\n\nThen you have as good a Welsh rarebit as can be made here. The receipt\nwas given to us by an English lady.",
-      "imprint": "1884.",
-      "why": "Gloucester or Gruyère cheese grated and peppered with Cayenne, spread on bread fried in butter on one side and melted in a warm oven: a quick supper from Pierre Blot's 1884 New York handbook.",
-      "learn": "Welsh rarebit is not rabbit at all: it is cheese melted on toast, and the name is a joke the cookery book has to explain; Cayenne and a one-sided fry are the whole technique.",
-      "tooEarly": "Grated cheese melted on bread fried in butter with Cayenne is a quick supper finished in a warm oven, not a pottage of cheese and bread boiled in a pot.",
-      "tooLate": "It is still made as toast and grated cheese put under an oven to melt, before the electric grill and the ready-grated packet of cheese.",
-      "visionNote": "CLEAN: two slices of toast topped with melted cheese on a plain white plate on a plain grey stone surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
-      "proposedAt": "2026-12-19T02:39:37.558Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 76480 of 792787 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1884 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: two slices of toast topped with melted cheese on a plain white plate on a plain grey stone surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "lobster-a-la-newburg",
-      "dish": "Lobster a la Newburg",
-      "decade": 1900,
-      "year": 1901,
-      "yearLabel": "1901",
-      "source": "Mary Ronald, The Century Cook Book (New York, 1901)",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/34822",
-      "textUrl": "https://www.gutenberg.org/cache/epub/34822/pg34822.txt",
-      "photo": "photos/round-83.jpg",
-      "quote": "Put the butter in a saucepan; when it has melted add the lobster meat,\nthe chopped truffle, the salt, and the pepper; cover and let simmer for\nfive minutes; then add the wine, and cook three minutes longer.\n\nHave ready two yolks and one cupful of cream well beaten together; add\nthis to the lobster, shake the saucepan until the mixture is thickened,\nand serve immediately. This dish will not keep without curdling, and\nshould not be put together until just in time to serve.",
-      "imprint": "1901",
-      "why": "Boiled lobster meat simmered in butter with chopped truffle, then Madeira or sherry, bound with cream and egg yolks and shaken rather than stirred: a restaurant dish from Mary Ronald's 1901 Century Cook Book.",
-      "learn": "Lobster à la Newburg is a cream-and-wine sauce bound with egg yolks; it must be served the moment it thickens, because stirring breaks the meat and keeping it curdles the sauce.",
-      "tooEarly": "A sauced lobster of Madeira, cream, truffle and egg yolks, finished in a saucepan and sent straight to table, belongs to the hotel restaurant kitchen, not a colonial hearth.",
-      "tooLate": "It is still cut into inch pieces and shaken in a saucepan rather than stirred, before the food processor and the frozen lobster tail made it a quick everyday dish.",
-      "visionNote": "CLEAN: lobster pieces in a creamy pink sauce beside a slice of toast on a plain white plate on a plain grey stone surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
-      "proposedAt": "2026-12-19T02:39:37.558Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 229463 of 1053504 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1901 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: lobster pieces in a creamy pink sauce beside a slice of toast on a plain white plate on a plain grey stone surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
-        }
-      ]
-    },
-    {
       "id": "shrewsbury-cakes",
       "dish": "Shrewsbury cakes",
       "decade": 1670,
@@ -458,6 +228,236 @@
           "name": "photo-clean",
           "ok": true,
           "detail": "CLEAN: only a square of layered polenta bake on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props."
+        }
+      ]
+    },
+    {
+      "id": "rice-cream",
+      "dish": "Rice cream",
+      "decade": 1650,
+      "year": 1658,
+      "yearLabel": "1658",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10520",
+      "textUrl": "https://www.gutenberg.org/cache/epub/10520/pg10520.txt",
+      "quote": "Take a quart of Cream, two good handfuls of Rice-flower, a quarter of a\npound of Sugar and flower beaten very small, mingle your Sugar and\nflower together, put it into your Cream, take the yolk of an Egg, beat\nit with a spoonfull or two of Rose-water, then put it to the Cream, and\nstir all these together, and set it over a quick fire, keeping it\ncontinually stirring till it be as thick as water-pap.",
+      "imprint": "Printed by _E.B._ for _Nath. Brook_, at the Angel in _Cornhill_, 1658.",
+      "source": "W. M., The Compleat Cook (London, 1658)",
+      "why": "Cream is thickened with rice-flower, sugar, egg yolk and rose-water, then stirred over a quick fire until it reaches the consistency of water-pap: a sweet dish built on traded rice and sugar and constant hand stirring.",
+      "learn": "Rice-flower was rice ground fine and used to thicken a sweet cream; water-pap names the thin, smooth consistency the cook was aiming for.",
+      "tooEarly": "Rice-flower, refined sugar and rose-water are bought ingredients, and the cream is stirred over a quick fire until thick, not a grain boiled simply in water.",
+      "tooLate": "The cook beats the yolk with a spoon and stirs the cream continually by hand over a fire, before packet cornflour and thermostatic cookers.",
+      "photo": "photos/round-89.jpg",
+      "visionNote": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
+      "proposedAt": "2026-12-23T02:13:10.769Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 10746 of 165980 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1658 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "marrow-tarts",
+      "dish": "Marrow tarts",
+      "decade": 1760,
+      "year": 1764,
+      "yearLabel": "1764",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10072",
+      "textUrl": "https://www.gutenberg.org/cache/epub/10072/pg10072.txt",
+      "quote": "To a quart of cream put the yolks of twelve eggs, half a pound of\nsugar, some beaten mace and cinnamon, a little salt and some sack, set\nit on the fire with half a pound of biskets, as much marrow, a little\norange-peel and lemon-peel; stir it on the fire till it becomes thick,\nand when it is cold put it into a dish with puff-paste, then bake it\ngently in a slow oven.",
+      "imprint": "1764.",
+      "source": "Elizabeth Moxon, English Housewifry (1764)",
+      "why": "A filling of cream, egg yolks, sugar, sack, biskets and marrow is seasoned with mace, cinnamon and citrus peel, thickened over the fire and baked in puff-paste: a sweet tart using animal marrow and traded spices.",
+      "learn": "Marrow here means animal marrow, and it was sweetened with sugar and sack and baked in puff-paste rather than served only as a savoury cooking fat.",
+      "tooEarly": "A filling of cream, egg yolks, sugar, sack, biskets and marrow baked in puff-paste belongs to a kitchen with refined sugar, wine and laminated pastry, not a simple hearth cake.",
+      "tooLate": "The filling is stirred over the fire until thick and baked gently in a slow oven, before thermostatic ovens and commercial pastry shells.",
+      "photo": "photos/round-90.jpg",
+      "visionNote": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
+      "proposedAt": "2026-12-23T02:13:10.769Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 107880 of 344705 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1764 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "petit-patties-chicken-ham",
+      "dish": "Petit patties of chicken and ham",
+      "decade": 1800,
+      "year": 1802,
+      "yearLabel": "1802",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/41352",
+      "textUrl": "https://www.gutenberg.org/cache/epub/41352/pg41352.txt",
+      "quote": "SHEET the pans with puff paste, and put a bit of crumb of bread the\nbigness of a dice in each; then cover them with more paste, trim round\nthe pan, wash the tops of the paste with egg, and bake the patties of a\nlight colour. When they are to be served up take out the bread, have\nready the white meat of dressed fowl, lean ham, an eschallot chopped\nfine, a spoonful of consumé of veal, a little cream, flour, salt,\ncayenne, and lemon juice, a small quantity of each. Mix all the\ningredients together over a fire, boil them for five minutes, fill the\npatties with it, and serve them up very hot.",
+      "imprint": "    1802.",
+      "source": "John Mollard, The Art of Cookery Made Easy and Refined, second edition (London, 1802)",
+      "why": "Puff-paste cases are baked around crumbs, then filled with chicken, lean ham, eschallot, veal consumé, cream, flour, cayenne and lemon juice boiled together: several prepared components assembled by a professional cook.",
+      "learn": "A patty was a hollow puff-pastry case, not a flat pie; the crumb baked inside was removed before the hot chicken, ham and veal-stock filling went in.",
+      "tooEarly": "The recipe assumes puff paste, dressed fowl, lean ham and a spoonful of reduced veal consumé, several prepared components assembled in a professional kitchen rather than a single pot over the hearth.",
+      "tooLate": "The pans are lined and trimmed by hand, the tops washed with egg and the filling boiled over a fire, before gas ranges, food processors and factory-made pastry cases.",
+      "photo": "photos/round-91.jpg",
+      "visionNote": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
+      "proposedAt": "2026-12-23T02:13:10.769Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 94323 of 295571 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1802 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "french-coffee",
+      "dish": "French coffee",
+      "decade": 1840,
+      "year": 1840,
+      "yearLabel": "1840",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/9624",
+      "textUrl": "https://www.gutenberg.org/cache/epub/9624/pg9624.txt",
+      "quote": "To make coffee without boiling, you must have a biggin, the best\nsort of which is what in France is called a Grecque. They are to\nbe had of various sizes and prices at the tin stores. Coffee made\nin this manner is much less troublesome than when boiled, and\nrequires no white of egg or isinglass to clear it. The coffee\nshould be freshly roasted and ground. Allow two cupfuls of ground\ncoffee to sis cupfuls of boiling water. Having first scalded the\nbiggin, (which should have strainers of perforated tin, and not of\nlinen,) put in the coffee, and pour on the water, which should be\nboiling hard at the time. Shut down the lid, place the pot near\nthe fire, and the coffee will be ready as soon as it has all\ndrained through the coarse and fine strainers into the receiver\nbelow the spout. Scald your china or silver pot, and pour the\ncoffee into it. But it is best to have a biggin in the form of an\nurn, in which the coffee can both be made and brought to table.",
+      "imprint": "1840.",
+      "source": "Eliza Leslie, Directions for Cookery, in Its Various Branches, tenth edition (1840)",
+      "why": "Freshly roasted and ground coffee is scalded into a biggin or Grecque with perforated tin strainers and drained into a receiver, without boiling or clearing it with egg white or isinglass: filter coffee made with specialised equipment.",
+      "learn": "A biggin was a lidded filter coffee pot with coarse and fine strainers and a receiver below the spout; French coffee meant filtered coffee rather than coffee boiled in a pot.",
+      "tooEarly": "A biggin with perforated tin strainers and a separate receiver is specialised purchased equipment for filtering coffee, not a pot suspended over the hearth.",
+      "tooLate": "The coffee is roasted and ground fresh, then drained by hand near the fire, before electric grinders, paper filters and automatic drip machines.",
+      "photo": "photos/round-92.jpg",
+      "visionNote": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
+      "proposedAt": "2026-12-23T02:13:10.769Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 596759 of 736854 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1840 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "chocolate-mousse",
+      "dish": "Chocolate mousse",
+      "decade": 1900,
+      "year": 1909,
+      "yearLabel": "1909",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/13177",
+      "textUrl": "https://www.gutenberg.org/cache/epub/13177/pg13177.txt",
+      "quote": "Put a three-quart mould in a wooden pail, first lining the bottom with\nfine ice and a thin layer of coarse salt. Pack the space between the\nmould and the pail solidly with fine ice and coarse salt, using two\nquarts of salt and ice enough to fill the space. Whip one quart of\ncream, and drain it in a sieve. Whip again all the cream that drains\nthrough. Put in a small pan one ounce of Walter Baker & Co.'s Premium\nNo. 1 Chocolate, three tablespoonfuls of sugar and one of boiling water,\nand stir over a hot fire until smooth and glossy. Add three\ntablespoonfuls of cream. Sprinkle a cupful of powdered sugar over the\nwhipped cream. Pour the chocolate in a thin stream into the cream, and\nstir gently until well mixed. Wipe out the chilled mould, and turn the\ncream into it. Cover, and then place a little ice lightly on top. Wet a\npiece of carpet in water, and cover the top of the pail. Set away for\nthree or four hours; then take the mould from the ice, dip it in cold\nwater, wipe, and then turn the mousse out on a flat dish.",
+      "imprint": "1909",
+      "source": "Maria Parloa and Janet McKenzie Hill, Chocolate and Cocoa Recipes and Home Made Candy Recipes (Walter Baker & Co., 1909)",
+      "why": "Whipped cream and shaved branded eating chocolate are set in a mould packed with fine ice and coarse salt, covered with a wet carpet and chilled for hours: commercial chocolate and icehouse cold rather than mechanical refrigeration.",
+      "learn": "Early mousse was chilled around the mould with an ice-and-salt mixture, not in a refrigerator; a wet carpet slowed warming while it stood.",
+      "tooEarly": "Manufactured eating chocolate, whipped cream and a mould packed with ice and coarse salt require a commercial chocolate supply and stored ice, not a hearth-only kitchen.",
+      "tooLate": "The cream is whipped by hand and the mould is packed in ice under a wet carpet, before electric mixers and mechanical refrigeration.",
+      "photo": "photos/round-93.jpg",
+      "visionNote": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
+      "proposedAt": "2026-12-23T02:13:10.769Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 32617 of 158444 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1909 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
         }
       ]
     }
@@ -957,6 +957,66 @@
     }
   ],
   "rejected": [
+    {
+      "id": "banbury-cake",
+      "dish": "Banbury cake",
+      "decade": 1650,
+      "year": 1658,
+      "source": "W. M., The Compleat Cook (London, 1658)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10520",
+      "photo": "photos/round-79.jpg",
+      "quote": "Take a peck of pure Wheat-flower, six pound of Currans, half a pound of\nSugar, two pound of Butter, halfe an ounce of Cloves and Mace, a pint\nand a halfe of Ale-yeast, and a little Rose-water; then boyle as much\nnew-milk as will serve to knead it, and when it is almost cold, put into\nit as much Sack as will thicken it, and so work it all together before a\nfire, pulling it two or three times in pieces, after make it up.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-23T02:10:15.980Z"
+    },
+    {
+      "id": "sea-pie",
+      "dish": "Sea pie",
+      "decade": 1800,
+      "year": 1802,
+      "source": "John Mollard, The Art of Cookery Made Easy and Refined, second edition (London, 1802)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/41352",
+      "photo": "photos/round-80.jpg",
+      "quote": "TAKE small pieces of salt beef and pickle pork, veal and mutton chops, a\ngoose or a duck cut into pieces, onions and potatoes cut into thick\nslices, and season with a little salt and plenty of pepper. Make a paste\nwith beef suet chopped fine, some flour and water; knead them well\ntogether, then roll out the paste, sheet a large bowl with it, put into\nit the above ingredients alternately; cover it with the paste, put a\ncloth over, and boil four hours. When it is to be served up take off the\ncloth, make a little hole in the top, and add a good consumé.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-23T02:10:15.980Z"
+    },
+    {
+      "id": "bubble-and-squeak",
+      "dish": "Bubble and squeak",
+      "decade": 1830,
+      "year": 1830,
+      "source": "William Kitchiner, The Cook's Oracle; and Housekeeper's Manual, Harper's Stereotype Edition (New York, 1830)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/28681",
+      "photo": "photos/round-81.jpg",
+      "quote": "For this, as for a hash, select those parts of the joint that have been\nleast done; it is generally made with slices of cold boiled salted-beef,\nsprinkled with a little pepper, and just lightly browned with a bit of\nbutter in a frying-pan: if it is fried too much it will be hard.\n\nBoil a cabbage, squeeze it quite dry, and chop it small; take the beef\nout of the frying-pan, and lay the cabbage in it; sprinkle a little\npepper and salt over it; keep the pan moving over the fire for a few\nminutes; lay the cabbage in the middle of a dish, and the meat round it.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-23T02:10:15.980Z"
+    },
+    {
+      "id": "welsh-rarebit",
+      "dish": "Welsh rarebit",
+      "decade": 1880,
+      "year": 1884,
+      "source": "Pierre Blot, Hand-Book of Practical Cookery, for Ladies and Professional Cooks (New York, 1884)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/35646",
+      "photo": "photos/round-82.jpg",
+      "quote": "This dish is not generally understood. It is thought by many to be Welsh\nrabbit, that is, a rabbit prepared _Welsh fashion_.\n\nIt is not a rabbit, but Welsh cheese (a certain kind only, and prepared\nfor that purpose), melted to a certain degree, and then spread on toast\nof Welsh bread.\n\nGrate some Gloucester or Gruyere cheese and pepper it with Cayenne\npepper. Fry some slices of bread with a little butter, but on one side\nonly, until perfectly yellow, then spread a thick coat of grated cheese\non the fried side of the bread, place the slices in a baking-pan, put\nthem in a pretty warm oven, take off when it begins to melt, and serve\nwarm.\n\nThen you have as good a Welsh rarebit as can be made here. The receipt\nwas given to us by an English lady.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-23T02:10:15.980Z"
+    },
+    {
+      "id": "lobster-a-la-newburg",
+      "dish": "Lobster a la Newburg",
+      "decade": 1900,
+      "year": 1901,
+      "source": "Mary Ronald, The Century Cook Book (New York, 1901)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/34822",
+      "photo": "photos/round-83.jpg",
+      "quote": "Put the butter in a saucepan; when it has melted add the lobster meat,\nthe chopped truffle, the salt, and the pepper; cover and let simmer for\nfive minutes; then add the wine, and cook three minutes longer.\n\nHave ready two yolks and one cupful of cream well beaten together; add\nthis to the lobster, shake the saucepan until the mixture is thickened,\nand serve immediately. This dish will not keep without curdling, and\nshould not be put together until just in time to serve.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-23T02:10:15.980Z"
+    },
     {
       "id": "lemon-sallet",
       "dish": "Lemon sallet",
