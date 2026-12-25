@@ -32,6 +32,8 @@ import photo27 from "../../photos/round-32.jpg";
 import photo28 from "../../photos/round-33.jpg";
 import photo29 from "../../photos/round-34.jpg";
 import photo30 from "../../photos/round-35.jpg";
+import photo31 from "../../photos/round-85.jpg";
+import photo32 from "../../photos/round-86.jpg";
 
 export const PHOTO_URLS: Record<string, string> = {
   "photos/round-1.jpg": photo1,
@@ -64,4 +66,6 @@ export const PHOTO_URLS: Record<string, string> = {
   "photos/round-33.jpg": photo28,
   "photos/round-34.jpg": photo29,
   "photos/round-35.jpg": photo30,
+  "photos/round-85.jpg": photo31,
+  "photos/round-86.jpg": photo32,
 };

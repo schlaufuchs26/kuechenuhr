@@ -48,98 +48,6 @@
       ]
     },
     {
-      "id": "goosberry-clear-cakes",
-      "dish": "Goosberry clear-cakes",
-      "decade": 1730,
-      "year": 1733,
-      "yearLabel": "1733",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/20735",
-      "textUrl": "https://www.gutenberg.org/cache/epub/20735/pg20735.txt",
-      "quote": "Take a Gallon of white Goosberries, nose and wash them; put to them\nas much Water as will cover them almost all over, set them on an hot\nFire, let them boil a Quarter of an Hour, or more, then run it thro'\na Flannel Jelly-Bag; to a Pint of Jelly have ready a Pound and half\nof fine Sugar, sifted thro' an Hair Sieve; set the Jelly over the\nFire, let it just boil up, then shake in the Sugar, stirring it all\nthe while the Sugar is putting in; then set it on the Fire again,\nlet it scald 'till all the Sugar is well melted; then lay a thin\nStrainer in a flat earthen Pan, pour in your Clear-Cake Jelly, and\nturn back the Strainer to take off the Scum; fill it into Pots, and\nset it in the Stove to dry; when it is candy'd on the Top, turn it\nout on Glass; and if your Pots are too big, cut it; and when it is\nvery dry, turn it again, and let it dry on the other Side; twice\nturning is enough.",
-      "imprint": "      MDCCXXXIII.",
-      "source": "Mary Eales, Mrs. Mary Eales's Receipts (London, 1733)",
-      "why": "White gooseberries are boiled, strained through flannel, sweetened with a large weight of fine sugar, skimmed in an earthen pan and dried in a stove before being turned out on glass: a hand-controlled fruit confection.",
-      "learn": "Goosberry clear-cakes were firm jellied fruit sweets, not baked cakes: the jelly was dried until candied, turned onto glass and dried on the other side.",
-      "tooEarly": "A clear fruit jelly set with refined sugar and dried slowly in a stove needs sieves, sugar refining and controlled warming, not a plain boiled fruit preserve.",
-      "tooLate": "The jelly is still strained through flannel, skimmed by hand and dried in pots before factory pectin and refrigerated jelly moulds.",
-      "photo": "photos/round-85.jpg",
-      "visionNote": "CLEAN: only pale green jelly cakes on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props.",
-      "proposedAt": "2026-12-21T05:06:57.625Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 6885 of 105700 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1733 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only pale green jelly cakes on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props."
-        }
-      ]
-    },
-    {
-      "id": "nice-indian-pudding",
-      "dish": "Nice Indian pudding",
-      "decade": 1790,
-      "year": 1796,
-      "yearLabel": "1796",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/12815",
-      "textUrl": "https://www.gutenberg.org/cache/epub/12815/pg12815.txt",
-      "quote": "No. 1. 3 pints scalded milk, 7 spoons fine Indian meal, stir well\ntogether while hot, let stand till cooled; add 7 eggs, half pound\nraisins, 4 ounces butter, spice and sugar, bake one and half hour.\n\nNo. 2. 3 pints scalded milk to one pint meal salted; cool, add 2 eggs,\n4 ounces butter, sugar or molasses and spice q. f. it will require two\nand half hours baking.\n\nNo. 3. Salt a pint meal, wet with one quart milk, sweeten and put into\na strong cloth, brass or bell metal vessel, stone or earthern pot,\nsecure from wet and boil 12 hours.",
-      "imprint": "1796",
-      "source": "Amelia Simmons, American Cookery (1796)",
-      "why": "Scalded milk and fine Indian meal are stirred with eggs, raisins, butter, sugar or molasses, then baked for hours or boiled in a strong cloth: a maize pudding shaped by American ingredients and long hearth cooking.",
-      "learn": "Indian pudding could be baked or boiled for twelve hours; Indian meal means maize, and molasses could supply the sweetness alongside sugar.",
-      "tooEarly": "Maize meal and molasses in a milk pudding depend on American corn and the Atlantic sugar trade, not on an Old World kitchen before those ingredients arrived.",
-      "tooLate": "The meal is still stirred into scalded milk and cooked for hours in a cloth or oven, before packaged cornmeal mixes and quick modern appliances.",
-      "photo": "photos/round-86.jpg",
-      "visionNote": "CLEAN: only a slice of raisin pudding on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props.",
-      "proposedAt": "2026-12-21T05:06:57.625Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 41164 of 99167 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1796 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only a slice of raisin pudding on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props."
-        }
-      ]
-    },
-    {
       "id": "beef-olives",
       "dish": "Beef olives",
       "decade": 1860,
@@ -463,6 +371,38 @@
     }
   ],
   "accepted": [
+    {
+      "id": "nice-indian-pudding",
+      "dish": "Nice Indian pudding",
+      "decade": 1790,
+      "year": 1796,
+      "yearLabel": "1796",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/12815",
+      "quote": "No. 1. 3 pints scalded milk, 7 spoons fine Indian meal, stir well\ntogether while hot, let stand till cooled; add 7 eggs, half pound\nraisins, 4 ounces butter, spice and sugar, bake one and half hour.\n\nNo. 2. 3 pints scalded milk to one pint meal salted; cool, add 2 eggs,\n4 ounces butter, sugar or molasses and spice q. f. it will require two\nand half hours baking.\n\nNo. 3. Salt a pint meal, wet with one quart milk, sweeten and put into\na strong cloth, brass or bell metal vessel, stone or earthern pot,\nsecure from wet and boil 12 hours.",
+      "source": "Amelia Simmons, American Cookery (1796)",
+      "why": "Scalded milk and fine Indian meal are stirred with eggs, raisins, butter, sugar or molasses, then baked for hours or boiled in a strong cloth: a maize pudding shaped by American ingredients and long hearth cooking.",
+      "learn": "Indian pudding could be baked or boiled for twelve hours; Indian meal means maize, and molasses could supply the sweetness alongside sugar.",
+      "tooEarly": "Maize meal and molasses in a milk pudding depend on American corn and the Atlantic sugar trade, not on an Old World kitchen before those ingredients arrived.",
+      "tooLate": "The meal is still stirred into scalded milk and cooked for hours in a cloth or oven, before packaged cornmeal mixes and quick modern appliances.",
+      "photo": "photos/round-86.jpg",
+      "acceptedAt": "2026-12-23T22:31:39.973Z"
+    },
+    {
+      "id": "goosberry-clear-cakes",
+      "dish": "Goosberry clear-cakes",
+      "decade": 1730,
+      "year": 1733,
+      "yearLabel": "1733",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/20735",
+      "quote": "Take a Gallon of white Goosberries, nose and wash them; put to them\nas much Water as will cover them almost all over, set them on an hot\nFire, let them boil a Quarter of an Hour, or more, then run it thro'\na Flannel Jelly-Bag; to a Pint of Jelly have ready a Pound and half\nof fine Sugar, sifted thro' an Hair Sieve; set the Jelly over the\nFire, let it just boil up, then shake in the Sugar, stirring it all\nthe while the Sugar is putting in; then set it on the Fire again,\nlet it scald 'till all the Sugar is well melted; then lay a thin\nStrainer in a flat earthen Pan, pour in your Clear-Cake Jelly, and\nturn back the Strainer to take off the Scum; fill it into Pots, and\nset it in the Stove to dry; when it is candy'd on the Top, turn it\nout on Glass; and if your Pots are too big, cut it; and when it is\nvery dry, turn it again, and let it dry on the other Side; twice\nturning is enough.",
+      "source": "Mary Eales, Mrs. Mary Eales's Receipts (London, 1733)",
+      "why": "White gooseberries are boiled, strained through flannel, sweetened with a large weight of fine sugar, skimmed in an earthen pan and dried in a stove before being turned out on glass: a hand-controlled fruit confection.",
+      "learn": "Goosberry clear-cakes were firm jellied fruit sweets, not baked cakes: the jelly was dried until candied, turned onto glass and dried on the other side.",
+      "tooEarly": "A clear fruit jelly set with refined sugar and dried slowly in a stove needs sieves, sugar refining and controlled warming, not a plain boiled fruit preserve.",
+      "tooLate": "The jelly is still strained through flannel, skimmed by hand and dried in pots before factory pectin and refrigerated jelly moulds.",
+      "photo": "photos/round-85.jpg",
+      "acceptedAt": "2026-12-23T22:25:13.253Z"
+    },
     {
       "id": "gingerbread",
       "dish": "Gingerbread",
