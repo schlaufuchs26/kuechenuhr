@@ -2,144 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "shrewsbury-cakes",
-      "dish": "Shrewsbury cakes",
-      "decade": 1670,
-      "year": 1672,
-      "yearLabel": "1672",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/14377",
-      "textUrl": "https://www.gutenberg.org/cache/epub/14377/pg14377.txt",
-      "quote": "Take four pounds of Flower, two pounds of Butter, one pound and an half\nof fine Sugar, four Eggs, a little beaten Cinamon, a little Rosewater,\nmake a hole in the Flower, and put the Eggs into it when they are\nbeaten, then mix the Butter, Sugar, Cinamon, and Rosewater together, and\nthen mix them with the Eggs and Flower, then make them into thin round\nCakes, and put them into an Oven after the Houshold Bread is drawn; this\nquantity will make three dozen of Cakes.",
-      "imprint": "_West-Smithfield_, 1672.",
-      "source": "Hannah Woolley, The Queen-like Closet or Rich Cabinet, second edition (London, 1672)",
-      "why": "Flour, butter, fine sugar, eggs, cinnamon and rosewater are mixed into thin rounds and baked after the household bread has been drawn: an enriched spiced biscuit dependent on a bread oven and its falling heat.",
-      "learn": "Shrewsbury cakes were thin, sweet, cinnamon-and-rosewater biscuits; the recipe uses the residual heat left after household bread baking and yields three dozen cakes.",
-      "tooEarly": "Refined sugar, cinnamon, rosewater and a butter-rich dough baked in a household bread oven require traded spices and stored fuel, not a simple hearth oatcake.",
-      "tooLate": "The cakes are still mixed by hand and baked in the falling heat after bread, before thermostatic ovens and factory-made biscuits.",
-      "photo": "photos/round-84.jpg",
-      "visionNote": "CLEAN: only thin round biscuits on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props.",
-      "proposedAt": "2026-12-21T05:06:57.625Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 56487 of 360188 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1672 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only thin round biscuits on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props."
-        }
-      ]
-    },
-    {
-      "id": "beef-olives",
-      "dish": "Beef olives",
-      "decade": 1860,
-      "year": 1861,
-      "yearLabel": "1861",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/10136",
-      "textUrl": "https://www.gutenberg.org/cache/epub/10136/pg10136.txt",
-      "quote": "650. INGREDIENTS.--2 lbs. of rump-steak, 1 egg, 1 tablespoonful of\nminced savoury herbs, pepper and salt to taste, 1 pint of stock, No.\n105, 2 or 3 slices of bacon, 2 tablespoonfuls of any store sauce, a\nslight thickening of butter and flour.\n\n_Mode_.--Have the steaks cut rather thin, slightly beat them to make\nthem level, cut them into 6 or 7 pieces, brush over with egg, and\nsprinkle with herbs, which should be very finely minced; season with\npepper and salt, and roll up the pieces tightly, and fasten with a small\nskewer. Put the stock in a stewpan that will exactly hold them, for by\nbeing pressed together, they will keep their shape better; lay in the\nrolls of meat, cover them with the bacon, cut in thin slices, and over\nthat put a piece of paper. Stew them very _gently_ for full 2 hours; for\nthe slower they are done the better. Take them out, remove the skewers,\nthicken the gravy with butter and flour, and flavour with any store\nsauce that may be preferred. Give one boil, pour over the meat, and\nserve.",
-      "imprint": "First Published in a Bound Edition 1861.",
-      "source": "Mrs. Beeton, The Book of Household Management, first bound edition (1861)",
-      "why": "Thin rump steak is brushed with egg, rolled around minced herbs, skewered, covered with bacon and stewed gently in stock before the gravy is thickened with butter and flour: a measured, slow braise rather than a roast.",
-      "learn": "Beef olives are rolled and skewered slices of beef, not olives; slow stewing keeps the rolls together and butter, flour and store sauce finish the gravy.",
-      "tooEarly": "Butcher-cut rump steak, bought stock and store sauce, measured spoonfuls and a covered stewpan point to an organised urban kitchen, not meat turned on an open spit.",
-      "tooLate": "The beef is still beaten, rolled, skewered and stewed for two hours by hand, before electric cookers and ready-prepared sauces.",
-      "photo": "photos/round-87.jpg",
-      "visionNote": "CLEAN: only beef rolls in gravy on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props.",
-      "proposedAt": "2026-12-21T05:06:57.625Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 863628 of 2970100 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1861 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only beef rolls in gravy on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props."
-        }
-      ]
-    },
-    {
-      "id": "polenta-pie",
-      "dish": "Polenta pie",
-      "decade": 1910,
-      "year": 1919,
-      "yearLabel": "1919",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/24407",
-      "textUrl": "https://www.gutenberg.org/cache/epub/24407/pg24407.txt",
-      "quote": "Make a very stiff mush of cornmeal cooked in milk. Salt it well and\nspread out on the bread board in a sheet about one inch thick. When\ncold, cut in little diamonds or squares and place these in a buttered\nbaking dish. Prepare the =Bolognese sauce= according to the following\nrecipe: Chop 1/4 lb. round steak, a slice of pork or bacon, one small\ncarrot 1/4 onion, one large piece celery. Put the meat and vegetables\nover the fire with a piece of butter. When the meat has browned add half\na tablespoon of flour and wet the mixture with hot water or broth,\nallowing it to simmer from half an hour to an hour. It is done when it\nis the consistency of a thick gravy.\n\nMake a smooth white sauce with milk cornstarch and butter. Over a layer\nof the polenta, cut as above and placed in the baking dish sprinkle\nsome grated cheese and a few tablespoons each of the white sauce and the\nmeat sauce. Repeat until the dish is full. Bake until the top is nicely\nbrowned. This dish seems very elaborate, but it is very delicious and a\nmeal in itself.",
-      "imprint": "  COPYRIGHT 1919",
-      "source": "Maria Gentile, The Italian Cook Book (New York, 1919)",
-      "why": "Stiff cornmeal mush is cut into diamonds and layered with grated cheese, a milk-and-cornstarch white sauce and a chopped meat Bolognese sauce, then baked until browned: an assembled casserole built from manufactured ingredients.",
-      "learn": "Polenta pie turns cold cornmeal mush into a layered bake; the cook makes both a meat sauce and a cornstarch-thickened white sauce before browning the top.",
-      "tooEarly": "Cornstarch, grated cheese and a separately prepared Bolognese sauce layered over cut cornmeal mush belong to a kitchen with packaged starches and arranged casseroles, not a simple boiled polenta pot.",
-      "tooLate": "The mush is still spread, cut and layered by hand with two sauces made from scratch, before frozen polenta and prepared sauce shortened the assembly.",
-      "photo": "photos/round-88.jpg",
-      "visionNote": "CLEAN: only a square of layered polenta bake on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props.",
-      "proposedAt": "2026-12-21T05:06:57.625Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 31919 of 190161 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1919 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only a square of layered polenta bake on a plain plate and neutral surface, with no lettering, people, modern appliances, packaged products, or period props."
-        }
-      ]
-    },
-    {
       "id": "rice-cream",
       "dish": "Rice cream",
       "decade": 1650,
@@ -366,6 +228,236 @@
           "name": "photo-clean",
           "ok": true,
           "detail": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "strawberry-tart",
+      "dish": "Tart of straw-berries",
+      "decade": 1650,
+      "year": 1653,
+      "yearLabel": "1653",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/13265",
+      "textUrl": "https://www.gutenberg.org/cache/epub/13265/pg13265.txt",
+      "quote": "Pick and wash your _Straw-Berries_ clean, and put them in the past\none by another, as thick as you can, then take _Sugar, Cinamon_,\nand a little _Ginger_ finely beaten, and well mingled together, cast\nthem upon the _Straw Berries_, and cover them with the lid finely\ncut into Lozenges, and so let them bake a quarter of an houre, then\ntake it out, stewing it with a little _Cinamon_, and _Sugar_, and so\nserve it.",
+      "imprint": "Printed by _M.S._ for _Tho: Fenner_ at the South entrance of\nthe _Royall Exchange_, London, 1653.",
+      "source": "Anonymous, A Book of Fruits and Flowers (London, 1653)",
+      "why": "A pastry case is lined with whole strawberries, dusted with sugar, cinnamon and ginger, lidded with pastry cut into lozenges and baked for a quarter of an hour: a fresh-fruit tart from a mid-seventeenth-century London print.",
+      "learn": "Early English fruit tarts were lidded and spiced: strawberries went under a lozenge-cut pastry lid with cinnamon and ginger, not into an open modern tart.",
+      "tooEarly": "A wheat-flour pastry case baked in an oven with cane sugar, cinnamon and ginger belongs to a kitchen with a baker's oven and imported spice, not to a medieval pottage hearth.",
+      "tooLate": "The fruit is still laid raw in a hand-raised pastry case and baked a quarter of an hour, before commercial jam fillings and stamped tin tart tins.",
+      "photo": "photos/round-94.jpg",
+      "visionNote": "CLEAN: only a lattice-topped strawberry tart on a plain white plate on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props.",
+      "proposedAt": "2026-12-25T11:05:07.659Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 25697 of 98945 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1653 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only a lattice-topped strawberry tart on a plain white plate on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props."
+        }
+      ]
+    },
+    {
+      "id": "scotch-haggis",
+      "dish": "Scotch haggis",
+      "decade": 1770,
+      "year": 1774,
+      "yearLabel": "1774",
+      "sourceUrl": "https://archive.org/details/b30502081_0001",
+      "textUrl": "https://archive.org/download/b30502081_0001/b30502081_0001_djvu.txt",
+      "quote": "mix  in  a  pound  of  flour,  or  oat¬ \nmeal,  roll  it  up,  and  put  it  into  a  calf’s  bag,  and  boil  it  ;  an \nhour  and  half  will  do  it.",
+      "imprint": "mile 9  J.  Ricbardfon ,  T.  Durham ,  R.  Baldwin,  and  J.  Bell ,  1774. ",
+      "source": "Hannah Glasse, The Art of Cookery Made Plain and Easy, new edition (London, 1774)",
+      "why": "Minced lights, heart and suet are bound with oatmeal or flour, seasoned with pepper and salt, stuffed into a calf's bag and boiled for an hour and a half: the classic Scottish haggis printed in a London cookbook's appendix.",
+      "learn": "Haggis is oatmeal and minced offal boiled in a bag; it was already a printed English recipe long before Robert Burns addressed it.",
+      "tooEarly": "A boiled pudding of minced offal and oatmeal in a stomach bag needs a peppered, oatmeal-fed kitchen and long boiling, not a spit-roasted medieval feast.",
+      "tooLate": "The sausage-like pudding is still stuffed by hand into a natural bag and boiled, before factory casings, canned haggis and mincing machines.",
+      "photo": "photos/round-95.jpg",
+      "visionNote": "CLEAN: only a boiled haggis in its casing, cut open, on a plain white plate on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props.",
+      "proposedAt": "2026-12-25T11:05:07.659Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 878578 of 961462 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1774 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only a boiled haggis in its casing, cut open, on a plain white plate on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props."
+        }
+      ]
+    },
+    {
+      "id": "short-cake",
+      "dish": "Short cake",
+      "decade": 1830,
+      "year": 1832,
+      "yearLabel": "1832",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/13493",
+      "textUrl": "https://www.gutenberg.org/cache/epub/13493/pg13493.txt",
+      "quote": "If you have sour milk, or butter-milk, it is well to make it into\nshort cakes for tea. Rub in a very small bit of shortening, or three\ntable-spoonfuls of cream, with the flour; put in a tea-spoonful of\nstrong dissolved pearlash, into your sour milk, and mix your cake\npretty stiff, to bake in the spider, on a few embers.",
+      "imprint": "1832",
+      "source": "Lydia Maria Child, The American Frugal Housewife (Boston, 1832)",
+      "why": "Sour milk or buttermilk is dosed with a spoonful of dissolved pearlash and mixed into a stiff flour cake with a little shortening, then baked on a cast-iron spider: chemical leavening before baking powder.",
+      "learn": "Pearlash was the chemical leavening before baking powder: sour milk and dissolved potash raised short cake baked in a cast-iron spider on the embers.",
+      "tooEarly": "Sour-milk short cake raised with dissolved pearlash and baked in a cast-iron spider needs refined potash and American wheat flour, not a yeast-only bakery.",
+      "tooLate": "The cake is still mixed by hand with a little shortening and baked on embers, before baking powder tins and packaged cake mix.",
+      "photo": "photos/round-96.jpg",
+      "visionNote": "CLEAN: only a split shortcake with butter on a plain white plate on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props.",
+      "proposedAt": "2026-12-25T11:05:07.659Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 139758 of 263440 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1832 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only a split shortcake with butter on a plain white plate on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props."
+        }
+      ]
+    },
+    {
+      "id": "angel-food-cake",
+      "dish": "Angel food",
+      "decade": 1880,
+      "year": 1886,
+      "yearLabel": "1886",
+      "sourceUrl": "https://archive.org/details/mrsrorersphilade00rorerich",
+      "textUrl": "https://archive.org/download/mrsrorersphilade00rorerich/mrsrorersphilade00rorerich_djvu.txt",
+      "quote": "Put  the  cream  of  tartar  into  the  sifted  flour,  and  sift  it  five \ntimes.  Sift  the  sugar.  Beat  the  whites  of  the  eggs  to  a \nvery  stiff  froth,  add  the  sugar,  and  mix  carefully ;  then  add \nthe  flour  gradually,  stirring  all  the  while,  and,  last,  the \nflavoring.  Turn  quickly  into  an  ungreased  pan,  and  bake \nin  a  moderate  oven  (say,  260°  Fahr.)  for  forty-five  minutes. \nTake  from  the  oven,  turn  the  pan  upside  down  on  a  rest, \nand  let  it  stand  until  the  cake  falls  out.",
+      "imprint": "Copyright  1886  by  MRS  S   T  RORER",
+      "source": "Sarah Tyson Rorer, Mrs. Rorer's Philadelphia Cook Book (Philadelphia, 1886)",
+      "why": "Eleven egg whites are beaten to a stiff froth with cream of tartar, sifted flour and sugar folded in, and the cake baked in an ungreased pan at a measured 260 degrees Fahrenheit, then cooled upside down on a tube.",
+      "learn": "Angel food cake is a pure egg-white foam stabilized with cream of tartar and baked in an ungreased tube pan; turning it upside down keeps it from collapsing.",
+      "tooEarly": "A pure egg-white foam set with cream of tartar and baked at a measured oven temperature needs an oven thermometer and a tube pan, not a wood-fired brick oven.",
+      "tooLate": "The cake is still built from hand-beaten egg whites and sifted flour, before electric mixers and boxed angel food cake mix.",
+      "photo": "photos/round-97.jpg",
+      "visionNote": "CLEAN: only a ring-shaped angel food cake with a slice cut, on a plain white plate on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props.",
+      "proposedAt": "2026-12-25T11:05:07.659Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 699661 of 842667 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1886 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only a ring-shaped angel food cake with a slice cut, on a plain white plate on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props."
+        }
+      ]
+    },
+    {
+      "id": "peanut-banana-sandwich",
+      "dish": "Peanut and banana sandwich",
+      "decade": 1900,
+      "year": 1909,
+      "yearLabel": "1909",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/75893",
+      "textUrl": "https://www.gutenberg.org/cache/epub/75893/pg75893.txt",
+      "quote": "Between thin slices of lightly buttered white bread place a crisp\nlettuce leaf that has been dipped in mayonnaise dressing; on this place\nslices of banana and sprinkle with ground peanuts.",
+      "imprint": "1909",
+      "source": "Eva Greene Fuller, The Up-to-Date Sandwich Book (Chicago, 1909)",
+      "why": "Thin buttered white bread is filled with a mayonnaise-dipped lettuce leaf, slices of banana and ground roasted peanuts: a tea sandwich from a Chicago book of four hundred sandwich recipes.",
+      "learn": "The banana and peanut sandwich is older than peanut butter sandwiches: the printed version layers banana slices, lettuce and chopped roasted peanuts.",
+      "tooEarly": "A sandwich of soft white bread with mayonnaise, banana slices and chopped roasted peanuts needs cheap imported bananas and commercial mayonnaise, not a bread-and-cheese farm lunch.",
+      "tooLate": "The sandwich is still built by hand from fresh banana and chopped roasted peanuts, before packaged sandwich loaves and factory sandwich spreads.",
+      "photo": "photos/round-98.jpg",
+      "visionNote": "CLEAN: only a sandwich of white bread, lettuce, banana and chopped peanuts on a plain white plate on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props.",
+      "proposedAt": "2026-12-25T11:05:07.659Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 87326 of 144359 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1909 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only a sandwich of white bread, lettuce, banana and chopped peanuts on a plain white plate on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props."
         }
       ]
     }
@@ -897,6 +989,42 @@
     }
   ],
   "rejected": [
+    {
+      "id": "shrewsbury-cakes",
+      "dish": "Shrewsbury cakes",
+      "decade": 1670,
+      "year": 1672,
+      "source": "Hannah Woolley, The Queen-like Closet or Rich Cabinet, second edition (London, 1672)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/14377",
+      "photo": "photos/round-84.jpg",
+      "quote": "Take four pounds of Flower, two pounds of Butter, one pound and an half\nof fine Sugar, four Eggs, a little beaten Cinamon, a little Rosewater,\nmake a hole in the Flower, and put the Eggs into it when they are\nbeaten, then mix the Butter, Sugar, Cinamon, and Rosewater together, and\nthen mix them with the Eggs and Flower, then make them into thin round\nCakes, and put them into an Oven after the Houshold Bread is drawn; this\nquantity will make three dozen of Cakes.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-25T10:54:18.851Z"
+    },
+    {
+      "id": "beef-olives",
+      "dish": "Beef olives",
+      "decade": 1860,
+      "year": 1861,
+      "source": "Mrs. Beeton, The Book of Household Management, first bound edition (1861)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10136",
+      "photo": "photos/round-87.jpg",
+      "quote": "650. INGREDIENTS.--2 lbs. of rump-steak, 1 egg, 1 tablespoonful of\nminced savoury herbs, pepper and salt to taste, 1 pint of stock, No.\n105, 2 or 3 slices of bacon, 2 tablespoonfuls of any store sauce, a\nslight thickening of butter and flour.\n\n_Mode_.--Have the steaks cut rather thin, slightly beat them to make\nthem level, cut them into 6 or 7 pieces, brush over with egg, and\nsprinkle with herbs, which should be very finely minced; season with\npepper and salt, and roll up the pieces tightly, and fasten with a small\nskewer. Put the stock in a stewpan that will exactly hold them, for by\nbeing pressed together, they will keep their shape better; lay in the\nrolls of meat, cover them with the bacon, cut in thin slices, and over\nthat put a piece of paper. Stew them very _gently_ for full 2 hours; for\nthe slower they are done the better. Take them out, remove the skewers,\nthicken the gravy with butter and flour, and flavour with any store\nsauce that may be preferred. Give one boil, pour over the meat, and\nserve.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-25T10:54:18.851Z"
+    },
+    {
+      "id": "polenta-pie",
+      "dish": "Polenta pie",
+      "decade": 1910,
+      "year": 1919,
+      "source": "Maria Gentile, The Italian Cook Book (New York, 1919)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/24407",
+      "photo": "photos/round-88.jpg",
+      "quote": "Make a very stiff mush of cornmeal cooked in milk. Salt it well and\nspread out on the bread board in a sheet about one inch thick. When\ncold, cut in little diamonds or squares and place these in a buttered\nbaking dish. Prepare the =Bolognese sauce= according to the following\nrecipe: Chop 1/4 lb. round steak, a slice of pork or bacon, one small\ncarrot 1/4 onion, one large piece celery. Put the meat and vegetables\nover the fire with a piece of butter. When the meat has browned add half\na tablespoon of flour and wet the mixture with hot water or broth,\nallowing it to simmer from half an hour to an hour. It is done when it\nis the consistency of a thick gravy.\n\nMake a smooth white sauce with milk cornstarch and butter. Over a layer\nof the polenta, cut as above and placed in the baking dish sprinkle\nsome grated cheese and a few tablespoons each of the white sauce and the\nmeat sauce. Repeat until the dish is full. Bake until the top is nicely\nbrowned. This dish seems very elaborate, but it is very delicious and a\nmeal in itself.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-25T10:54:18.851Z"
+    },
     {
       "id": "banbury-cake",
       "dish": "Banbury cake",
