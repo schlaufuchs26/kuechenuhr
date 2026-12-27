@@ -2,236 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "rice-cream",
-      "dish": "Rice cream",
-      "decade": 1650,
-      "year": 1658,
-      "yearLabel": "1658",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/10520",
-      "textUrl": "https://www.gutenberg.org/cache/epub/10520/pg10520.txt",
-      "quote": "Take a quart of Cream, two good handfuls of Rice-flower, a quarter of a\npound of Sugar and flower beaten very small, mingle your Sugar and\nflower together, put it into your Cream, take the yolk of an Egg, beat\nit with a spoonfull or two of Rose-water, then put it to the Cream, and\nstir all these together, and set it over a quick fire, keeping it\ncontinually stirring till it be as thick as water-pap.",
-      "imprint": "Printed by _E.B._ for _Nath. Brook_, at the Angel in _Cornhill_, 1658.",
-      "source": "W. M., The Compleat Cook (London, 1658)",
-      "why": "Cream is thickened with rice-flower, sugar, egg yolk and rose-water, then stirred over a quick fire until it reaches the consistency of water-pap: a sweet dish built on traded rice and sugar and constant hand stirring.",
-      "learn": "Rice-flower was rice ground fine and used to thicken a sweet cream; water-pap names the thin, smooth consistency the cook was aiming for.",
-      "tooEarly": "Rice-flower, refined sugar and rose-water are bought ingredients, and the cream is stirred over a quick fire until thick, not a grain boiled simply in water.",
-      "tooLate": "The cook beats the yolk with a spoon and stirs the cream continually by hand over a fire, before packet cornflour and thermostatic cookers.",
-      "photo": "photos/round-89.jpg",
-      "visionNote": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
-      "proposedAt": "2026-12-23T02:13:10.769Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 10746 of 165980 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1658 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "marrow-tarts",
-      "dish": "Marrow tarts",
-      "decade": 1760,
-      "year": 1764,
-      "yearLabel": "1764",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/10072",
-      "textUrl": "https://www.gutenberg.org/cache/epub/10072/pg10072.txt",
-      "quote": "To a quart of cream put the yolks of twelve eggs, half a pound of\nsugar, some beaten mace and cinnamon, a little salt and some sack, set\nit on the fire with half a pound of biskets, as much marrow, a little\norange-peel and lemon-peel; stir it on the fire till it becomes thick,\nand when it is cold put it into a dish with puff-paste, then bake it\ngently in a slow oven.",
-      "imprint": "1764.",
-      "source": "Elizabeth Moxon, English Housewifry (1764)",
-      "why": "A filling of cream, egg yolks, sugar, sack, biskets and marrow is seasoned with mace, cinnamon and citrus peel, thickened over the fire and baked in puff-paste: a sweet tart using animal marrow and traded spices.",
-      "learn": "Marrow here means animal marrow, and it was sweetened with sugar and sack and baked in puff-paste rather than served only as a savoury cooking fat.",
-      "tooEarly": "A filling of cream, egg yolks, sugar, sack, biskets and marrow baked in puff-paste belongs to a kitchen with refined sugar, wine and laminated pastry, not a simple hearth cake.",
-      "tooLate": "The filling is stirred over the fire until thick and baked gently in a slow oven, before thermostatic ovens and commercial pastry shells.",
-      "photo": "photos/round-90.jpg",
-      "visionNote": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
-      "proposedAt": "2026-12-23T02:13:10.769Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 107880 of 344705 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1764 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "petit-patties-chicken-ham",
-      "dish": "Petit patties of chicken and ham",
-      "decade": 1800,
-      "year": 1802,
-      "yearLabel": "1802",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/41352",
-      "textUrl": "https://www.gutenberg.org/cache/epub/41352/pg41352.txt",
-      "quote": "SHEET the pans with puff paste, and put a bit of crumb of bread the\nbigness of a dice in each; then cover them with more paste, trim round\nthe pan, wash the tops of the paste with egg, and bake the patties of a\nlight colour. When they are to be served up take out the bread, have\nready the white meat of dressed fowl, lean ham, an eschallot chopped\nfine, a spoonful of consumé of veal, a little cream, flour, salt,\ncayenne, and lemon juice, a small quantity of each. Mix all the\ningredients together over a fire, boil them for five minutes, fill the\npatties with it, and serve them up very hot.",
-      "imprint": "    1802.",
-      "source": "John Mollard, The Art of Cookery Made Easy and Refined, second edition (London, 1802)",
-      "why": "Puff-paste cases are baked around crumbs, then filled with chicken, lean ham, eschallot, veal consumé, cream, flour, cayenne and lemon juice boiled together: several prepared components assembled by a professional cook.",
-      "learn": "A patty was a hollow puff-pastry case, not a flat pie; the crumb baked inside was removed before the hot chicken, ham and veal-stock filling went in.",
-      "tooEarly": "The recipe assumes puff paste, dressed fowl, lean ham and a spoonful of reduced veal consumé, several prepared components assembled in a professional kitchen rather than a single pot over the hearth.",
-      "tooLate": "The pans are lined and trimmed by hand, the tops washed with egg and the filling boiled over a fire, before gas ranges, food processors and factory-made pastry cases.",
-      "photo": "photos/round-91.jpg",
-      "visionNote": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
-      "proposedAt": "2026-12-23T02:13:10.769Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 94323 of 295571 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1802 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "french-coffee",
-      "dish": "French coffee",
-      "decade": 1840,
-      "year": 1840,
-      "yearLabel": "1840",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/9624",
-      "textUrl": "https://www.gutenberg.org/cache/epub/9624/pg9624.txt",
-      "quote": "To make coffee without boiling, you must have a biggin, the best\nsort of which is what in France is called a Grecque. They are to\nbe had of various sizes and prices at the tin stores. Coffee made\nin this manner is much less troublesome than when boiled, and\nrequires no white of egg or isinglass to clear it. The coffee\nshould be freshly roasted and ground. Allow two cupfuls of ground\ncoffee to sis cupfuls of boiling water. Having first scalded the\nbiggin, (which should have strainers of perforated tin, and not of\nlinen,) put in the coffee, and pour on the water, which should be\nboiling hard at the time. Shut down the lid, place the pot near\nthe fire, and the coffee will be ready as soon as it has all\ndrained through the coarse and fine strainers into the receiver\nbelow the spout. Scald your china or silver pot, and pour the\ncoffee into it. But it is best to have a biggin in the form of an\nurn, in which the coffee can both be made and brought to table.",
-      "imprint": "1840.",
-      "source": "Eliza Leslie, Directions for Cookery, in Its Various Branches, tenth edition (1840)",
-      "why": "Freshly roasted and ground coffee is scalded into a biggin or Grecque with perforated tin strainers and drained into a receiver, without boiling or clearing it with egg white or isinglass: filter coffee made with specialised equipment.",
-      "learn": "A biggin was a lidded filter coffee pot with coarse and fine strainers and a receiver below the spout; French coffee meant filtered coffee rather than coffee boiled in a pot.",
-      "tooEarly": "A biggin with perforated tin strainers and a separate receiver is specialised purchased equipment for filtering coffee, not a pot suspended over the hearth.",
-      "tooLate": "The coffee is roasted and ground fresh, then drained by hand near the fire, before electric grinders, paper filters and automatic drip machines.",
-      "photo": "photos/round-92.jpg",
-      "visionNote": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
-      "proposedAt": "2026-12-23T02:13:10.769Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 596759 of 736854 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1840 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "chocolate-mousse",
-      "dish": "Chocolate mousse",
-      "decade": 1900,
-      "year": 1909,
-      "yearLabel": "1909",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/13177",
-      "textUrl": "https://www.gutenberg.org/cache/epub/13177/pg13177.txt",
-      "quote": "Put a three-quart mould in a wooden pail, first lining the bottom with\nfine ice and a thin layer of coarse salt. Pack the space between the\nmould and the pail solidly with fine ice and coarse salt, using two\nquarts of salt and ice enough to fill the space. Whip one quart of\ncream, and drain it in a sieve. Whip again all the cream that drains\nthrough. Put in a small pan one ounce of Walter Baker & Co.'s Premium\nNo. 1 Chocolate, three tablespoonfuls of sugar and one of boiling water,\nand stir over a hot fire until smooth and glossy. Add three\ntablespoonfuls of cream. Sprinkle a cupful of powdered sugar over the\nwhipped cream. Pour the chocolate in a thin stream into the cream, and\nstir gently until well mixed. Wipe out the chilled mould, and turn the\ncream into it. Cover, and then place a little ice lightly on top. Wet a\npiece of carpet in water, and cover the top of the pail. Set away for\nthree or four hours; then take the mould from the ice, dip it in cold\nwater, wipe, and then turn the mousse out on a flat dish.",
-      "imprint": "1909",
-      "source": "Maria Parloa and Janet McKenzie Hill, Chocolate and Cocoa Recipes and Home Made Candy Recipes (Walter Baker & Co., 1909)",
-      "why": "Whipped cream and shaved branded eating chocolate are set in a mould packed with fine ice and coarse salt, covered with a wet carpet and chilled for hours: commercial chocolate and icehouse cold rather than mechanical refrigeration.",
-      "learn": "Early mousse was chilled around the mould with an ice-and-salt mixture, not in a refrigerator; a wet carpet slowed warming while it stood.",
-      "tooEarly": "Manufactured eating chocolate, whipped cream and a mould packed with ice and coarse salt require a commercial chocolate supply and stored ice, not a hearth-only kitchen.",
-      "tooLate": "The cream is whipped by hand and the mould is packed in ice under a wet carpet, before electric mixers and mechanical refrigeration.",
-      "photo": "photos/round-93.jpg",
-      "visionNote": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop.",
-      "proposedAt": "2026-12-23T02:13:10.769Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 32617 of 158444 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1909 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only the dish on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product, and no period prop."
-        }
-      ]
-    },
-    {
       "id": "strawberry-tart",
       "dish": "Tart of straw-berries",
       "decade": 1650,
@@ -458,6 +228,236 @@
           "name": "photo-clean",
           "ok": true,
           "detail": "CLEAN: only a sandwich of white bread, lettuce, banana and chopped peanuts on a plain white plate on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props."
+        }
+      ]
+    },
+    {
+      "id": "hartichoaks",
+      "dish": "A dish of hartichoaks",
+      "decade": 1650,
+      "year": 1658,
+      "yearLabel": "1658",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10520",
+      "textUrl": "https://www.gutenberg.org/cache/epub/10520/pg10520.txt",
+      "quote": "Take and boyle them in the Beef-pot, when they are tender sodden, take\r\noff the tops, leaving the bottoms with some round about them, then put\r\nthem into a Dish, put some fair water to them, two or three spoonfuls of\r\nSack, a spoonfull of Sugar, and so let them boyle upon the Coales, still\r\npouring on the Liquor to give it a good tast, when they have boyled\r\nhalfe an hour take the Liquor from them, and make ready some Cream\r\nboyled and thickned with the yolk of an Egge or two, whole Mace, Salt,\r\nand Sugar with some lumps of marrow, boyle it in the Cream, when it is\r\nboyled put a good piece of sweet butter into it, and toast some toasts,\r\nand lay them under your Hartichoaks, and poure your Cream, and butter on\r\nthem, Garnish it, &c.",
+      "imprint": "Printed by _E.B._ for _Nath. Brook_, at the Angel in _Cornhill_, 1658.",
+      "source": "W. M., The Compleat Cook (London, 1658)",
+      "why": "Artichoke bottoms are boiled in the beef pot, then simmered in sack and sugar and laid on toast under a cream thickened with egg yolk, whole mace and lumps of marrow: a sweet-savoury made dish from the Stuart kitchen, when artichokes were a prized garden crop and sack a cellar wine.",
+      "learn": "Artichokes were a luxury vegetable in Stuart England and were served as a made dish: bottoms stewed in sack and sugar, laid on toast and covered with a cream of egg yolk, mace and marrow.",
+      "tooEarly": "Artichoke bottoms stewed with sack and sugar and covered with a cream of egg yolk, mace and marrow belong to a kitchen with a beef pot, a spice cupboard and imported sherry, not to a medieval pottage hearth.",
+      "tooLate": "The artichokes are boiled, trimmed and stewed by hand and the cream is thickened with egg yolk, before canned artichoke hearts, cornflour thickeners and the gas range.",
+      "photo": "photos/round-99.jpg",
+      "visionNote": "CLEAN: only cooked artichoke hearts in a pale cream sauce on a slice of toast on a plain white plate over a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props.",
+      "proposedAt": "2026-12-27T02:17:06.185Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 55306 of 165980 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1658 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only cooked artichoke hearts in a pale cream sauce on a slice of toast on a plain white plate over a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props."
+        }
+      ]
+    },
+    {
+      "id": "burnt-cream",
+      "dish": "Burnt cream",
+      "decade": 1760,
+      "year": 1764,
+      "yearLabel": "1764",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10072",
+      "textUrl": "https://www.gutenberg.org/cache/epub/10072/pg10072.txt",
+      "quote": "Boil a stick of cinnamon in a pint of cream, four eggs well beat,\r\nleaving out two whites, boil the cream and thicken it with the eggs as\r\nfor a custard; then put it in your dish, and put over it half a pound\r\nof loaf sugar beat and searc'd; heat a fire-shovel red-hot, and hold it\r\nover the top till the sugar be brown. So serve it up.",
+      "imprint": "1764.",
+      "source": "Elizabeth Moxon, English Housewifry (1764)",
+      "why": "Cream is boiled with a stick of cinnamon, thickened with eggs and set in a dish, then covered with sifted loaf sugar and browned with a red-hot fire-shovel held over it: the eighteenth-century ancestor of crème brûlée, made without a blowtorch or a water bath.",
+      "learn": "Burnt cream was browned with a red-hot fire-shovel, the salamander iron; the crackling sugar crust came before the modern blowtorch and the name crème brûlée.",
+      "tooEarly": "A set custard of cream and eggs under a layer of loaf sugar browned with a red-hot iron belongs to a Georgian kitchen with a coal fire and a salamander, not to a medieval hearth.",
+      "tooLate": "The custard is thickened with egg and the sugar is browned by a shovel of hot coals held over the dish, before the blowtorch, the water bath and the vanilla custard.",
+      "photo": "photos/round-100.jpg",
+      "visionNote": "CLEAN: only a shallow white dish of custard with a caramelised brown sugar crust on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props.",
+      "proposedAt": "2026-12-27T02:17:06.185Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 291287 of 344705 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1764 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only a shallow white dish of custard with a caramelised brown sugar crust on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props."
+        }
+      ]
+    },
+    {
+      "id": "beef-alamode",
+      "dish": "Beef alamode",
+      "decade": 1800,
+      "year": 1807,
+      "yearLabel": "1807",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/69519",
+      "textUrl": "https://www.gutenberg.org/cache/epub/69519/pg69519.txt",
+      "quote": "some fat bacon, but quite free from yellow. Let each bit be near\r\nan inch thick, and dip them in vinegar, and then in a seasoning ready\r\nprepared of salt, black and Jamaica peppers and a clove in finest\r\npowder, with parsley, chives, thyme, savory and knotted marjorum, shred\r\nas small as possible, and well mixed. With a sharp knife make holes deep\r\nenough to let in the larding; then rub the beef over with the seasoning,\r\nand bind it up tight with tape. Set it in a well tinned pot over a fire\r\nor rather stove. Three or four onions must be fried brown and put to the\r\nbeef, with two or three carrots, one turnip, and a head or two of\r\ncelery, and a small quantity of water. Let it simmer gently ten or\r\ntwelve hours, or till extremely tender, turning the meat twice.",
+      "imprint": "1807.",
+      "source": "Maria Eliza Rundell, New System of Domestic Cookery (Boston, 1807)",
+      "why": "A thick flank of beef is larded with fat bacon, rubbed with salt, black pepper, Jamaica pepper, clove and sweet herbs, bound with tape and simmered ten or twelve hours with onions, carrots, turnip and celery, then finished with port: an English braise in an American edition of Rundell's household book.",
+      "learn": "Beef à la mode is a larded, herb-spiced braise finished with port; 'à la mode' means dressed in the current fashion, not served with ice cream.",
+      "tooEarly": "A larded beef braise with Jamaica pepper, clove, port wine and a long turn over a stove belongs to a Georgian kitchen with a tin-lined pot and West Indian spice, not to a medieval spit.",
+      "tooLate": "The joint is larded by hand with bacon, tied with tape and simmered for half a day in a well-tinned pot, before the gas oven, the meat thermometer and the pressure cooker.",
+      "photo": "photos/round-101.jpg",
+      "visionNote": "CLEAN: slices of braised beef in gravy with carrots, turnip and celery on a plain white plate on a neutral linen surface, with a plain fork and spoon beside it and no lettering, people, modern appliances, packaged products, or period props.",
+      "proposedAt": "2026-12-27T02:17:06.185Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 67013 of 445000 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1807 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: slices of braised beef in gravy with carrots, turnip and celery on a plain white plate on a neutral linen surface, with a plain fork and spoon beside it and no lettering, people, modern appliances, packaged products, or period props."
+        }
+      ]
+    },
+    {
+      "id": "columbus-eggs",
+      "dish": "Columbus eggs",
+      "decade": 1850,
+      "year": 1850,
+      "yearLabel": "1850",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/42154",
+      "textUrl": "https://www.gutenberg.org/cache/epub/42154/pg42154.txt",
+      "quote": "Take twelve hard-boiled eggs. Peel off the shells, and\r\ncut the eggs into equal halves; cutting off also a little piece from\r\neach of the ends to enable them to stand alone, in the form of cups.\r\nChop the yolks, and with them mix cold ham or smoked tongue, minced as\r\nfinely as possible. Moisten the mixture with cream, (or a little fresh\r\nbutter,) and season it with powdered mace or nutmeg. Fill with it the\r\ncups or empty whites of the eggs, (being careful not to break them;)\r\npressing the mixture down, and smoothing it nicely. Arrange them on a\r\ndish; putting two halves close together, and standing them upright, so\r\nas to look like whole eggs.",
+      "imprint": "PHILADELPHIA:\r\n  A. HART, LATE CAREY & HART\r\n  1850.",
+      "source": "Eliza Leslie, Miss Leslie's Lady's New Receipt-Book, 3rd edition (Philadelphia, 1850)",
+      "why": "Hard-boiled eggs are halved, their yolks chopped with cold ham or smoked tongue, moistened with cream or butter, seasoned with mace or nutmeg and packed back into the whites, which stand upright in pairs to look like whole eggs: a cold supper dish from an American household book.",
+      "learn": "Stuffed eggs were called Columbus eggs in Eliza Leslie's book: the filling was minced ham or tongue bound with cream, before mayonnaise became the usual binder.",
+      "tooEarly": "Hard-boiled eggs stuffed with chopped ham and smoked tongue, moistened with cream and spiced with mace belong to a household with a cured-meat larder and a nutmeg grater, not to a Tudor banquet.",
+      "tooLate": "The eggs are boiled, halved and refilled by hand and the filling is bound with cream, before commercial mayonnaise, piping bags and refrigerated deli trays.",
+      "photo": "photos/round-102.jpg",
+      "visionNote": "CLEAN: only halved hard-boiled eggs filled with a pale minced ham mixture on a plain white plate on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props.",
+      "proposedAt": "2026-12-27T02:17:06.185Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 150026 of 903835 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1850 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only halved hard-boiled eggs filled with a pale minced ham mixture on a plain white plate on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props."
+        }
+      ]
+    },
+    {
+      "id": "hamburg-steaks",
+      "dish": "Hamburg steaks",
+      "decade": 1900,
+      "year": 1901,
+      "yearLabel": "1901",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/34822",
+      "textUrl": "https://www.gutenberg.org/cache/epub/34822/pg34822.txt",
+      "quote": "Chop one pound of lean raw meat very fine, remove all the fiber\r\npossible. To the mince add\r\n\r\n  1/2 tablespoonful of onion juice.\r\n  1/2 teaspoonful salt.\r\n  1/4 teaspoonful pepper.\r\n  Dash of nutmeg.\r\n  1 egg.\r\n\r\nForm it into small balls, and flatten; dredge them with flour, and saute\r\nthem in butter. Place them on a hot dish, and spread with maitre d'hotel\r\nbutter; or make a thick brown sauce by adding a tablespoonful of flour\r\nto the butter used in the saute pan. Let it brown; then add slowly a\r\nlittle soup stock. Season with salt and pepper, and lemon juice, or\r\nWorcestershire sauce. Drop a teaspoonful of sauce on each cake without\r\nspreading it. Garnish with water-cresses.",
+      "imprint": "NEW YORK\r\n  THE CENTURY CO.\r\n  1901",
+      "source": "Mary Ronald, The Century Cook Book (New York, 1901)",
+      "why": "Lean beef is chopped fine, bound with egg and seasoned with onion juice, salt, pepper and nutmeg, formed into small flat cakes, floured and sautéed in butter, then served with maître d'hôtel butter or a brown sauce sharpened with Worcestershire: the American Hamburg steak of hotel and home kitchens just before the bun.",
+      "learn": "Hamburg steak was a minced-beef cake served on a plate with sauce; the hamburger sandwich came later, when the patty was put between bread.",
+      "tooEarly": "A minced beef cake bound with egg and seasoned with onion juice, sautéed in butter and served with a spoonful of sauce belongs to a city hotel kitchen with a gas range and beef from the block, not to a colonial hearth.",
+      "tooLate": "The meat is chopped by hand and the cake is served bare on a plate under a spoonful of sauce, before the chain lunch counter, the sliced bun and the frozen patty.",
+      "photo": "photos/round-103.jpg",
+      "visionNote": "CLEAN: only two browned minced-beef patties with a little brown sauce and watercress on a plain white plate on a neutral linen surface, with no bun, lettering, people, modern appliances, packaged products, or period props.",
+      "proposedAt": "2026-12-27T02:17:06.185Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 250632 of 1053504 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1901 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: only two browned minced-beef patties with a little brown sauce and watercress on a plain white plate on a neutral linen surface, with no bun, lettering, people, modern appliances, packaged products, or period props."
         }
       ]
     }
@@ -989,6 +989,66 @@
     }
   ],
   "rejected": [
+    {
+      "id": "rice-cream",
+      "dish": "Rice cream",
+      "decade": 1650,
+      "year": 1658,
+      "source": "W. M., The Compleat Cook (London, 1658)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10520",
+      "photo": "photos/round-89.jpg",
+      "quote": "Take a quart of Cream, two good handfuls of Rice-flower, a quarter of a\npound of Sugar and flower beaten very small, mingle your Sugar and\nflower together, put it into your Cream, take the yolk of an Egg, beat\nit with a spoonfull or two of Rose-water, then put it to the Cream, and\nstir all these together, and set it over a quick fire, keeping it\ncontinually stirring till it be as thick as water-pap.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-27T02:10:06.728Z"
+    },
+    {
+      "id": "marrow-tarts",
+      "dish": "Marrow tarts",
+      "decade": 1760,
+      "year": 1764,
+      "source": "Elizabeth Moxon, English Housewifry (1764)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10072",
+      "photo": "photos/round-90.jpg",
+      "quote": "To a quart of cream put the yolks of twelve eggs, half a pound of\nsugar, some beaten mace and cinnamon, a little salt and some sack, set\nit on the fire with half a pound of biskets, as much marrow, a little\norange-peel and lemon-peel; stir it on the fire till it becomes thick,\nand when it is cold put it into a dish with puff-paste, then bake it\ngently in a slow oven.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-27T02:10:06.728Z"
+    },
+    {
+      "id": "petit-patties-chicken-ham",
+      "dish": "Petit patties of chicken and ham",
+      "decade": 1800,
+      "year": 1802,
+      "source": "John Mollard, The Art of Cookery Made Easy and Refined, second edition (London, 1802)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/41352",
+      "photo": "photos/round-91.jpg",
+      "quote": "SHEET the pans with puff paste, and put a bit of crumb of bread the\nbigness of a dice in each; then cover them with more paste, trim round\nthe pan, wash the tops of the paste with egg, and bake the patties of a\nlight colour. When they are to be served up take out the bread, have\nready the white meat of dressed fowl, lean ham, an eschallot chopped\nfine, a spoonful of consumé of veal, a little cream, flour, salt,\ncayenne, and lemon juice, a small quantity of each. Mix all the\ningredients together over a fire, boil them for five minutes, fill the\npatties with it, and serve them up very hot.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-27T02:10:06.728Z"
+    },
+    {
+      "id": "french-coffee",
+      "dish": "French coffee",
+      "decade": 1840,
+      "year": 1840,
+      "source": "Eliza Leslie, Directions for Cookery, in Its Various Branches, tenth edition (1840)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/9624",
+      "photo": "photos/round-92.jpg",
+      "quote": "To make coffee without boiling, you must have a biggin, the best\nsort of which is what in France is called a Grecque. They are to\nbe had of various sizes and prices at the tin stores. Coffee made\nin this manner is much less troublesome than when boiled, and\nrequires no white of egg or isinglass to clear it. The coffee\nshould be freshly roasted and ground. Allow two cupfuls of ground\ncoffee to sis cupfuls of boiling water. Having first scalded the\nbiggin, (which should have strainers of perforated tin, and not of\nlinen,) put in the coffee, and pour on the water, which should be\nboiling hard at the time. Shut down the lid, place the pot near\nthe fire, and the coffee will be ready as soon as it has all\ndrained through the coarse and fine strainers into the receiver\nbelow the spout. Scald your china or silver pot, and pour the\ncoffee into it. But it is best to have a biggin in the form of an\nurn, in which the coffee can both be made and brought to table.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-27T02:10:06.728Z"
+    },
+    {
+      "id": "chocolate-mousse",
+      "dish": "Chocolate mousse",
+      "decade": 1900,
+      "year": 1909,
+      "source": "Maria Parloa and Janet McKenzie Hill, Chocolate and Cocoa Recipes and Home Made Candy Recipes (Walter Baker & Co., 1909)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/13177",
+      "photo": "photos/round-93.jpg",
+      "quote": "Put a three-quart mould in a wooden pail, first lining the bottom with\nfine ice and a thin layer of coarse salt. Pack the space between the\nmould and the pail solidly with fine ice and coarse salt, using two\nquarts of salt and ice enough to fill the space. Whip one quart of\ncream, and drain it in a sieve. Whip again all the cream that drains\nthrough. Put in a small pan one ounce of Walter Baker & Co.'s Premium\nNo. 1 Chocolate, three tablespoonfuls of sugar and one of boiling water,\nand stir over a hot fire until smooth and glossy. Add three\ntablespoonfuls of cream. Sprinkle a cupful of powdered sugar over the\nwhipped cream. Pour the chocolate in a thin stream into the cream, and\nstir gently until well mixed. Wipe out the chilled mould, and turn the\ncream into it. Cover, and then place a little ice lightly on top. Wet a\npiece of carpet in water, and cover the top of the pail. Set away for\nthree or four hours; then take the mould from the ice, dip it in cold\nwater, wipe, and then turn the mousse out on a flat dish.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-27T02:10:06.728Z"
+    },
     {
       "id": "shrewsbury-cakes",
       "dish": "Shrewsbury cakes",
