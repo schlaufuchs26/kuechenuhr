@@ -2,236 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "hartichoaks",
-      "dish": "A dish of hartichoaks",
-      "decade": 1650,
-      "year": 1658,
-      "yearLabel": "1658",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/10520",
-      "textUrl": "https://www.gutenberg.org/cache/epub/10520/pg10520.txt",
-      "quote": "Take and boyle them in the Beef-pot, when they are tender sodden, take\r\noff the tops, leaving the bottoms with some round about them, then put\r\nthem into a Dish, put some fair water to them, two or three spoonfuls of\r\nSack, a spoonfull of Sugar, and so let them boyle upon the Coales, still\r\npouring on the Liquor to give it a good tast, when they have boyled\r\nhalfe an hour take the Liquor from them, and make ready some Cream\r\nboyled and thickned with the yolk of an Egge or two, whole Mace, Salt,\r\nand Sugar with some lumps of marrow, boyle it in the Cream, when it is\r\nboyled put a good piece of sweet butter into it, and toast some toasts,\r\nand lay them under your Hartichoaks, and poure your Cream, and butter on\r\nthem, Garnish it, &c.",
-      "imprint": "Printed by _E.B._ for _Nath. Brook_, at the Angel in _Cornhill_, 1658.",
-      "source": "W. M., The Compleat Cook (London, 1658)",
-      "why": "Artichoke bottoms are boiled in the beef pot, then simmered in sack and sugar and laid on toast under a cream thickened with egg yolk, whole mace and lumps of marrow: a sweet-savoury made dish from the Stuart kitchen, when artichokes were a prized garden crop and sack a cellar wine.",
-      "learn": "Artichokes were a luxury vegetable in Stuart England and were served as a made dish: bottoms stewed in sack and sugar, laid on toast and covered with a cream of egg yolk, mace and marrow.",
-      "tooEarly": "Artichoke bottoms stewed with sack and sugar and covered with a cream of egg yolk, mace and marrow belong to a kitchen with a beef pot, a spice cupboard and imported sherry, not to a medieval pottage hearth.",
-      "tooLate": "The artichokes are boiled, trimmed and stewed by hand and the cream is thickened with egg yolk, before canned artichoke hearts, cornflour thickeners and the gas range.",
-      "photo": "photos/round-99.jpg",
-      "visionNote": "CLEAN: only cooked artichoke hearts in a pale cream sauce on a slice of toast on a plain white plate over a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props.",
-      "proposedAt": "2026-12-27T02:17:06.185Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 55306 of 165980 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1658 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only cooked artichoke hearts in a pale cream sauce on a slice of toast on a plain white plate over a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props."
-        }
-      ]
-    },
-    {
-      "id": "burnt-cream",
-      "dish": "Burnt cream",
-      "decade": 1760,
-      "year": 1764,
-      "yearLabel": "1764",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/10072",
-      "textUrl": "https://www.gutenberg.org/cache/epub/10072/pg10072.txt",
-      "quote": "Boil a stick of cinnamon in a pint of cream, four eggs well beat,\r\nleaving out two whites, boil the cream and thicken it with the eggs as\r\nfor a custard; then put it in your dish, and put over it half a pound\r\nof loaf sugar beat and searc'd; heat a fire-shovel red-hot, and hold it\r\nover the top till the sugar be brown. So serve it up.",
-      "imprint": "1764.",
-      "source": "Elizabeth Moxon, English Housewifry (1764)",
-      "why": "Cream is boiled with a stick of cinnamon, thickened with eggs and set in a dish, then covered with sifted loaf sugar and browned with a red-hot fire-shovel held over it: the eighteenth-century ancestor of crème brûlée, made without a blowtorch or a water bath.",
-      "learn": "Burnt cream was browned with a red-hot fire-shovel, the salamander iron; the crackling sugar crust came before the modern blowtorch and the name crème brûlée.",
-      "tooEarly": "A set custard of cream and eggs under a layer of loaf sugar browned with a red-hot iron belongs to a Georgian kitchen with a coal fire and a salamander, not to a medieval hearth.",
-      "tooLate": "The custard is thickened with egg and the sugar is browned by a shovel of hot coals held over the dish, before the blowtorch, the water bath and the vanilla custard.",
-      "photo": "photos/round-100.jpg",
-      "visionNote": "CLEAN: only a shallow white dish of custard with a caramelised brown sugar crust on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props.",
-      "proposedAt": "2026-12-27T02:17:06.185Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 291287 of 344705 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1764 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only a shallow white dish of custard with a caramelised brown sugar crust on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props."
-        }
-      ]
-    },
-    {
-      "id": "beef-alamode",
-      "dish": "Beef alamode",
-      "decade": 1800,
-      "year": 1807,
-      "yearLabel": "1807",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/69519",
-      "textUrl": "https://www.gutenberg.org/cache/epub/69519/pg69519.txt",
-      "quote": "some fat bacon, but quite free from yellow. Let each bit be near\r\nan inch thick, and dip them in vinegar, and then in a seasoning ready\r\nprepared of salt, black and Jamaica peppers and a clove in finest\r\npowder, with parsley, chives, thyme, savory and knotted marjorum, shred\r\nas small as possible, and well mixed. With a sharp knife make holes deep\r\nenough to let in the larding; then rub the beef over with the seasoning,\r\nand bind it up tight with tape. Set it in a well tinned pot over a fire\r\nor rather stove. Three or four onions must be fried brown and put to the\r\nbeef, with two or three carrots, one turnip, and a head or two of\r\ncelery, and a small quantity of water. Let it simmer gently ten or\r\ntwelve hours, or till extremely tender, turning the meat twice.",
-      "imprint": "1807.",
-      "source": "Maria Eliza Rundell, New System of Domestic Cookery (Boston, 1807)",
-      "why": "A thick flank of beef is larded with fat bacon, rubbed with salt, black pepper, Jamaica pepper, clove and sweet herbs, bound with tape and simmered ten or twelve hours with onions, carrots, turnip and celery, then finished with port: an English braise in an American edition of Rundell's household book.",
-      "learn": "Beef à la mode is a larded, herb-spiced braise finished with port; 'à la mode' means dressed in the current fashion, not served with ice cream.",
-      "tooEarly": "A larded beef braise with Jamaica pepper, clove, port wine and a long turn over a stove belongs to a Georgian kitchen with a tin-lined pot and West Indian spice, not to a medieval spit.",
-      "tooLate": "The joint is larded by hand with bacon, tied with tape and simmered for half a day in a well-tinned pot, before the gas oven, the meat thermometer and the pressure cooker.",
-      "photo": "photos/round-101.jpg",
-      "visionNote": "CLEAN: slices of braised beef in gravy with carrots, turnip and celery on a plain white plate on a neutral linen surface, with a plain fork and spoon beside it and no lettering, people, modern appliances, packaged products, or period props.",
-      "proposedAt": "2026-12-27T02:17:06.185Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 67013 of 445000 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1807 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: slices of braised beef in gravy with carrots, turnip and celery on a plain white plate on a neutral linen surface, with a plain fork and spoon beside it and no lettering, people, modern appliances, packaged products, or period props."
-        }
-      ]
-    },
-    {
-      "id": "columbus-eggs",
-      "dish": "Columbus eggs",
-      "decade": 1850,
-      "year": 1850,
-      "yearLabel": "1850",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/42154",
-      "textUrl": "https://www.gutenberg.org/cache/epub/42154/pg42154.txt",
-      "quote": "Take twelve hard-boiled eggs. Peel off the shells, and\r\ncut the eggs into equal halves; cutting off also a little piece from\r\neach of the ends to enable them to stand alone, in the form of cups.\r\nChop the yolks, and with them mix cold ham or smoked tongue, minced as\r\nfinely as possible. Moisten the mixture with cream, (or a little fresh\r\nbutter,) and season it with powdered mace or nutmeg. Fill with it the\r\ncups or empty whites of the eggs, (being careful not to break them;)\r\npressing the mixture down, and smoothing it nicely. Arrange them on a\r\ndish; putting two halves close together, and standing them upright, so\r\nas to look like whole eggs.",
-      "imprint": "PHILADELPHIA:\r\n  A. HART, LATE CAREY & HART\r\n  1850.",
-      "source": "Eliza Leslie, Miss Leslie's Lady's New Receipt-Book, 3rd edition (Philadelphia, 1850)",
-      "why": "Hard-boiled eggs are halved, their yolks chopped with cold ham or smoked tongue, moistened with cream or butter, seasoned with mace or nutmeg and packed back into the whites, which stand upright in pairs to look like whole eggs: a cold supper dish from an American household book.",
-      "learn": "Stuffed eggs were called Columbus eggs in Eliza Leslie's book: the filling was minced ham or tongue bound with cream, before mayonnaise became the usual binder.",
-      "tooEarly": "Hard-boiled eggs stuffed with chopped ham and smoked tongue, moistened with cream and spiced with mace belong to a household with a cured-meat larder and a nutmeg grater, not to a Tudor banquet.",
-      "tooLate": "The eggs are boiled, halved and refilled by hand and the filling is bound with cream, before commercial mayonnaise, piping bags and refrigerated deli trays.",
-      "photo": "photos/round-102.jpg",
-      "visionNote": "CLEAN: only halved hard-boiled eggs filled with a pale minced ham mixture on a plain white plate on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props.",
-      "proposedAt": "2026-12-27T02:17:06.185Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 150026 of 903835 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1850 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only halved hard-boiled eggs filled with a pale minced ham mixture on a plain white plate on a neutral linen surface, with no lettering, people, modern appliances, packaged products, or period props."
-        }
-      ]
-    },
-    {
-      "id": "hamburg-steaks",
-      "dish": "Hamburg steaks",
-      "decade": 1900,
-      "year": 1901,
-      "yearLabel": "1901",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/34822",
-      "textUrl": "https://www.gutenberg.org/cache/epub/34822/pg34822.txt",
-      "quote": "Chop one pound of lean raw meat very fine, remove all the fiber\r\npossible. To the mince add\r\n\r\n  1/2 tablespoonful of onion juice.\r\n  1/2 teaspoonful salt.\r\n  1/4 teaspoonful pepper.\r\n  Dash of nutmeg.\r\n  1 egg.\r\n\r\nForm it into small balls, and flatten; dredge them with flour, and saute\r\nthem in butter. Place them on a hot dish, and spread with maitre d'hotel\r\nbutter; or make a thick brown sauce by adding a tablespoonful of flour\r\nto the butter used in the saute pan. Let it brown; then add slowly a\r\nlittle soup stock. Season with salt and pepper, and lemon juice, or\r\nWorcestershire sauce. Drop a teaspoonful of sauce on each cake without\r\nspreading it. Garnish with water-cresses.",
-      "imprint": "NEW YORK\r\n  THE CENTURY CO.\r\n  1901",
-      "source": "Mary Ronald, The Century Cook Book (New York, 1901)",
-      "why": "Lean beef is chopped fine, bound with egg and seasoned with onion juice, salt, pepper and nutmeg, formed into small flat cakes, floured and sautéed in butter, then served with maître d'hôtel butter or a brown sauce sharpened with Worcestershire: the American Hamburg steak of hotel and home kitchens just before the bun.",
-      "learn": "Hamburg steak was a minced-beef cake served on a plate with sauce; the hamburger sandwich came later, when the patty was put between bread.",
-      "tooEarly": "A minced beef cake bound with egg and seasoned with onion juice, sautéed in butter and served with a spoonful of sauce belongs to a city hotel kitchen with a gas range and beef from the block, not to a colonial hearth.",
-      "tooLate": "The meat is chopped by hand and the cake is served bare on a plate under a spoonful of sauce, before the chain lunch counter, the sliced bun and the frozen patty.",
-      "photo": "photos/round-103.jpg",
-      "visionNote": "CLEAN: only two browned minced-beef patties with a little brown sauce and watercress on a plain white plate on a neutral linen surface, with no bun, lettering, people, modern appliances, packaged products, or period props.",
-      "proposedAt": "2026-12-27T02:17:06.185Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 250632 of 1053504 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1901 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only two browned minced-beef patties with a little brown sauce and watercress on a plain white plate on a neutral linen surface, with no bun, lettering, people, modern appliances, packaged products, or period props."
-        }
-      ]
-    },
-    {
       "id": "trifle-of-cream",
       "dish": "A trifle of cream",
       "decade": 1610,
@@ -458,6 +228,236 @@
           "name": "photo-clean",
           "ok": true,
           "detail": "CLEAN: only a plain white bowl of chicken and okra stew beside a plain white plate of rice on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "hodgepodge",
+      "dish": "Hodgepodge",
+      "decade": 1590,
+      "year": 1591,
+      "yearLabel": "1591",
+      "sourceUrl": "https://archive.org/details/bim_early-english-books-1475-1640_a-book-of-cookrye_w-a_1591",
+      "textUrl": "https://archive.org/download/bim_early-english-books-1475-1640_a-book-of-cookrye_w-a_1591/bim_early-english-books-1475-1640_a-book-of-cookrye_w-a_1591_djvu.txt",
+      "quote": "To make a Hodgepodge. \nP®vle a neck of Mutton oꝛ a fat rump of \nBeef, and when it is well Loyled, take \nthe beſt of the bzoth and put it into a pipkin \nand put a god many onpons to it, two \nhandfull of marigold flowers, and a handful \nof percely fine picked and grote (h2edde and \nnot to ſmall, and ſo boyle them in the bꝛoth \nand thicke it with ſtrained bzcad, putting \ntherin groce beaten pepper, and a ſponſull \nof Uinagre, and let it boyle ſomwhat thick \nand ſo lay it vpon your meat.",
+      "imprint": "Printed by Edward | eAllde. 1591.",
+      "source": "A. W., A Book of Cookrye (London, 1591)",
+      "why": "A neck of mutton or a fat rump of beef is stewed with onions, marigold flowers, parsley and a bread-thickened broth, soured with vinegar and seasoned with pepper: an Elizabethan one-pot dish from a book printed in 1591 and enlarged from an earlier edition.",
+      "learn": "Tudor cooks coloured and scented savoury stews with marigold petals and thickened the broth with strained bread instead of flour.",
+      "tooEarly": "A plain meat-and-herb pot thickened with bread, with onions, pepper and vinegar, belongs to the older English one-pot tradition; it uses no potato, tomato or sugar.",
+      "tooLate": "The stew is a plain earthenware-pipkin dish with bread-thickened broth and no potato, tomato or refined sauce; the book still prints the old spelling with the long s.",
+      "photo": "photos/round-109.jpg",
+      "visionNote": "CLEAN: a plain white bowl of rustic stew with onions, herbs and marigold petals on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop.",
+      "proposedAt": "2026-12-31T02:17:45.209Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 20231 of 80016 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1591 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a plain white bowl of rustic stew with onions, herbs and marigold petals on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "candied-carrot-roots",
+      "dish": "Candied carrot roots",
+      "decade": 1670,
+      "year": 1670,
+      "yearLabel": "1670",
+      "sourceUrl": "https://archive.org/details/bim_early-english-books-1641-1700_the-queen-like-closet-_wolley-hannah_1670",
+      "textUrl": "https://archive.org/download/bim_early-english-books-1641-1700_the-queen-like-closet-_wolley-hannah_1670/bim_early-english-books-1641-1700_the-queen-like-closet-_wolley-hannah_1670_djvu.txt",
+      "quote": "CLII. To Candy Carrot Roots. \n\n\nTake of the beſt, and boil them tender, \nthen pare them, aud cut them in ſuch pieces \nas you like ; then take fine Sugar boiled to \na Candy height with a little Water, then \nput in your Roots, and boil them till you \nſce they will Candy ; but you muſt firſt \nboil them with their weighr in Sugar and \nſome Water, or elſe they will not be ſweet \nenough,",
+      "imprint": "by | 1670.",
+      "source": "Hannah Woolley, The Queen-Like Closet (London, 1670)",
+      "why": "Carrot roots are boiled tender, then simmered in sugar syrup boiled to candy height until they gloss and candy: a sweetmeat from Hannah Woolley's 1670 household book, where sugar rather than honey preserves the root.",
+      "learn": "Before cheap sugar made candied roots ordinary, boiling a garden vegetable in syrup to candy height turned carrots into a luxury sweetmeat.",
+      "tooEarly": "The roots are preserved with fine sugar boiled to candy height, a costly imported sweetener treated as a medicine and sweetmeat; an earlier kitchen sweetened with honey and had no sugar syrup for candying.",
+      "tooLate": "The recipe is a simple sugar-and-root preserve made in a pan with no thermometer, no refined glucose syrup and no tinned fruit; it belongs to the age of hand-boiled sugar before commercial preserving.",
+      "photo": "photos/round-110.jpg",
+      "visionNote": "CLEAN: glossy candied carrot pieces on a plain white plate on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop.",
+      "proposedAt": "2026-12-31T02:17:45.209Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 103444 of 371604 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1670 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: glossy candied carrot pieces on a plain white plate on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "sagoo-pudding",
+      "dish": "Sagoo pudding",
+      "decade": 1760,
+      "year": 1764,
+      "yearLabel": "1764",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10072",
+      "textUrl": "https://www.gutenberg.org/cache/epub/10072/pg10072.txt",
+      "quote": "133. _A_ SAGOO PUDDING.\n\nTake three or four ounces of sagoo, and wash it in two or three waters,\nset it on to boil in a pint of water, when you think it is enough take\nit up, set it to cool, and take half of a candid lemon shred fine,\ngrate in half of a nutmeg, mix two ounces of jordan almonds blanched,\ngrate in three ounces of bisket if you have it, if not a few\nbread-crumbs grated, a little rose-water and half a pint of cream; then\ntake six eggs, leave out two of the whites, beat them with a spoonful\nor two of sack, put them to your sagoo, with about half a pound of\nclarified butter, mix them all together, and sweeten it with fine\nsugar, put in a little salt, and bake it in a dish with a little\npuff-paste about the dish edge, when you serve it up you may stick a\nlittle citron or candid orange, or any sweetmeats you please.",
+      "imprint": "1764.",
+      "source": "Elizabeth Moxon, English Housewifry (Leeds, 1764)",
+      "why": "Sagoo, or sago, is washed and boiled, then baked with cream, eggs, butter, sack, rose-water, Jordan almonds and candied lemon in a puff-paste case; Elizabeth Moxon's 1764 edition shows the Georgian taste for colonial pearl starches in puddings.",
+      "learn": "Sago, a starch from Southeast Asian palm pith, became a fashionable pudding thickener in the Georgian kitchen before tapioca and cornflour took its place.",
+      "tooEarly": "The pudding uses sack, rose-water, candied lemon and Jordan almonds alongside sago, cream, eggs and butter, baked in a puff-paste rim; it relies on imported sugar and spice and on a proper oven, not on medieval pottage.",
+      "tooLate": "The recipe measures by the ounce, uses a hand-rolled puff paste and bakes in a dish, but it has no baking powder, no tinned or condensed milk and no temperature-controlled oven; the pearl starch is sago, not an instant pudding mix.",
+      "photo": "photos/round-111.jpg",
+      "visionNote": "CLEAN: a baked pudding in a plain white dish with a puff pastry rim on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop.",
+      "proposedAt": "2026-12-31T02:17:45.209Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 84459 of 344705 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1764 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a baked pudding in a plain white dish with a puff pastry rim on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "wow-wow-sauce",
+      "dish": "Wow wow sauce",
+      "decade": 1830,
+      "year": 1830,
+      "yearLabel": "1830",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/28681",
+      "textUrl": "https://www.gutenberg.org/cache/epub/28681/pg28681.txt",
+      "quote": "_Wow wow Sauce for stewed or bouilli Beef._--(No. 328.)\n\nChop some parsley-leaves very fine; quarter two or three pickled\ncucumbers, or walnuts, and divide them into small squares, and set them\nby ready: put into a saucepan a bit of butter as big as an egg; when it\nis melted, stir to it a table-spoonful of fine flour, and about half a\npint of the broth in which the beef was boiled; add a table-spoonful of\nvinegar, the like quantity of mushroom catchup, or port wine, or both,\nand a tea-spoonful of made mustard; let it simmer together till it is as\nthick as you wish it; put in the parsley and pickles to get warm, and\npour it over the beef; or rather send it up in a sauce-tureen.",
+      "imprint": "1830.",
+      "source": "William Kitchiner, The Cook's Oracle; and Housekeeper's Manual (New York, 1830)",
+      "why": "A butter-and-flour sauce sharpened with vinegar, made mustard, mushroom catchup and chopped pickles, served with boiled beef; Dr William Kitchiner's 1830 Harper's edition prints it as No. 328, a Regency table sauce built on new bottled catchups.",
+      "learn": "Wow wow sauce is a Regency English sauce for boiled beef, thickened with butter and flour and sharpened with vinegar, mustard and mushroom ketchup.",
+      "tooEarly": "The sauce depends on bottled mushroom catchup, made mustard and a butter-and-flour thickening, served in a sauce-tureen; a medieval or Tudor kitchen had no bottled catchup and thickened with bread.",
+      "tooLate": "It is a simple pan sauce of broth, butter, flour, vinegar and pickles, with no cornflour, no food processor and no bought brown sauce; the mustard is made up by hand and the catchup is a thin mushroom liquor.",
+      "photo": "photos/round-112.jpg",
+      "visionNote": "CLEAN: a plain white bowl of brown herb-flecked sauce on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop.",
+      "proposedAt": "2026-12-31T02:17:45.209Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 589312 of 1032138 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1830 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a plain white bowl of brown herb-flecked sauce on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "waterzoei",
+      "dish": "Waterzoei",
+      "decade": 1910,
+      "year": 1915,
+      "yearLabel": "1915",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/7223",
+      "textUrl": "https://www.gutenberg.org/cache/epub/7223/pg7223.txt",
+      "quote": "WATERZOEI\n\nThis is an essentially Flemish soup. One uses carp, eels, tench, roach,\nperches, barbel, for the real waterzoei is always made of different\nkinds of fish. Take two pounds of fish, cut off the heads and tails,\nwhich you will fry lightly in butter, adding to make the sauce a mixed\ncarrot and onion, three cloves, a pinch of white pepper, a sprig of\nparsley, one of thyme, a bay-leaf; pour in two-thirds of water and\none-third of white wine till it more than covers the ingredients and let\nit simmer for half-an-hour. Then the pieces of fish must be cut an equal\nsize, and they are placed to cook quickly in this liquor for twenty\nminutes. Five minutes before serving add a lemon peeled and cut into\nslices and the pips removed. Some people bind the sauce with breadcrumbs\ngrated and browned. You serve, with this dish, very thin slices of bread\nand butter. For English tastes, the heads and tails should be removed\nwhen dressing the dish.",
+      "imprint": "1915",
+      "source": "Mrs. Brian Luck (ed.), The Belgian Cookbook (London, 1915)",
+      "why": "A Flemish fish soup of mixed fish simmered with white wine, carrots, onion, cloves, thyme and bay, finished with lemon; the 1915 collection was gathered from Belgian refugees in Britain during the First World War.",
+      "learn": "Waterzoei is the Flemish fish stew whose name means 'watery boil' in Dutch; the book gives it as a soup of mixed river fish with white wine and lemon.",
+      "tooEarly": "The recipe is printed in a collection gathered from Belgian refugees living in Britain during the First World War and speaks of English tastes, so it is a modern compilation rather than an old manuscript.",
+      "tooLate": "The soup is made from raw mixed river fish, butter, root vegetables, white wine and lemon, thickened if at all with grated breadcrumbs; there is no stock cube, no food processor and no modern restaurant garnish.",
+      "photo": "photos/round-113.jpg",
+      "visionNote": "CLEAN: a plain white bowl of fish soup with carrots, herbs and a lemon slice on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop.",
+      "proposedAt": "2026-12-31T02:17:45.209Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 10149 of 189585 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1915 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a plain white bowl of fish soup with carrots, herbs and a lemon slice on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
         }
       ]
     }
@@ -989,6 +989,66 @@
     }
   ],
   "rejected": [
+    {
+      "id": "hartichoaks",
+      "dish": "A dish of hartichoaks",
+      "decade": 1650,
+      "year": 1658,
+      "source": "W. M., The Compleat Cook (London, 1658)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10520",
+      "photo": "photos/round-99.jpg",
+      "quote": "Take and boyle them in the Beef-pot, when they are tender sodden, take\r\noff the tops, leaving the bottoms with some round about them, then put\r\nthem into a Dish, put some fair water to them, two or three spoonfuls of\r\nSack, a spoonfull of Sugar, and so let them boyle upon the Coales, still\r\npouring on the Liquor to give it a good tast, when they have boyled\r\nhalfe an hour take the Liquor from them, and make ready some Cream\r\nboyled and thickned with the yolk of an Egge or two, whole Mace, Salt,\r\nand Sugar with some lumps of marrow, boyle it in the Cream, when it is\r\nboyled put a good piece of sweet butter into it, and toast some toasts,\r\nand lay them under your Hartichoaks, and poure your Cream, and butter on\r\nthem, Garnish it, &c.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-31T02:10:07.144Z"
+    },
+    {
+      "id": "burnt-cream",
+      "dish": "Burnt cream",
+      "decade": 1760,
+      "year": 1764,
+      "source": "Elizabeth Moxon, English Housewifry (1764)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10072",
+      "photo": "photos/round-100.jpg",
+      "quote": "Boil a stick of cinnamon in a pint of cream, four eggs well beat,\r\nleaving out two whites, boil the cream and thicken it with the eggs as\r\nfor a custard; then put it in your dish, and put over it half a pound\r\nof loaf sugar beat and searc'd; heat a fire-shovel red-hot, and hold it\r\nover the top till the sugar be brown. So serve it up.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-31T02:10:07.144Z"
+    },
+    {
+      "id": "beef-alamode",
+      "dish": "Beef alamode",
+      "decade": 1800,
+      "year": 1807,
+      "source": "Maria Eliza Rundell, New System of Domestic Cookery (Boston, 1807)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/69519",
+      "photo": "photos/round-101.jpg",
+      "quote": "some fat bacon, but quite free from yellow. Let each bit be near\r\nan inch thick, and dip them in vinegar, and then in a seasoning ready\r\nprepared of salt, black and Jamaica peppers and a clove in finest\r\npowder, with parsley, chives, thyme, savory and knotted marjorum, shred\r\nas small as possible, and well mixed. With a sharp knife make holes deep\r\nenough to let in the larding; then rub the beef over with the seasoning,\r\nand bind it up tight with tape. Set it in a well tinned pot over a fire\r\nor rather stove. Three or four onions must be fried brown and put to the\r\nbeef, with two or three carrots, one turnip, and a head or two of\r\ncelery, and a small quantity of water. Let it simmer gently ten or\r\ntwelve hours, or till extremely tender, turning the meat twice.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-31T02:10:07.144Z"
+    },
+    {
+      "id": "columbus-eggs",
+      "dish": "Columbus eggs",
+      "decade": 1850,
+      "year": 1850,
+      "source": "Eliza Leslie, Miss Leslie's Lady's New Receipt-Book, 3rd edition (Philadelphia, 1850)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/42154",
+      "photo": "photos/round-102.jpg",
+      "quote": "Take twelve hard-boiled eggs. Peel off the shells, and\r\ncut the eggs into equal halves; cutting off also a little piece from\r\neach of the ends to enable them to stand alone, in the form of cups.\r\nChop the yolks, and with them mix cold ham or smoked tongue, minced as\r\nfinely as possible. Moisten the mixture with cream, (or a little fresh\r\nbutter,) and season it with powdered mace or nutmeg. Fill with it the\r\ncups or empty whites of the eggs, (being careful not to break them;)\r\npressing the mixture down, and smoothing it nicely. Arrange them on a\r\ndish; putting two halves close together, and standing them upright, so\r\nas to look like whole eggs.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-31T02:10:07.144Z"
+    },
+    {
+      "id": "hamburg-steaks",
+      "dish": "Hamburg steaks",
+      "decade": 1900,
+      "year": 1901,
+      "source": "Mary Ronald, The Century Cook Book (New York, 1901)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/34822",
+      "photo": "photos/round-103.jpg",
+      "quote": "Chop one pound of lean raw meat very fine, remove all the fiber\r\npossible. To the mince add\r\n\r\n  1/2 tablespoonful of onion juice.\r\n  1/2 teaspoonful salt.\r\n  1/4 teaspoonful pepper.\r\n  Dash of nutmeg.\r\n  1 egg.\r\n\r\nForm it into small balls, and flatten; dredge them with flour, and saute\r\nthem in butter. Place them on a hot dish, and spread with maitre d'hotel\r\nbutter; or make a thick brown sauce by adding a tablespoonful of flour\r\nto the butter used in the saute pan. Let it brown; then add slowly a\r\nlittle soup stock. Season with salt and pepper, and lemon juice, or\r\nWorcestershire sauce. Drop a teaspoonful of sauce on each cake without\r\nspreading it. Garnish with water-cresses.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2026-12-31T02:10:07.144Z"
+    },
     {
       "id": "strawberry-tart",
       "dish": "Tart of straw-berries",
