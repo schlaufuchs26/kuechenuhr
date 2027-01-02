@@ -2,236 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "trifle-of-cream",
-      "dish": "A trifle of cream",
-      "decade": 1610,
-      "year": 1610,
-      "yearLabel": "1610",
-      "sourceUrl": "https://archive.org/details/bim_early-english-books-1475-1640_the-good-huswifes-iewell_dawson-thomas_1610",
-      "textUrl": "https://archive.org/download/bim_early-english-books-1475-1640_the-good-huswifes-iewell_dawson-thomas_1610/bim_early-english-books-1475-1640_the-good-huswifes-iewell_dawson-thomas_1610_djvu.txt",
-      "quote": "T Aue a pinte of thicke Creame; and ſeg\n\n\nſon it with Sugar and Ginger, and\nNoſewatet, ſo ſti-re it as vou would,\nthen due it and make it luke war me in a diſh\no Chafingdiſhe and coales,and after put\nit into a ſilner peece 02 abowle, and (8 ſerus\nit to the boozd,",
-      "imprint": "Newly ſet forth with additions. 1610",
-      "source": "Thomas Dawson, The Good Huswifes Jewell (London, 1610)",
-      "why": "A pint of thick cream is seasoned with sugar, ginger and rosewater and warmed over a chafing dish of coals: a Tudor trifle, still a bowl of spiced cream rather than a layered sponge pudding, from a book first printed in the 1580s and enlarged here.",
-      "learn": "The earliest trifles were a dish of thick cream, sugar, ginger and rosewater warmed over coals; the sponge, custard and jelly layers came much later.",
-      "tooEarly": "Thick cream sweetened with sugar, ginger and rosewater and warmed over a chafing dish of coals belongs to the Elizabethan sweet kitchen, not to the medieval pottage hearth that knew neither sugar nor rosewater in a bowl of cream.",
-      "tooLate": "The cream is stirred over coals and set in a silver bowl; there is no sponge cake, no custard and no jelly, and no cream whipped with a rotary beater.",
-      "photo": "photos/round-104.jpg",
-      "visionNote": "CLEAN: only a plain white bowl of thick spiced cream on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop.",
-      "proposedAt": "2026-12-29T02:19:20.379Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 45570 of 111957 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1610 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only a plain white bowl of thick spiced cream on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "pickled-mangoes",
-      "dish": "Pickled mangoes",
-      "decade": 1730,
-      "year": 1736,
-      "yearLabel": "1736",
-      "sourceUrl": "https://archive.org/details/bim_eighteenth-century_the-compleat-city-and-co_carter-charles-cook_1736",
-      "textUrl": "https://archive.org/download/bim_eighteenth-century_the-compleat-city-and-co_carter-charles-cook_1736/bim_eighteenth-century_the-compleat-city-and-co_carter-charles-cook_1736_djvu.txt",
-      "quote": "AKE your Mangoes, or Cucumbers, and\n\ncut a Hole on the Top, and take out the\nCore and Seeds; then fill it up with Muſtard-\nSeed, Garlick, and Bits of Horſe-radiſh and Gin-\nger; faſten the Top with a ſmall Skewer, and ſet\nthem upright in a deep Pot, and make your Pickle\nthus: To a Gallon of Vinegar put in one Handful\nof Salt, ſome Cloves, Mace, and fix Races of Gin-\nger, and whole Pepper; boil it up, put in a\nBit of Dill, and then pour in your Pickle boiling\nhot, and cover them down cloſe : Do this every\nother Day three times.",
-      "imprint": "St Pauli Church- yard. 1736.",
-      "source": "Charles Carter, The Compleat City and Country Cook, second edition (London, 1736)",
-      "why": "Small cucumbers are cored, stuffed with mustard seed, garlic, horseradish and ginger, skewered shut and pickled in spiced vinegar poured boiling hot three times over: the Georgian English mango, a stuffed cucumber pickle named after the Indian fruit the East India trade had made fashionable.",
-      "learn": "In Georgian England a mango meant a stuffed, spiced cucumber pickle, named after the Indian fruit that reached the table through the East India trade.",
-      "tooEarly": "Mustard seed, garlic, horseradish and ginger stuffed into a cored cucumber and pickled in spiced vinegar is the English take on Indian achar, a fashion that arrives with the East India trade and the Georgian pickle jar, not with the medieval kitchen.",
-      "tooLate": "The cucumbers are cored and skewered by hand and the pickle is poured hot over them three times in a stone pot, before screw-top jars, sterilised pickles and shop-bought mango chutney.",
-      "photo": "photos/round-105.jpg",
-      "visionNote": "CLEAN: only two pickled green cucumbers stuffed with mustard seeds on a plain white plate over a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop.",
-      "proposedAt": "2026-12-29T02:19:20.379Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 197797 of 457144 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1736 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only two pickled green cucumbers stuffed with mustard seeds on a plain white plate over a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "hasty-pudding",
-      "dish": "Hasty pudding",
-      "decade": 1840,
-      "year": 1841,
-      "yearLabel": "1841",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/28452",
-      "textUrl": "https://www.gutenberg.org/cache/epub/28452/pg28452.txt",
-      "quote": "Wet sifted Indian meal with cold water, to make a thick batter. Stir it\ninto a pot of boiling water gradually. Boil it an hour, then stir in\nsifted Indian meal, by the handful, till it becomes quite thick, and so\nthat the pudding stick may be made to stand up in it. It should be\nstirred in very gradually, so that the pudding may not be lumpy. Add\nsalt to the taste. Let it boil slowly, and stir it frequently, to keep\nit from burning on the inside of the pot. If you do not wish to fry the\npudding, it will boil sufficiently in the course of an hour and a half.\nIf it is to be fried, it will be necessary to boil it an hour longer;\nand a little flour stirred in, just before it is taken up, will make it\nfry better. It must get perfectly cold before it is fried. When you wish\nto fry it, cut it in slices half an inch thick, flour them, and fry them\nbrown in a little lard.",
-      "imprint": "CORNER OF FULTON AND NASSAU STS. 1841.",
-      "source": "A Lady, The American Housewife, third edition (New York, 1841)",
-      "why": "Sifted Indian meal is stirred by handfuls into a pot of boiling water with a pudding stick until it stands up in the pot, then turned out, sliced and fried in lard: the native American cornmeal mush of the eastern states, still cooked in a pot over an open fire.",
-      "learn": "Hasty pudding was cornmeal stirred by the handful into boiling water until a stick stood in it; cold, it was sliced and fried in lard for breakfast.",
-      "tooEarly": "Cornmeal stirred into boiling water and fried in lard belongs to a kitchen that has Indian corn and a cast-iron pot, and no wheat flour to speak of; it is not a wheat-flour dish of the medieval or Tudor hearth.",
-      "tooLate": "The meal is stirred in a pot over the fire with a pudding stick and the cold pudding fried in a pan, before boxed cornmeal, packaged cornstarch and the electric range.",
-      "photo": "photos/round-106.jpg",
-      "visionNote": "CLEAN: only a plain white bowl of cornmeal porridge with a wooden spoon and a plain white plate of fried cornmeal slices on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop.",
-      "proposedAt": "2026-12-29T02:19:20.379Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 181438 of 337515 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1841 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only a plain white bowl of cornmeal porridge with a wooden spoon and a plain white plate of fried cornmeal slices on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "cream-ice-in-hot-souffle",
-      "dish": "Cream ice enclosed in a hot souffle",
-      "decade": 1900,
-      "year": 1903,
-      "yearLabel": "1903",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/68567",
-      "textUrl": "https://www.gutenberg.org/cache/epub/68567/pg68567.txt",
-      "quote": "Make a soufflé of the required flavour in a large soufflé dish. Have\nready a cream ice, frozen stone hard, about four inches less in\ndiameter than the soufflé dish. When the soufflé is nearly baked, take\nit out of the oven, remove the brown top, and a little of the soft\ncentre. Put in the ice, cover with the soft mixture and the brown cover\nand put back into the oven for a few moments. Considerable deftness and\ngreat quickness are necessary if this sweet is to be successful.",
-      "imprint": "Original publication: United Kingdom: Grant Richards, 1903",
-      "source": "Elizabeth Douglas, The Pudding and Pastry Book (London, 1903)",
-      "why": "A cream ice frozen stone hard is dropped into a partly baked soufflé, covered with the soft centre and the brown top and rushed back into the oven: the Edwardian restaurant trick of serving hot pudding around a frozen core, which needs an ice-cream churn and a quick, steady oven.",
-      "learn": "A hot soufflé with a frozen cream ice hidden inside was an Edwardian restaurant set piece, a forerunner of the baked Alaska.",
-      "tooEarly": "A cream ice frozen stone hard and slid into a half-baked soufflé needs an ice-cream churn and an oven with a steady heat; it belongs to the restaurant kitchen of the later nineteenth century, not to the brick oven and hand-cranked dairy of an earlier age.",
-      "tooLate": "The ice is turned by hand in a freezing churn and the soufflé goes into a coal-gas oven, before the electric refrigerator, the packaged ice-cream brick and the home freezer.",
-      "photo": "photos/round-107.jpg",
-      "visionNote": "CLEAN: only a baked souffle in a plain white dish with a wedge cut open showing cream ice inside, on a plain white plate over a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop.",
-      "proposedAt": "2026-12-29T02:19:20.379Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 116635 of 140316 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1903 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only a baked souffle in a plain white dish with a wedge cut open showing cream ice inside, on a plain white plate over a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
-        }
-      ]
-    },
-    {
-      "id": "chicken-gumbo",
-      "dish": "Chicken gumbo, Creole style",
-      "decade": 1910,
-      "year": 1911,
-      "yearLabel": "1911",
-      "sourceUrl": "https://www.gutenberg.org/ebooks/18435",
-      "textUrl": "https://www.gutenberg.org/cache/epub/18435/pg18435.txt",
-      "quote": "~CHICKEN GUMBO, CREOLE STYLE~--For about twelve or fifteen, one young\nhen chicken, half pound ham, quart fresh okra, three large tomatoes, two\nonions, one kernel garlic, one small red pepper, two tablespoons flour,\nthree quarts boiling water, half pound butter, one bay leaf, pinch salt\nand cayenne pepper. To mix, mince your ham, put in the bottom of an\niron kettle if preferred with the above ingredients except the chicken.\nClean and cut your chicken up and put in separate saucepan with about a\nquart or more of water and teaspoonful of salt; set to the side of the\nfire for about an hour; skim when necessary. When the chicken is\nthoroughly done strip the meat from the bone and mix both together; just\nbefore serving add a quart of shrimps.",
-      "imprint": "CHICAGO PUBLISHED BY THE AUTHOR 1911",
-      "source": "Rufus Estes, Good Things to Eat, as Suggested by Rufus (Chicago, 1911)",
-      "why": "Chicken, ham, fresh okra, tomatoes, garlic and cayenne are cooked in an iron kettle and finished with shrimps: a Creole gumbo from the cook of a Chicago private-car and steel-company kitchen, with the okra and cayenne that mark the dish as Louisiana rather than the English soup pot.",
-      "learn": "Gumbo is a Louisiana stew of okra, ham, chicken and seafood, built on a dark roux and brought north by Creole cooks.",
-      "tooEarly": "Fresh okra, cayenne, garlic and tomatoes stewed with ham and chicken in an iron kettle is a Louisiana Creole dish, not something an English or colonial cook could make before okra and cayenne came into the American kitchen.",
-      "tooLate": "The okra is fresh and trimmed, the roux and the pot are made by hand, and the cook bones a hen herself; there is no canned gumbo, no soup base and no gas range.",
-      "photo": "photos/round-108.jpg",
-      "visionNote": "CLEAN: only a plain white bowl of chicken and okra stew beside a plain white plate of rice on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop.",
-      "proposedAt": "2026-12-29T02:19:20.379Z",
-      "gates": [
-        {
-          "name": "shape",
-          "ok": true,
-          "detail": "all fields present"
-        },
-        {
-          "name": "quote-in-source",
-          "ok": true,
-          "detail": "quote found at offset 14249 of 308754 fetched chars"
-        },
-        {
-          "name": "imprint-year",
-          "ok": true,
-          "detail": "imprint names 1911 and occurs in the fetched text"
-        },
-        {
-          "name": "no-self-date",
-          "ok": true,
-          "detail": "quote carries no year, decade or century"
-        },
-        {
-          "name": "photo-clean",
-          "ok": true,
-          "detail": "CLEAN: only a plain white bowl of chicken and okra stew beside a plain white plate of rice on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
-        }
-      ]
-    },
-    {
       "id": "hodgepodge",
       "dish": "Hodgepodge",
       "decade": 1590,
@@ -458,6 +228,236 @@
           "name": "photo-clean",
           "ok": true,
           "detail": "CLEAN: a plain white bowl of fish soup with carrots, herbs and a lemon slice on a plain neutral surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "steak-pye-french-pudding",
+      "dish": "Steak pie with a French pudding",
+      "decade": 1650,
+      "year": 1658,
+      "yearLabel": "1658",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10520",
+      "textUrl": "https://www.gutenberg.org/cache/epub/10520/pg10520.txt",
+      "quote": "Season your Steaks with Pepper & Nutmegs, and let it stand an hour in a\nTray then take a piece of the leanest of a Legg of Mutton and mince it\nsmall with Suet and a few sweet herbs, tops of young Time, a branch of\nPenny-royal, two or three of red Sage, grated bread, yolks of Eggs,\nsweet Cream, Raisins of the Sun; work altogether like a Pudding, with\nyour hand stiff, and roul them round like Bals, and put them into the\nSteaks in a deep Coffin, with a piece of sweet Butter; sprinkle a little\nVerjuyce on it, bake it, then cut it up and roul Sage leaves and fry\nthem, and stick them upright in the wals, and serve your Pye without a\nCover, with the juyce of an Orange or Lemon.",
+      "imprint": "Printed by _E.B._ for _Nath. Brook_, at the Angel in _Cornhill_, 1658.",
+      "source": "W. M., The Compleat Cook (London, 1658)",
+      "why": "Beef steaks seasoned with pepper and nutmeg go into a deep coffin with a savoury pudding of minced mutton, suet, sweet herbs, grated bread, egg yolks, cream and raisins rolled into balls; the baked pie is served open, stuck with fried sage leaves and juiced with orange or lemon. The recipe prints 'coffin' for the crust and 'Bals' for the balls, and comes from the 1658 Compleat Cook of W. M., a Commonwealth kitchen book that leans on French and Spanish practice.",
+      "learn": "In seventeenth-century English a 'coffin' was the raised pie crust and a 'French pudding' a savoury herb-and-suet forcemeat rolled into balls and baked inside the pie.",
+      "tooEarly": "A raised-crust meat pie with sweet herbs, suet, grated bread and verjuice belongs to the older English oven tradition; the recipe uses no potato, tomato, sugar or refined sauce.",
+      "tooLate": "The text still prints verjuice and the long s, and knows nothing of puff paste, baking powder or the modern meat pie; the pie is an oven dish of the older kitchen.",
+      "photo": "photos/round-114.jpg",
+      "visionNote": "CLEAN: a rustic open steak pie in a white ceramic dish with slices of beef, herb dumplings and sage leaves on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop.",
+      "proposedAt": "2027-01-02T02:18:15.544Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 4013 of 165980 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1658 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a rustic open steak pie in a white ceramic dish with slices of beef, herb dumplings and sage leaves on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "florendine",
+      "dish": "Florendine",
+      "decade": 1710,
+      "year": 1713,
+      "yearLabel": "1713",
+      "sourceUrl": "https://archive.org/details/bim_eighteenth-century_the-queens-royal-cooker_hall-t-cook_1713",
+      "textUrl": "https://archive.org/download/bim_eighteenth-century_the-queens-royal-cooker_hall-t-cook_1713/bim_eighteenth-century_the-queens-royal-cooker_hall-t-cook_1713_djvu.txt",
+      "quote": "Take a Leg of Mutton or Veal, ſhave \nit into thin ſlices, and mingle it with ſome \nſweet Beibs, as ſweet Marjoram, Thyme, \nSavory, Parſley, and Roſemary, being \nminced very ſmall, a Clove of Garlick, \nſome beaten Nutmeg, Pepper, a minced \nOnion, fome grated Manchet, and three \nor four Volks of raw Eggs, mix all toge- \nther, with a little Salt, ſome thin ſlices of \n\n\n— — — — \n\n\ninterlarded Bacon, and ſome Oiſter- liquor, \n\n\nlay the Meat round the Diſh on a Sheet of \nPaſte, or in the Diſh without Paſte, bake \nit, and being baked, ſtick Bay Leaves \nround the Dith. | ",
+      "imprint": "at the Red Lion on Lindon- Bridge, 1713.",
+      "source": "T. Hall, The Queen's Royal Cookery, second edition (London, 1713)",
+      "why": "Slices of mutton or veal are mixed with sweet herbs, garlic, nutmeg, pepper, onion, grated manchet bread, raw egg yolks, interlarded bacon and oyster liquor, then baked on a sheet of paste or in the dish without paste and stuck with bay leaves. The recipe comes from T. Hall's Queen's Royal Cookery, printed in 1713 as its second edition, a court-cook book of the last years of Queen Anne.",
+      "learn": "A florendine was a baked forcemeat dish or pie of minced meat and herbs; the same book also uses the word for a calf's-offal pie baked in puff or cold paste.",
+      "tooEarly": "The dish is a hand-minced forcemeat of meat, sweet herbs, bread and raw egg, baked without a temperature gauge; it uses no potato, tomato or chemical leavening.",
+      "tooLate": "The recipe still relies on grated manchet, oyster liquor and sweet herbs, and bakes in a wood-fired oven; it knows neither potato nor the flour-thickened sauces and baking powder of later cookery.",
+      "photo": "photos/round-115.jpg",
+      "visionNote": "CLEAN: a baked savoury minced meat and herb pudding in a white rectangular baking dish with bay leaves on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop.",
+      "proposedAt": "2027-01-02T02:18:15.544Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 104584 of 219323 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1713 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a baked savoury minced meat and herb pudding in a white rectangular baking dish with bay leaves on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "lafayette-gingerbread",
+      "dish": "Lafayette gingerbread",
+      "decade": 1830,
+      "year": 1832,
+      "yearLabel": "1832",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/6677",
+      "textUrl": "https://www.gutenberg.org/cache/epub/6677/pg6677.txt",
+      "quote": "  Five eggs.\n  Half a pound of brown sugar.\n  Half a pound of fresh butter.\n  A pint of sugar-house molasses\n  A pound and a half of flour.\n  Four table-spoonfuls of ginger.\n  Two large sticks of cinnamon, powered and sifted.\n  Three dozen grains of allspice, powdered and sifted.\n  Three dozen of cloves, powdered and sifted.\n  The juice and grated peel of two large lemons.\n  A little pearl-ash or salaeratus.\n\nStir the butter and sugar to a cream. Beat the eggs very well.\nPour the molasses, at once, into the butter and sugar. Add the\nginger and other spice, and stir all well together.\n\nPut in the egg and flour alternately, stirring all the time. Stir\nthe whole very hard, and put in the lemon at the last. When the\nwhole is mixed, stir it till very light.\n\nButter an earthen pan, or a thick tin or iron one, and put the\ngingerbread in it. Bake it in a moderate oven, an hour or more,\naccording to its thickness. Take care that it do not burn.\n\nOr you may bake it in small cakes, or little tins.\n\nIts lightness will be much improved by a small tea-spoonful of\npearl-ash dissolved in a tea-spoonful of vinegar, and stirred",
+      "imprint": "SEVENTY-FIVE RECEIPTS FOR\nPASTRY CAKES, AND SWEETMEATS\n\nBY MISS LESLIE, OF PHILADELPHIA.\n\n1832",
+      "source": "Eliza Leslie, Seventy-Five Receipts for Pastry, Cakes and Sweetmeats (Philadelphia, 1832)",
+      "why": "The cake is named for the Marquis de Lafayette, whose farewell tour of the United States in 1824 and 1825 made his name a fixture in American print. Eliza Leslie, of Philadelphia, prints it in 1832 with sugar-house molasses, brown sugar, lemon and a little pearl-ash or salaeratus, the chemical leavening American kitchens used before baking powder.",
+      "learn": "Pearl ash, potash boiled from wood ashes, and salaeratus were the American leaveners before baking powder; Lafayette's farewell tour gave cakes and breads his name.",
+      "tooEarly": "The cake is raised with pearl-ash or salaeratus rather than yeast, and sweetened with sugar-house molasses and brown sugar; such chemical leavening spread in American kitchens after the Revolution.",
+      "tooLate": "Pearl ash was later displaced by baking powder, and the name Lafayette belongs to his farewell tour of the Republic; the recipe still leavens with pearl ash and measures in pounds and table-spoonfuls.",
+      "photo": "photos/round-116.jpg",
+      "visionNote": "CLEAN: dark brown squares of gingerbread cake on a plain white ceramic plate on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop.",
+      "proposedAt": "2027-01-02T02:18:15.544Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 85510 of 150202 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1832 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: dark brown squares of gingerbread cake on a plain white ceramic plate on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "soyers-mutton-chop",
+      "dish": "Soyer's new mutton chop",
+      "decade": 1850,
+      "year": 1850,
+      "yearLabel": "1850",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/41899",
+      "textUrl": "https://www.gutenberg.org/cache/epub/41899/pg41899.txt",
+      "quote": "Trim a middling-sized saddle of mutton,\nwhich cut into chops half an inch in thickness with a saw, without at\nall making use of a knife (the sawing them off jagging the meat and\ncausing them to eat more tender), then trim them to the shape\nrepresented in the drawing, season well with salt and pepper, place them\nupon a gridiron over a sharp fire, turning them three or four times;\nthey would require ten minutes cooking; when done, dress them upon a hot\ndish, spread a small piece of butter over each (if approved of), and\nserve: by adding half a tablespoonful of Soyer's Gentlemen's or Ladies'\nSauce to each chop when serving, and turning it over two or three times,\nproduces an excellent entrée; the bone keeping the gravy in whilst\ncooking, it is a very great advantage to have chops cut after the above\nmethod. At home when I have a saddle of mutton, I usually cut two or\nthree such chops, which I broil, rub maître d'hôtel butter over, and\nserve with fried potatoes round, using the remainder of the saddle next\nday for a joint. The above are also very excellent, well seasoned and\ndipped into egg and bread-crumbs previous to broiling. Lamb chops may be\ncut precisely the same, but require a few minutes less broiling.",
+      "imprint": "D. APPLETON & COMPANY, 200 BROADWAY.\nPHILADELPHIA: G. S. APPLETON, 146 CHESNUT ST.\n\n1850.",
+      "source": "Alexis Soyer, The Modern Housewife or Ménagère (New York, 1850)",
+      "why": "Alexis Soyer, chef of London's Reform Club, published the Ménagère in 1849; this New York edition is dated 1850. The 'new chop' is sawed half an inch thick from the saddle with its bone left in to keep the gravy, grilled over a sharp fire, buttered, and served with maître d'hôtel butter, fried potatoes or a spoonful of Soyer's Gentlemen's or Ladies' Sauce.",
+      "learn": "Alexis Soyer, chef of the Reform Club and inventor of the Soyer stove and the famine soup kitchen, cut his mutton chops with a saw so the bone held the gravy.",
+      "tooEarly": "A grilled chop is an old dish, but the sawed saddle chop, maître d'hôtel butter, fried potatoes and bottled Gentlemen's or Ladies' Sauce belong to the reformed London club kitchens.",
+      "tooLate": "The chop is named for a London club chef and served with a bottled sauce from a gridiron over an open fire; it comes before the gas range, the hotel grill and the modern restaurant menu.",
+      "photo": "photos/round-117.jpg",
+      "visionNote": "CLEAN: a grilled mutton chop with melting butter ringed by golden fried potato slices on a plain white ceramic plate on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop.",
+      "proposedAt": "2027-01-02T02:18:15.544Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 419469 of 875352 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1850 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a grilled mutton chop with melting butter ringed by golden fried potato slices on a plain white ceramic plate on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
+        }
+      ]
+    },
+    {
+      "id": "bombe",
+      "dish": "Bombe",
+      "decade": 1900,
+      "year": 1909,
+      "yearLabel": "1909",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/71395",
+      "textUrl": "https://www.gutenberg.org/cache/epub/71395/pg71395.txt",
+      "quote": "Originally, Bombes were made from an ordinary ice preparation, in\nspherical moulds; hence their name, which is once more justified by\ntheir arrangement, consisting as it used to do of superposed and\nconcentric layers, the outermost of which was very thin. Nowadays,\nBombes are more often moulded in the shape of shells, but the\npreparation from which they are made is much more delicate than it was\nformerly.",
+      "imprint": "New and Revised Edition, January 1909",
+      "source": "A. Escoffier, A Guide to Modern Cookery, new and revised edition (London, 1909)",
+      "why": "Escoffier, of the Carlton Hotel, printed the guide in 1907 and revised it in 1909; the bombe is his moulded ice, a thin lining of one ice in a shell mould filled with a sabayon-and-cream preparation. The text itself notes that the old spherical moulds had given way to shell shapes.",
+      "learn": "A bombe is ice-cream moulded in a shell and lined with a thin layer of one ice before the soft sabayon-and-cream centre is added.",
+      "tooEarly": "The bombe is built in a lined mould from a sabayon-and-cream preparation and named after places and operas; earlier English cookery turned its ices in a bowl or froze them in a pot, not in a lined shell mould.",
+      "tooLate": "The guide calls the spherical mould the older form and the shell mould a recent change, and its bombes are still turned out of a mould by hand; later ice puddings were made in machines and sliced.",
+      "photo": "photos/round-118.jpg",
+      "visionNote": "CLEAN: a round chocolate-coated ice cream bombe with a slice cut out on a plain white ceramic plate on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop.",
+      "proposedAt": "2027-01-02T02:18:15.544Z",
+      "gates": [
+        {
+          "name": "shape",
+          "ok": true,
+          "detail": "all fields present"
+        },
+        {
+          "name": "quote-in-source",
+          "ok": true,
+          "detail": "quote found at offset 1695996 of 1941272 fetched chars"
+        },
+        {
+          "name": "imprint-year",
+          "ok": true,
+          "detail": "imprint names 1909 and occurs in the fetched text"
+        },
+        {
+          "name": "no-self-date",
+          "ok": true,
+          "detail": "quote carries no year, decade or century"
+        },
+        {
+          "name": "photo-clean",
+          "ok": true,
+          "detail": "CLEAN: a round chocolate-coated ice cream bombe with a slice cut out on a plain white ceramic plate on a plain neutral linen surface, with no visible lettering or text, no people, no modern appliance or packaged product and no period prop."
         }
       ]
     }
@@ -989,6 +989,66 @@
     }
   ],
   "rejected": [
+    {
+      "id": "trifle-of-cream",
+      "dish": "A trifle of cream",
+      "decade": 1610,
+      "year": 1610,
+      "source": "Thomas Dawson, The Good Huswifes Jewell (London, 1610)",
+      "sourceUrl": "https://archive.org/details/bim_early-english-books-1475-1640_the-good-huswifes-iewell_dawson-thomas_1610",
+      "photo": "photos/round-104.jpg",
+      "quote": "T Aue a pinte of thicke Creame; and ſeg\n\n\nſon it with Sugar and Ginger, and\nNoſewatet, ſo ſti-re it as vou would,\nthen due it and make it luke war me in a diſh\no Chafingdiſhe and coales,and after put\nit into a ſilner peece 02 abowle, and (8 ſerus\nit to the boozd,",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2027-01-02T02:10:05.142Z"
+    },
+    {
+      "id": "pickled-mangoes",
+      "dish": "Pickled mangoes",
+      "decade": 1730,
+      "year": 1736,
+      "source": "Charles Carter, The Compleat City and Country Cook, second edition (London, 1736)",
+      "sourceUrl": "https://archive.org/details/bim_eighteenth-century_the-compleat-city-and-co_carter-charles-cook_1736",
+      "photo": "photos/round-105.jpg",
+      "quote": "AKE your Mangoes, or Cucumbers, and\n\ncut a Hole on the Top, and take out the\nCore and Seeds; then fill it up with Muſtard-\nSeed, Garlick, and Bits of Horſe-radiſh and Gin-\nger; faſten the Top with a ſmall Skewer, and ſet\nthem upright in a deep Pot, and make your Pickle\nthus: To a Gallon of Vinegar put in one Handful\nof Salt, ſome Cloves, Mace, and fix Races of Gin-\nger, and whole Pepper; boil it up, put in a\nBit of Dill, and then pour in your Pickle boiling\nhot, and cover them down cloſe : Do this every\nother Day three times.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2027-01-02T02:10:05.142Z"
+    },
+    {
+      "id": "hasty-pudding",
+      "dish": "Hasty pudding",
+      "decade": 1840,
+      "year": 1841,
+      "source": "A Lady, The American Housewife, third edition (New York, 1841)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/28452",
+      "photo": "photos/round-106.jpg",
+      "quote": "Wet sifted Indian meal with cold water, to make a thick batter. Stir it\ninto a pot of boiling water gradually. Boil it an hour, then stir in\nsifted Indian meal, by the handful, till it becomes quite thick, and so\nthat the pudding stick may be made to stand up in it. It should be\nstirred in very gradually, so that the pudding may not be lumpy. Add\nsalt to the taste. Let it boil slowly, and stir it frequently, to keep\nit from burning on the inside of the pot. If you do not wish to fry the\npudding, it will boil sufficiently in the course of an hour and a half.\nIf it is to be fried, it will be necessary to boil it an hour longer;\nand a little flour stirred in, just before it is taken up, will make it\nfry better. It must get perfectly cold before it is fried. When you wish\nto fry it, cut it in slices half an inch thick, flour them, and fry them\nbrown in a little lard.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2027-01-02T02:10:05.142Z"
+    },
+    {
+      "id": "cream-ice-in-hot-souffle",
+      "dish": "Cream ice enclosed in a hot souffle",
+      "decade": 1900,
+      "year": 1903,
+      "source": "Elizabeth Douglas, The Pudding and Pastry Book (London, 1903)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/68567",
+      "photo": "photos/round-107.jpg",
+      "quote": "Make a soufflé of the required flavour in a large soufflé dish. Have\nready a cream ice, frozen stone hard, about four inches less in\ndiameter than the soufflé dish. When the soufflé is nearly baked, take\nit out of the oven, remove the brown top, and a little of the soft\ncentre. Put in the ice, cover with the soft mixture and the brown cover\nand put back into the oven for a few moments. Considerable deftness and\ngreat quickness are necessary if this sweet is to be successful.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2027-01-02T02:10:05.142Z"
+    },
+    {
+      "id": "chicken-gumbo",
+      "dish": "Chicken gumbo, Creole style",
+      "decade": 1910,
+      "year": 1911,
+      "source": "Rufus Estes, Good Things to Eat, as Suggested by Rufus (Chicago, 1911)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/18435",
+      "photo": "photos/round-108.jpg",
+      "quote": "~CHICKEN GUMBO, CREOLE STYLE~--For about twelve or fifteen, one young\nhen chicken, half pound ham, quart fresh okra, three large tomatoes, two\nonions, one kernel garlic, one small red pepper, two tablespoons flour,\nthree quarts boiling water, half pound butter, one bay leaf, pinch salt\nand cayenne pepper. To mix, mince your ham, put in the bottom of an\niron kettle if preferred with the above ingredients except the chicken.\nClean and cut your chicken up and put in separate saucepan with about a\nquart or more of water and teaspoonful of salt; set to the side of the\nfire for about an hour; skim when necessary. When the chicken is\nthoroughly done strip the meat from the bone and mix both together; just\nbefore serving add a quart of shrimps.",
+      "reason": "expired: unjudged for 3 days",
+      "rejectedAt": "2027-01-02T02:10:05.142Z"
+    },
     {
       "id": "hartichoaks",
       "dish": "A dish of hartichoaks",
